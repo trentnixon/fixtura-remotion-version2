@@ -16,7 +16,7 @@ Handles cricket player performances display with multi-screen transitions. Based
 
 ## Skill
 
-- `.skills/architecture/cricket-performances-folder.md` – Implementation guidance for this composition
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-performances-folder/references/guide.md` – Implementation guidance for this composition
 
 ## Relations
 

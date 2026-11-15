@@ -32,8 +32,7 @@ export const resolveGeneratedRenderPlan = (
   route: ValidatedBackgroundRoute,
   palette?: DesignPalette,
 ): GeneratedRenderPlan | undefined => {
-  const baseColor =
-    palette?.background.main ?? defaultPaletteColors.baseColor;
+  const baseColor = palette?.background.main ?? defaultPaletteColors.baseColor;
   const noiseColor =
     palette?.background.accent ?? defaultPaletteColors.noiseColor;
 

@@ -13,8 +13,21 @@ import {
 } from "./_utils/constants";
 import { getSubtleBackgroundColor } from "./_utils/helpers";
 
+const basicBandBorderRadius = (
+  bandRadius: TwoMetaValuesProps["bandRadius"],
+) => {
+  if (bandRadius === "top") {
+    return "10px 10px 0 0";
+  }
+  if (bandRadius === "bottom") {
+    return "0 0 10px 10px";
+  }
+  return undefined;
+};
+
 export const TwoMetaValuesSubtleWrapper: React.FC<TwoMetaValuesProps> = ({
   values,
+  bandRadius,
 }) => {
   const { selectedPalette } = useThemeContext();
   const { animations } = useAnimationContext();
@@ -28,6 +41,7 @@ export const TwoMetaValuesSubtleWrapper: React.FC<TwoMetaValuesProps> = ({
       backgroundColor="none"
       style={{
         background: backgroundColor,
+        borderRadius: basicBandBorderRadius(bandRadius),
       }}
       animation={animations.container.main.itemContainer.containerIn}
       animationDelay={DEFAULT_METADATA_ANIMATION_DELAY}

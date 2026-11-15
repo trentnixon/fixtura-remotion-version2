@@ -55,12 +55,11 @@ const StatSection: React.FC<StatSectionProps> = ({
   backgroundColor,
   textColor,
 }) => {
-  const { layout } = useThemeContext();
   if (players.length === 0) return null;
 
   return (
     <div
-      className={`flex-1 py-1 px-4 ${layout.borderRadius.container}`}
+      className="min-w-0 flex-1 overflow-hidden rounded-lg px-4 py-1"
       style={{ background: backgroundColor }}
     >
       {players.map((player, i) => (

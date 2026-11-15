@@ -13,7 +13,7 @@ Animated image component system with entry/exit animations, aspect-ratio control
 
 1. Roadmap → `src/components/images/.docs/DevelopmentRoadMap.md`
 2. Docs → `src/components/images/.docs/README.md`, `config/.docs/README.md`, `config/animations/.docs/README.md`
-3. Skills → `/.skills/architecture/components-images-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-images-folder/references/guide.md`
 4. Code reality → `AnimatedImage.tsx`, `config/`, `placeholders.ts`
 5. Tickets → execution only; component-level tickets in `src/components/.docs/Tickets.md`
 
@@ -52,15 +52,15 @@ Animated image component system with entry/exit animations, aspect-ratio control
 
 ## Required Skills
 
-- `/.skills/architecture/components-images-folder.md` — AnimatedImage; config/animations; useDualImageAnimation; when to add new animation types
-- `/.skills/architecture/components-folder-structure.md` — parent structure, ThemeContext/VideoDataContext integration
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-images-folder/references/guide.md` — AnimatedImage; config/animations; useDualImageAnimation; when to add new animation types
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-folder-structure/references/guide.md` — parent structure, ThemeContext/VideoDataContext integration
 
 Related (for routing, not direct use in images):
 
-- `/.skills/architecture/components-easing-folder.md` — shared easing types; images consumes getImageEasingFunction
-- `/.skills/architecture/components-animations-folder.md` — generic presets; images uses domain-specific frame-accurate animations
-- `/.skills/architecture/components-containers-folder.md` — frame-accurate container animations; different entry/exit model
-- `/.skills/architecture/components-backgrounds-folder.md` — ImageBackground shares animation concepts
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-easing-folder/references/guide.md` — shared easing types; images consumes getImageEasingFunction
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-animations-folder/references/guide.md` — generic presets; images uses domain-specific frame-accurate animations
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-containers-folder/references/guide.md` — frame-accurate container animations; different entry/exit model
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-backgrounds-folder/references/guide.md` — ImageBackground shares animation concepts
 
 ## Module Map
 

@@ -1,7 +1,10 @@
 import type { CSSProperties } from "react";
 import type { DesignPalette } from "../../../../core/utils/designPalettes/types";
 import { resolvePaletteGradient } from "../../../../core/utils/colorSystem/gradientResolver";
-import { parseLuminanceBackgroundConfig, parseLuminanceMapConfig } from "./parseLuminanceConfig";
+import {
+  parseLuminanceBackgroundConfig,
+  parseLuminanceMapConfig,
+} from "./parseLuminanceConfig";
 import { resolveLuminanceAssetSrc } from "./resolveLuminanceAsset";
 import { resolveLuminanceMap } from "./resolveLuminanceMap";
 import { resolveMissingAssetFallback } from "./resolveMissingAssetFallback";
@@ -111,16 +114,14 @@ export const resolveLuminanceRenderPlan = (
   });
 
   const protectionRaw = parsedConfig.protection;
-  const protectionPreset: LuminanceProtectionPreset = isLuminanceProtectionPreset(
-    protectionRaw,
-  )
-    ? protectionRaw
-    : "none";
+  const protectionPreset: LuminanceProtectionPreset =
+    isLuminanceProtectionPreset(protectionRaw) ? protectionRaw : "none";
 
   const scrimColor = input.palette.background.dark;
 
   const protectedBrandLayout = resolveProtectedBrandLayout(mapConfig);
-  const useProtectedMattes = Boolean(protectedBrandLayout) && supersampleScale > 1;
+  const useProtectedMattes =
+    Boolean(protectedBrandLayout) && supersampleScale > 1;
 
   const mappedLut =
     useProtectedMattes && protectedBrandLayout
@@ -142,7 +143,10 @@ export const resolveLuminanceRenderPlan = (
     const fallbackMode = resolveMissingAssetFallback();
     return {
       mode: "fallback",
-      fallbackBackground: resolveFallbackBackground(input.palette, fallbackMode),
+      fallbackBackground: resolveFallbackBackground(
+        input.palette,
+        fallbackMode,
+      ),
       protectionPreset,
       scrimColor,
     };

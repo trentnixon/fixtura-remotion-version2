@@ -13,7 +13,7 @@ Centralized background rendering for compositions. Provides Solid, Gradient, Ima
 
 1. Roadmap → `src/components/backgrounds/.docs/DevelopmentRoadMap.md`
 2. Docs → `src/components/backgrounds/.docs/README.md` and child readMe files in config, hooks, variants
-3. Skills → `/.skills/architecture/components-backgrounds-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-backgrounds-folder/references/guide.md`
 4. Code reality → `index.tsx`, `config/`, `variants/`
 5. Tickets → execution only; component-level tickets in `src/components/.docs/Tickets.md`
 
@@ -54,15 +54,15 @@ Centralized background rendering for compositions. Provides Solid, Gradient, Ima
 
 ## Required Skills
 
-- `/.skills/architecture/components-backgrounds-folder.md` — BackgroundComponents, SelectTemplateBackground; variants; config; TemplateVariationAdapter; overlay system; adding variants/overlays/noise types
-- `/.skills/architecture/components-folder-structure.md` — parent structure, ThemeContext/VideoDataContext integration
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-backgrounds-folder/references/guide.md` — BackgroundComponents, SelectTemplateBackground; variants; config; TemplateVariationAdapter; overlay system; adding variants/overlays/noise types
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-folder-structure/references/guide.md` — parent structure, ThemeContext/VideoDataContext integration
 
 Related (for routing, not direct use in backgrounds):
 
-- `/.skills/architecture/components-images-folder.md` — image animation patterns (backgrounds/Image shares concepts)
-- `/.skills/architecture/components-containers-folder.md` — frame-accurate container animations
-- `/.skills/architecture/core-context-folder.md` — ThemeContext, VideoDataContext
-- `/.skills/architecture/core-types-folder.md` — VideoTemplateVariation, videoData
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-images-folder/references/guide.md` — image animation patterns (backgrounds/Image shares concepts)
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-containers-folder/references/guide.md` — frame-accurate container animations
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-context-folder/references/guide.md` — ThemeContext, VideoDataContext
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-types-folder/references/guide.md` — VideoTemplateVariation, videoData
 
 ## Module Map
 

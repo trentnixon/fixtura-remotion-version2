@@ -7,7 +7,7 @@ import { useThemeContext } from "../../../../core/context/ThemeContext";
 import { useAnimationContext } from "../../../../core/context/AnimationContext";
 import { IntroPrimarySponsors } from "../../../../components/layout/sponsors";
 import { useNightSessionCanvasStyle } from "../../../../compositions/cricket/utils/nightSession/nightSessionCanvasStyle";
-import { resolveScorelineHeaderDefaults } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
+import { resolveCompositionHeaderTitle } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
 import { csClass } from "../../../../compositions/cricket/utils/overlayFamily";
 import { NIGHT_SESSION_HEADER_COPY_DELAY } from "../../../../compositions/cricket/utils/nightSession/nightSessionAnimationTiming";
 
@@ -20,8 +20,7 @@ export const NightSessionIntro: React.FC = () => {
   const { selectedPalette, fontClasses, componentStyles } = useThemeContext();
   const canvasStyle = useNightSessionCanvasStyle();
   const headerTextColor = selectedPalette.text.onContainer.title;
-  const headerDefaults = resolveScorelineHeaderDefaults(metadata.compositionId);
-  const title = metadata.videoTitle || metadata.title || headerDefaults.title;
+  const title = resolveCompositionHeaderTitle(metadata.compositionId, metadata);
   const logoUrl = club.logo?.url ?? "";
   const hasCrest = Boolean(logoUrl);
 
@@ -64,7 +63,7 @@ export const NightSessionIntro: React.FC = () => {
                     <AnimatedText
                       textAlign="center"
                       type="title"
-                      variant="onContainerCopy"
+                      variant="onContainerTitle"
                       letterAnimation="word"
                       animation={TextAnimations.mainTitle}
                       animationDelay={NIGHT_SESSION_HEADER_COPY_DELAY}

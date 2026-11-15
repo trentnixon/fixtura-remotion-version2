@@ -24,7 +24,7 @@ Related: TKT-2025-013, Skills System, cricket-compositions-feature pattern
 
 ### Overview
 
-Create a skill tree in `.skills/architecture/` for the components folder and its subdirectories. Skills provide LLM-first guidance for navigating, extending, and debugging component logic. Follow patterns from cricket-compositions-feature (feature root + per-folder) and color-system-folder (single skill covering subfolders).
+Create a skill tree in `../../../../../home/.cursor/skills/repos/remotion/README.md` for the components folder and its subdirectories. Skills provide LLM-first guidance for navigating, extending, and debugging component logic. Follow patterns from cricket-compositions-feature (feature root + per-folder) and color-system-folder (single skill covering subfolders).
 
 ### Proposed Skill Tree Structure
 
@@ -90,7 +90,7 @@ Create a skill tree in `.skills/architecture/` for the components folder and its
 ### Naming Convention
 
 - `components-{folder}-folder.md` (kebab-case)
-- Keeps skills in `.skills/architecture/` (no subfolders for components, unlike cricket which could have compositions subfolder — we follow flat architecture)
+- Keeps skills in `../../../../../home/.cursor/skills/repos/remotion/README.md` (no subfolders for components, unlike cricket which could have compositions subfolder — we follow flat architecture)
 
 ### Constraints, Risks, Assumptions
 

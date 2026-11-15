@@ -13,7 +13,7 @@ Theme-aware, animation-first container system. AnimatedContainer combines palett
 
 1. Roadmap → `src/components/containers/.docs/DevelopmentRoadMap.md`
 2. Docs → `src/components/containers/.docs/README.md`, `animations/.docs/README.md`, `styles/.docs/README.md`, `modules/.docs/README.md`, `examples/.docs/README.md`
-3. Skills → `/.skills/architecture/components-containers-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-containers-folder/references/guide.md`
 4. Code reality → `AnimatedContainer.tsx`, `types.ts`, `animations/` (animationUtils, useAnimation, utils), `styles/`, `modules/`, `examples/`
 5. Tickets → execution only; component-level tickets in `src/components/.docs/Tickets.md`
 
@@ -54,16 +54,16 @@ Theme-aware, animation-first container system. AnimatedContainer combines palett
 
 ## Required Skills
 
-- `/.skills/architecture/components-containers-folder.md` — AnimatedContainer; animations, styles, modules; entry/exit flow; when to use modules vs raw
-- `/.skills/architecture/components-folder-structure.md` — parent structure, ThemeContext/VideoDataContext integration
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-containers-folder/references/guide.md` — AnimatedContainer; animations, styles, modules; entry/exit flow; when to use modules vs raw
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-folder-structure/references/guide.md` — parent structure, ThemeContext/VideoDataContext integration
 
 Related (for shared dependencies and consumers):
 
-- `/.skills/architecture/components-easing-folder.md` — containers consumes easing for animations
-- `/.skills/architecture/components-animations-folder.md` — generic presets; containers has domain-specific frame-accurate animations
-- `/.skills/architecture/components-images-folder.md` — different entry/exit model; shared easing
-- `/.skills/architecture/components-typography-folder.md` — shared easing; different domain
-- `/.skills/architecture/components-backgrounds-folder.md` — frame-accurate animations share concepts
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-easing-folder/references/guide.md` — containers consumes easing for animations
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-animations-folder/references/guide.md` — generic presets; containers has domain-specific frame-accurate animations
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-images-folder/references/guide.md` — different entry/exit model; shared easing
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-typography-folder/references/guide.md` — shared easing; different domain
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-backgrounds-folder/references/guide.md` — frame-accurate animations share concepts
 
 ## Module Map
 

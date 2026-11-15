@@ -27,7 +27,7 @@ const StatItem: React.FC<StatItemProps> = ({
   const TextAnimations = animations.text.main;
 
   return (
-    <div className="flex justify-between items-center py-1">
+    <div className="flex justify-between items-center py-2">
       <ResultPlayerName
         value={truncateText(playerName, 25)}
         variant="onContainerCopy"
@@ -120,8 +120,10 @@ export const PlayerStats: React.FC<PlayerStatsProps> = ({
   const { selectedPalette } = useThemeContext();
   const { animations } = useAnimationContext();
 
-  // Get background color from theme
-  const backgroundColor = selectedPalette.container.backgroundTransparent.low;
+  const backgroundColor =
+    height != null
+      ? selectedPalette.container.backgroundTransparent.low
+      : "transparent";
 
   const homeBatted = (homeTeam.battingPerformances || []).length > 0;
   const awayBatted = (awayTeam.battingPerformances || []).length > 0;
@@ -133,11 +135,11 @@ export const PlayerStats: React.FC<PlayerStatsProps> = ({
   return (
     <AnimatedContainer
       type="full"
-      className="w-full p-1"
+      className="w-full min-w-0 overflow-hidden p-1"
       backgroundColor="none"
       style={{
         background: backgroundColor,
-        height: `${height}px`,
+        ...(height != null ? { height: `${height}px` } : {}),
       }}
       animation={animations.container.main.itemContainer.containerIn}
       animationDelay={delay}

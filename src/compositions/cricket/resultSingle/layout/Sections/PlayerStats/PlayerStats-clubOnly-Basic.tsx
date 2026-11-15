@@ -26,7 +26,7 @@ const StatItem: React.FC<StatItemProps> = ({
   const TextAnimations = animations.text.main;
 
   return (
-    <div className="flex justify-between items-center py-1">
+    <div className="flex justify-between items-center py-2">
       <ResultPlayerName
         value={truncateText(playerName, 25)}
         variant={textColor}
@@ -60,7 +60,7 @@ const StatSection: React.FC<StatSectionProps> = ({
 
   return (
     <div
-      className={`flex-1 py-1 px-4 ${layout.borderRadius.container}`}
+      className={`min-w-0 flex-1 py-1 ${layout.borderRadius.container}`}
       style={{ background: backgroundColor }}
     >
       {players.map((player, i) => {
@@ -91,8 +91,6 @@ const TeamStats: React.FC<TeamStatsProps> = ({
   showBatting = true,
   showBowling = true,
 }) => {
-  const { selectedPalette } = useThemeContext();
-
   const batters = team.battingPerformances
     ? team.battingPerformances.slice(0, maxPlayersPerStat)
     : [];
@@ -101,16 +99,14 @@ const TeamStats: React.FC<TeamStatsProps> = ({
     : [];
 
   return (
-    <div className={`flex-1 px-2 py-0 flex flex-row gap-4 ${className}`}>
+    <div className={`flex w-full flex-1 flex-row gap-12 py-0 ${className}`}>
       {showBatting && (
         <StatSection
           players={batters}
           isBatting={true}
           delay={delay}
-          backgroundColor={
-            selectedPalette.container.backgroundTransparent.strong
-          }
-          textColor={"onContainerCopy"}
+          backgroundColor="transparent"
+          textColor="onContainerCopy"
         />
       )}
 
@@ -119,10 +115,8 @@ const TeamStats: React.FC<TeamStatsProps> = ({
           players={bowlers}
           isBatting={false}
           delay={delay + 2}
-          backgroundColor={
-            selectedPalette.container.backgroundTransparent.strong
-          }
-          textColor={"onContainerCopy"}
+          backgroundColor="transparent"
+          textColor="onContainerCopy"
         />
       )}
     </div>
@@ -173,15 +167,15 @@ export const PlayerStatsClubOnlyBasic: React.FC<PlayerStatsClubOnlyProps> = ({
   return (
     <AnimatedContainer
       type="full"
-      className="w-full p-1"
+      className="w-full mb-12"
       backgroundColor="none"
       style={{
-        height: `${height}px`,
+        ...(height != null ? { height: `${height}px` } : {}),
       }}
       animation={animations.container.main.itemContainer.containerIn}
       animationDelay={delay}
     >
-      <div className="flex w-full h-full justify-center items-center">
+      <div className="flex h-full w-full items-center">
         <TeamStats
           team={clubTeamWithFilteredPlayers}
           delay={delay}

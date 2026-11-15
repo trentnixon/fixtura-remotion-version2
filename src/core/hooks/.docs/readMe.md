@@ -4,7 +4,7 @@ Custom React hooks for accessing core contexts and helpers.
 
 ## Skill
 
-- `.skills/architecture/core-hooks-folder.md` – Placeholder for shared hooks (Theme, Layout, Animation, VideoData); when to add
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-hooks-folder/references/guide.md` – Placeholder for shared hooks (Theme, Layout, Animation, VideoData); when to add
 
 ## Files
 

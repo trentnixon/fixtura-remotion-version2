@@ -18,7 +18,9 @@ import { useThemeContext } from "../../core/context/ThemeContext";
 import type { VideoTemplateVariation } from "../../core/types/data/videoData";
 import type { GeneratedRenderPlan } from "./variants/Generated/resolveGeneratedRenderPlan";
 
-const renderGeneratedNoise = (generated: Extract<GeneratedRenderPlan, { kind: "noise" }>) => {
+const renderGeneratedNoise = (
+  generated: Extract<GeneratedRenderPlan, { kind: "noise" }>,
+) => {
   const baseProps = {
     baseColor: generated.baseColor,
     noiseColor: generated.noiseColor,

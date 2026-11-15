@@ -22,7 +22,6 @@
   --type-fixture-time: 28px;
   --type-fixture-venue: var(--type-fixture-time);
   --type-fixture-context: var(--type-fixture-time);
-  --ns-upcoming-grade-rail-bg: rgb(6 8 10 / 88%);
   --ns-container-radius: 50px;
 
   position: relative;
@@ -245,7 +244,10 @@
         )
         100%
     ),
-    var(--ns-upcoming-grade-rail-bg, rgb(6 8 10 / 88%));
+    var(
+      --ns-upcoming-grade-rail-bg,
+      var(--ns-performance-row-bg, var(--container-surface))
+    );
   box-shadow: var(--container-inset, inset 0 1px 0 rgb(255 255 255 / 4%));
 }
 
@@ -291,7 +293,7 @@
   padding: var(--space-2) var(--space-3);
   border: 1px solid var(--ns-performance-border, rgb(255 255 255 / 10%));
   border-radius: var(--ns-container-radius);
-  background: var(--ns-performance-row-bg, rgb(10 12 14 / 65%));
+  background: var(--ns-performance-row-bg, var(--container-surface));
   box-shadow: var(--container-inset, inset 0 1px 0 rgb(255 255 255 / 4%));
 }
 
@@ -400,7 +402,7 @@
         )
         100%
     ),
-    var(--ns-performance-row-bg, rgb(10 12 14 / 65%));
+    var(--ns-performance-row-bg, var(--container-surface));
   box-shadow: var(--container-inset, inset 0 1px 0 rgb(255 255 255 / 4%));
 }
 
@@ -465,7 +467,7 @@
   border-radius: var(--ns-container-radius);
   background: var(
     --performance-area-surface,
-    var(--ns-performance-row-bg, rgb(10 12 14 / 65%))
+    var(--ns-performance-row-bg, var(--container-surface))
   );
   box-shadow: var(--container-inset, inset 0 1px 0 rgb(255 255 255 / 4%));
 }
@@ -524,7 +526,7 @@
 .night-session-canvas .fixture-opponent__cell {
   min-width: 0;
   border: 1px solid var(--ns-performance-border, rgb(255 255 255 / 10%));
-  background: var(--ns-performance-row-bg, rgb(10 12 14 / 65%));
+  background: var(--ns-performance-row-bg, var(--container-surface));
   box-shadow: var(
     --match-context-inset,
     var(--container-inset, inset 0 1px 0 rgb(255 255 255 / 3%))
@@ -706,7 +708,7 @@
   overflow: hidden;
   border: 1px solid var(--ns-performance-border, rgb(255 255 255 / 10%));
   border-radius: var(--ns-container-radius);
-  background: var(--ns-schedule-lockup-bg, rgb(10 12 14 / 95%));
+  background: var(--ns-schedule-lockup-bg, var(--container-surface));
   box-shadow: var(--container-inset, inset 0 1px 0 rgb(255 255 255 / 4%));
 }
 
@@ -771,7 +773,7 @@
   align-items: center;
   padding: 8px 12px;
   border: 1px solid var(--ns-performance-border, rgb(255 255 255 / 10%));
-  background: var(--ns-performance-row-bg, rgb(10 12 14 / 65%));
+  background: var(--ns-performance-row-bg, var(--container-surface));
   box-shadow: var(--container-inset, inset 0 1px 0 rgb(255 255 255 / 4%));
 }
 

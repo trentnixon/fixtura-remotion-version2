@@ -13,7 +13,7 @@ Reusable layout primitives for assembling video scenes: screen containers (OneCo
 
 1. Roadmap → `src/components/layout/.docs/DevelopmentRoadMap.md`
 2. Docs → `src/components/layout/.docs/README.md`, `screen/.docs/README.md`, `main/header/.docs/README.md`, `titleScreen/.docs/README.md`, `sponsors/.docs/README.md`
-3. Skills → `/.skills/architecture/components-layout-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-layout-folder/references/guide.md`
 4. Code reality → `screen/OneColumn.tsx`, `main/header/`, `titleScreen/`, `main/Timer/ProgressTimer.tsx`
 5. Tickets → execution only; component-level tickets in `src/components/.docs/Tickets.md`
 
@@ -55,14 +55,14 @@ Reusable layout primitives for assembling video scenes: screen containers (OneCo
 
 ## Required Skills
 
-- `/.skills/architecture/components-layout-folder.md` — OneColumn, header, titleScreen, sponsors; RouteToComposition; slot composition pattern; when to add layout variants
-- `/.skills/architecture/components-folder-structure.md` — parent structure, ThemeContext/VideoDataContext integration
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-layout-folder/references/guide.md` — OneColumn, header, titleScreen, sponsors; RouteToComposition; slot composition pattern; when to add layout variants
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-folder-structure/references/guide.md` — parent structure, ThemeContext/VideoDataContext integration
 
 Related (for routing, not direct use in layout):
 
-- `/.skills/architecture/templates-base-folder.md` — BaseTemplateLayout, mainComponentLayout; layout consumed by templates
-- `/.skills/architecture/config-folder.md` — contentLayout defaults; layout uses theme heights, not contentLayout directly
-- `/.skills/architecture/core-context-folder.md` — ThemeContext.layout, LayoutContext; layout reads layout.heights
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-templates-base-folder/references/guide.md` — BaseTemplateLayout, mainComponentLayout; layout consumed by templates
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-config-folder/references/guide.md` — contentLayout defaults; layout uses theme heights, not contentLayout directly
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-context-folder/references/guide.md` — ThemeContext.layout, LayoutContext; layout reads layout.heights
 
 ## Module Map
 

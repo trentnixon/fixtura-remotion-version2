@@ -27,7 +27,7 @@ const MatchRowBasic: React.FC<MatchRowProps> = ({
     <div className="h-full w-full">
       <AnimatedContainer
         type="full"
-        className="rounded-md h-full w-full"
+        className="h-full w-full overflow-hidden"
         backgroundColor="none"
         animation={containerAnimation.containerIn}
         animationDelay={delay}

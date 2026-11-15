@@ -4,11 +4,8 @@ import { basicTheme } from "../../../../templates/variants/basic/theme";
 import { resolveLuminanceRenderPlan } from "./resolveLuminanceRenderPlan";
 
 describe("resolveLuminanceRenderPlan", () => {
-  const palette = createColorSystem(
-    "#003366",
-    "#ffcc00",
-    basicTheme.mode.dark,
-  ).palettes.primary;
+  const palette = createColorSystem("#003366", "#ffcc00", basicTheme.mode.dark)
+    .palettes.primary;
 
   it("returns fallback when asset and map cannot render", () => {
     const plan = resolveLuminanceRenderPlan({

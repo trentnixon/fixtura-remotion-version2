@@ -640,10 +640,13 @@
 }
 
 .night-session-canvas .comparison-band .team-score {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
   margin: 0;
   width: 100%;
   max-width: 100%;
+  min-width: 0;
 }
 
 .night-session-canvas .comparison-band .score-stack {
@@ -655,16 +658,24 @@
 }
 
 .night-session-canvas
-  .comparison-band
+  .comparison-band:not(.comparison-band--single)
   .team-band[data-side="home"]
-  .score-stack {
+  .score-stack,
+.night-session-canvas
+  .comparison-band:not(.comparison-band--single)
+  .team-band[data-side="home"]
+  .team-score {
   align-items: flex-end;
 }
 
 .night-session-canvas
-  .comparison-band
+  .comparison-band:not(.comparison-band--single)
   .team-band[data-side="away"]
-  .score-stack {
+  .score-stack,
+.night-session-canvas
+  .comparison-band:not(.comparison-band--single)
+  .team-band[data-side="away"]
+  .team-score {
   align-items: flex-start;
 }
 

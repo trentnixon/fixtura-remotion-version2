@@ -6,6 +6,8 @@ import { Sponsor } from "../../../../../../core/types/data/sponsors";
  */
 export interface PlayersDisplayProps {
   players: PlayerData[];
-  title?: string; // Optional title to display
+  title?: string;
+  /** Grade / grouping shown in the bottom strong band (Basic template) */
+  footerLabel?: string;
   sponsors: Sponsor[];
 }

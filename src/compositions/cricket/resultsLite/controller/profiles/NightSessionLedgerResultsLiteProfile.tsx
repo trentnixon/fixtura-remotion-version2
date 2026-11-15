@@ -67,9 +67,7 @@ export const NightSessionLedgerResultsLiteProfile: React.FC<
       </NightSessionAnimatedShell>
       <CricketSponsorFooter
         sponsors={footerSponsors}
-        sponsorStripKey={
-          config.sponsorStripKey ?? themeKeys.sponsorStrip
-        }
+        sponsorStripKey={config.sponsorStripKey ?? themeKeys.sponsorStrip}
       />
     </div>
   );

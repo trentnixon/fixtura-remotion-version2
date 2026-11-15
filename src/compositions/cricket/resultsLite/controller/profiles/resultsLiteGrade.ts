@@ -6,8 +6,7 @@ export const getResultsLiteGradeState = (
   config: ResultsLiteVariantConfig,
 ) => {
   const gradeName = sequence.gradeName;
-  const showGrade =
-    sequence.showGradeHeader && gradeName.trim().length > 0;
+  const showGrade = sequence.showGradeHeader && gradeName.trim().length > 0;
 
   const inlineGradeForIndex = (fixtureIndex: number) =>
     config.gradePlacement === "inlineFirstCard" &&

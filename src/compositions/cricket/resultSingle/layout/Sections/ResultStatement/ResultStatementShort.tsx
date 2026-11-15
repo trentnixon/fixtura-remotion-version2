@@ -25,7 +25,7 @@ export const ResultStatementShort: React.FC<ResultStatementShortProps> = ({
       <AnimatedText
         type="ResultStatementShort"
         animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
-        variant="onContainerCopyNoBg"
+        variant="onContainerCopy"
         letterAnimation="none"
         className="text-6xl "
       >

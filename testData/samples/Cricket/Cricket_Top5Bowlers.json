@@ -1,323 +1,148 @@
 {
   "data": [
     {
-      "name": "Zaheer Khan",
-      "runs": 36,
-      "overs": "10",
-      "prompt": "Zaheer Khan played for India, taking 4 wickets from 10 overs, conceding 36 runs. Competition: ICC KnockOut Kenya 2000. Grade: ODI / Knockout Stage. This is a fictional demonstration performance for archive preview only.",
-      "wickets": 4,
-      "teamLogo": {
-        "url": "https://application.fixtura.com.au/dummyAssetData/flags/in.svg",
-        "width": 640,
-        "height": 480
-      },
-      "playedFor": "India",
-      "assignSponsors": {
-        "competition": [],
-        "grade": [
-          {
-            "id": 9005,
-            "name": "Sponsor 5",
-            "logo": {
-              "id": 9105,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_404_95ea1e5a4d.png"
-            }
-          }
-        ],
-        "team": []
-      },
-      "primaryForScreen": [
-        {
-          "id": 9001,
-          "name": "Sponsor 1",
-          "logo": {
-            "id": 9101,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_440_65c61bb5e6.png"
-          }
-        },
-        {
-          "id": 9002,
-          "name": "Sponsor 2",
-          "logo": {
-            "id": 9102,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_439_504027c022.png"
-          }
-        },
-        {
-          "id": 9003,
-          "name": "Sponsor 3",
-          "logo": {
-            "id": 9103,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_434_5e7c3b7e5f.png"
-          }
-        },
-        {
-          "id": 9004,
-          "name": "Sponsor 4",
-          "logo": {
-            "id": 9104,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_435_50252786f7.png"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Muttiah Muralitharan",
-      "runs": 41,
-      "overs": "10",
-      "prompt": "Muttiah Muralitharan played for Sri Lanka, taking 4 wickets from 10 overs, conceding 41 runs. Competition: ICC KnockOut Kenya 2000. Grade: ODI / Knockout Stage. This is a fictional demonstration performance for archive preview only.",
-      "wickets": 4,
-      "teamLogo": {
-        "url": "https://application.fixtura.com.au/dummyAssetData/flags/lk.svg",
-        "width": 640,
-        "height": 480
-      },
-      "playedFor": "Sri Lanka",
-      "assignSponsors": {
-        "competition": [],
-        "grade": [
-          {
-            "id": 9006,
-            "name": "Sponsor 6",
-            "logo": {
-              "id": 9106,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_372_5c8c5a7583.png"
-            }
-          }
-        ],
-        "team": []
-      },
-      "primaryForScreen": [
-        {
-          "id": 9001,
-          "name": "Sponsor 1",
-          "logo": {
-            "id": 9101,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_440_65c61bb5e6.png"
-          }
-        },
-        {
-          "id": 9002,
-          "name": "Sponsor 2",
-          "logo": {
-            "id": 9102,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_439_504027c022.png"
-          }
-        },
-        {
-          "id": 9003,
-          "name": "Sponsor 3",
-          "logo": {
-            "id": 9103,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_434_5e7c3b7e5f.png"
-          }
-        },
-        {
-          "id": 9004,
-          "name": "Sponsor 4",
-          "logo": {
-            "id": 9104,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_435_50252786f7.png"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Shaun Pollock",
-      "runs": 28,
-      "overs": "10",
-      "prompt": "Shaun Pollock played for South Africa, taking 3 wickets from 10 overs, conceding 28 runs. Competition: ICC KnockOut Kenya 2000. Grade: ODI / Knockout Stage. This is a fictional demonstration performance for archive preview only.",
+      "name": "Brad Bullivant",
+      "runs": 22,
+      "overs": "6.2",
+      "prompt": "Brad Bullivant played for PTSCC - First Grade, taking 3 wickets from 6.2 overs, conceding 22 runs. Game details: This was a Two Day+ in the 1st Grade grade, and the current match status is Match Completed . PTSCC - First Grade (6-d/347) vs WCC - First Grade (10/251), the match result was PTSCC - First Grade won by 96 runs.",
       "wickets": 3,
       "teamLogo": {
-        "url": "https://application.fixtura.com.au/dummyAssetData/flags/za.svg",
-        "width": 640,
-        "height": 480
+        "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/playhq_club_942d142c_16a1fee93c.png",
+        "width": 203,
+        "height": 221
       },
-      "playedFor": "South Africa",
+      "playedFor": "PTSCC - First Grade",
       "assignSponsors": {
-        "competition": [],
-        "grade": [
-          {
-            "id": 9007,
-            "name": "Sponsor 7",
-            "logo": {
-              "id": 9107,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_388_e9e11314ed.png"
-            }
-          }
-        ],
-        "team": []
-      },
-      "primaryForScreen": [
-        {
-          "id": 9001,
-          "name": "Sponsor 1",
-          "logo": {
-            "id": 9101,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_440_65c61bb5e6.png"
-          }
+        "Team": {
+          "name": "PTSCC - First Grade"
         },
-        {
-          "id": 9002,
-          "name": "Sponsor 2",
-          "logo": {
-            "id": 9102,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_439_504027c022.png"
-          }
+        "grade": {
+          "id": 86822,
+          "name": "1st Grade"
         },
-        {
-          "id": 9003,
-          "name": "Sponsor 3",
-          "logo": {
-            "id": 9103,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_434_5e7c3b7e5f.png"
-          }
-        },
-        {
-          "id": 9004,
-          "name": "Sponsor 4",
-          "logo": {
-            "id": 9104,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_435_50252786f7.png"
-          }
+        "competition": {
+          "id": 20104,
+          "name": "HDCA Senior Competition"
         }
-      ]
+      }
     },
     {
-      "name": "Venkatesh Prasad",
+      "name": "Usman Malik",
       "runs": 33,
-      "overs": "9",
-      "prompt": "Venkatesh Prasad played for India, taking 3 wickets from 9 overs, conceding 33 runs. Competition: ICC KnockOut Kenya 2000. Grade: ODI / Knockout Stage. This is a fictional demonstration performance for archive preview only.",
+      "overs": "7",
+      "prompt": "Usman Malik played for GCC - First Grade, taking 3 wickets from 7 overs, conceding 33 runs. Game details: This was a Two Day+ in the 1st Grade grade, and the current match status is Match Completed . GCC - First Grade (7-d/108 & 5/181) vs BHBCC - First Grade (10/264), the match result was GCC - First Grade won by 5 wickets.",
       "wickets": 3,
       "teamLogo": {
-        "url": "https://application.fixtura.com.au/dummyAssetData/flags/in.svg",
-        "width": 640,
-        "height": 480
+        "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/playhq_club_a2a522ff_613e6d43af.jpg",
+        "width": 1214,
+        "height": 1211
       },
-      "playedFor": "India",
+      "playedFor": "GCC - First Grade",
       "assignSponsors": {
-        "competition": [],
-        "grade": [
-          {
-            "id": 9008,
-            "name": "Sponsor 8",
-            "logo": {
-              "id": 9108,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_361_60c7a270d2.png"
-            }
-          }
-        ],
-        "team": []
-      },
-      "primaryForScreen": [
-        {
-          "id": 9001,
-          "name": "Sponsor 1",
-          "logo": {
-            "id": 9101,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_440_65c61bb5e6.png"
-          }
+        "Team": {
+          "name": "GCC - First Grade"
         },
-        {
-          "id": 9002,
-          "name": "Sponsor 2",
-          "logo": {
-            "id": 9102,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_439_504027c022.png"
-          }
+        "grade": {
+          "id": 86822,
+          "name": "1st Grade"
         },
-        {
-          "id": 9003,
-          "name": "Sponsor 3",
-          "logo": {
-            "id": 9103,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_434_5e7c3b7e5f.png"
-          }
-        },
-        {
-          "id": 9004,
-          "name": "Sponsor 4",
-          "logo": {
-            "id": 9104,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_435_50252786f7.png"
-          }
+        "competition": {
+          "id": 20104,
+          "name": "HDCA Senior Competition"
         }
-      ]
+      }
     },
     {
-      "name": "Shayne O'Connor",
-      "runs": 39,
-      "overs": "10",
-      "prompt": "Shayne O'Connor played for New Zealand, taking 3 wickets from 10 overs, conceding 39 runs. Competition: ICC KnockOut Kenya 2000. Grade: ODI / Knockout Stage. This is a fictional demonstration performance for archive preview only.",
+      "name": "Jack Foote",
+      "runs": 54,
+      "overs": "14",
+      "prompt": "Jack Foote played for WCC - First Grade, taking 3 wickets from 14 overs, conceding 54 runs. Game details: This was a Two Day+ in the 1st Grade grade, and the current match status is Match Completed . WCC - First Grade (10/251) vs PTSCC - First Grade (6-d/347), the match result was PTSCC - First Grade won by 96 runs.",
       "wickets": 3,
       "teamLogo": {
-        "url": "https://application.fixtura.com.au/dummyAssetData/flags/nz.svg",
-        "width": 640,
-        "height": 480
+        "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/playhq_club_31fc817c_4bf03077af.png",
+        "width": 225,
+        "height": 225
       },
-      "playedFor": "New Zealand",
+      "playedFor": "WCC - First Grade",
       "assignSponsors": {
-        "competition": [],
-        "grade": [
-          {
-            "id": 9005,
-            "name": "Sponsor 5",
-            "logo": {
-              "id": 9105,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_404_95ea1e5a4d.png"
-            }
-          }
-        ],
-        "team": []
-      },
-      "primaryForScreen": [
-        {
-          "id": 9001,
-          "name": "Sponsor 1",
-          "logo": {
-            "id": 9101,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_440_65c61bb5e6.png"
-          }
+        "Team": {
+          "name": "WCC - First Grade"
         },
-        {
-          "id": 9002,
-          "name": "Sponsor 2",
-          "logo": {
-            "id": 9102,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_439_504027c022.png"
-          }
+        "grade": {
+          "id": 86822,
+          "name": "1st Grade"
         },
-        {
-          "id": 9003,
-          "name": "Sponsor 3",
-          "logo": {
-            "id": 9103,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_434_5e7c3b7e5f.png"
-          }
-        },
-        {
-          "id": 9004,
-          "name": "Sponsor 4",
-          "logo": {
-            "id": 9104,
-            "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_435_50252786f7.png"
-          }
+        "competition": {
+          "id": 20104,
+          "name": "HDCA Senior Competition"
         }
-      ]
+      }
+    },
+    {
+      "name": "Hayden Goulstone",
+      "runs": 61,
+      "overs": "29",
+      "prompt": "Hayden Goulstone played for RCC - First Grade, taking 3 wickets from 29 overs, conceding 61 runs. Game details: This was a Two Day+ in the 1st Grade grade, and the current match status is Match Completed . RCC - First Grade (10/151) vs FRCC - First Grade (8-d/295), the match result was FRCC - First Grade won by 144 runs.",
+      "wickets": 3,
+      "teamLogo": {
+        "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/playhq_club_433fc7d7_c9659ff145.png",
+        "width": 500,
+        "height": 500
+      },
+      "playedFor": "RCC - First Grade",
+      "assignSponsors": {
+        "Team": {
+          "name": "RCC - First Grade"
+        },
+        "grade": {
+          "id": 86822,
+          "name": "1st Grade"
+        },
+        "competition": {
+          "id": 20104,
+          "name": "HDCA Senior Competition"
+        }
+      }
+    },
+    {
+      "name": "Khalid Akbar",
+      "runs": 67,
+      "overs": "14",
+      "prompt": "Khalid Akbar played for GCC - First Grade, taking 3 wickets from 14 overs, conceding 67 runs. Game details: This was a Two Day+ in the 1st Grade grade, and the current match status is Match Completed . GCC - First Grade (7-d/108 & 5/181) vs BHBCC - First Grade (10/264), the match result was GCC - First Grade won by 5 wickets.",
+      "wickets": 3,
+      "teamLogo": {
+        "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/playhq_club_a2a522ff_613e6d43af.jpg",
+        "width": 1214,
+        "height": 1211
+      },
+      "playedFor": "GCC - First Grade",
+      "assignSponsors": {
+        "Team": {
+          "name": "GCC - First Grade"
+        },
+        "grade": {
+          "id": 86822,
+          "name": "1st Grade"
+        },
+        "competition": {
+          "id": 20104,
+          "name": "HDCA Senior Competition"
+        }
+      }
     }
   ],
   "asset": {
-    "assetID": 0,
-    "assetTypeID": 0,
-    "assetCategoryID": 0,
-    "assetsLinkID": ""
+    "assetID": 82,
+    "assetTypeID": 3,
+    "assetCategoryID": 2,
+    "assetsLinkID": "de4430e4394307254ddc9b9d47d9b74679ac72611955f691b79a0e9a27aba0fe"
   },
   "render": {
-    "schedulerId": 0,
-    "renderId": 0
+    "schedulerId": 620,
+    "renderId": 9189
   },
   "account": {
-    "accountId": 0
+    "accountId": 723
   },
   "timings": {
     "FPS_MAIN": 360,
@@ -332,114 +157,40 @@
     "club": {
       "logo": {
         "hasLogo": true,
-        "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/android_chrome_512x512_0823a84f31.png",
-        "width": 512,
-        "height": 512
+        "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/hawkesbury_cricket_logo_1000px_cropped_b1607f7f0b.png",
+        "width": 823,
+        "height": 617
       },
-      "name": "International Cricket Demo Preview",
+      "name": "Hawkesbury District Cricket Association",
       "sport": "Cricket",
       "sponsors": {
-        "primary": [
-          {
-            "id": 9001,
-            "name": "Sponsor 1",
-            "logo": {
-              "id": 9101,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_440_65c61bb5e6.png"
-            }
-          },
-          {
-            "id": 9002,
-            "name": "Sponsor 2",
-            "logo": {
-              "id": 9102,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_439_504027c022.png"
-            }
-          },
-          {
-            "id": 9003,
-            "name": "Sponsor 3",
-            "logo": {
-              "id": 9103,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_434_5e7c3b7e5f.png"
-            }
-          },
-          {
-            "id": 9004,
-            "name": "Sponsor 4",
-            "logo": {
-              "id": 9104,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_435_50252786f7.png"
-            }
-          }
-        ],
-        "general": [
-          {
-            "id": 9005,
-            "name": "Sponsor 5",
-            "logo": {
-              "id": 9105,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_404_95ea1e5a4d.png"
-            }
-          },
-          {
-            "id": 9006,
-            "name": "Sponsor 6",
-            "logo": {
-              "id": 9106,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_372_5c8c5a7583.png"
-            }
-          },
-          {
-            "id": 9007,
-            "name": "Sponsor 7",
-            "logo": {
-              "id": 9107,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_388_e9e11314ed.png"
-            }
-          },
-          {
-            "id": 9008,
-            "name": "Sponsor 8",
-            "logo": {
-              "id": 9108,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_361_60c7a270d2.png"
-            }
-          },
-          {
-            "id": 9009,
-            "name": "Sponsor 9",
-            "logo": {
-              "id": 9109,
-              "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/logoipsum_440_65c61bb5e6.png"
-            }
-          }
-        ],
-        "sponsorNum": 9
+        "primary": [],
+        "general": [],
+        "sponsorNum": 0
       },
       "IsAccountClub": false
     },
     "video": {
-      "fixtureCategory": "International Cricket Demo Preview",
-      "groupingCategory": "International Cricket Demo Preview",
+      "fixtureCategory": "1st Grade",
+      "groupingCategory": "1st Grade",
       "metadata": {
         "title": "Top 5",
-        "titleSplit": ["Bowlers", ""],
+        "titleSplit": ["Bowlers"],
         "videoTitle": "Top 5 Bowlers",
         "compositionId": "CricketTop5Bowling",
-        "assetId": 7,
+        "assetId": 82,
         "assetTypeId": 3,
-        "frames": [],
-        "includeSponsors": true
+        "frames": [390],
+        "includeSponsors": false
       },
       "appearance": {
         "theme": {
-          "dark": "#111",
-          "white": "#FFF",
-          "primary": "#002855",
-          "secondary": "#00AEEF"
+          "dark": "#FFF",
+          "white": "#111",
+          "primary": "#00843d",
+          "secondary": "#ffcd00"
         },
-        "template": "TwoColumnClassic"
+        "template": "NightSession"
       },
       "media": {
         "HeroImage": {
@@ -452,7 +203,7 @@
           "markerPosition": ""
         },
         "audio": {
-          "url": "",
+          "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/Audiio_Marscott_Wild_Neon_Get_The_Gains_inst_3251aaa9af.mp3",
           "audioOption": null
         }
       },
@@ -465,15 +216,16 @@
           "CricketResultSingle": 1,
           "CricketBattingPerformances": 5,
           "CricketBowlingPerformances": 5,
-          "CricketTeamOfTheWeek": 2
+          "CricketTeamOfTheWeek": 2,
+          "CricketResultsLite": 4
         }
       },
       "templateVariation": {
-        "useBackground": "Texture",
-        "mode": "lightAlt",
+        "useBackground": "Luminance",
+        "mode": "darkAlt",
         "category": {
-          "slug": "TwoColumnClassic",
-          "name": "Classic Two Column ",
+          "slug": "NightSession",
+          "name": "Night Session",
           "divideFixturesBy": {
             "CricketUpcoming": 3,
             "CricketResults": 2,
@@ -483,161 +235,97 @@
             "CricketBowlingPerformances": 5,
             "CricketBattingPerformances": 5
           },
-          "bundleAudio": {
-            "id": 1,
-            "Name": "Basic",
-            "createdAt": "2023-09-27T10:36:24.428Z",
-            "updatedAt": "2025-06-15T04:50:57.910Z",
-            "publishedAt": "2023-09-27T10:36:25.639Z",
-            "audio_options": [
-              {
-                "id": 4,
-                "Name": "Better Start Now",
-                "createdAt": "2023-09-27T10:34:46.702Z",
-                "updatedAt": "2025-06-15T04:53:45.558Z",
-                "publishedAt": "2023-09-27T10:34:48.455Z",
-                "URL": "",
-                "CompositionID": "CricketLadder",
-                "ComponentName": "CricketLadder"
-              },
-              {
-                "id": 2,
-                "Name": "Fifteen on Me",
-                "createdAt": "2022-12-20T01:59:28.337Z",
-                "updatedAt": "2025-06-15T04:53:11.194Z",
-                "publishedAt": "2022-12-20T01:59:29.080Z",
-                "URL": "",
-                "CompositionID": "CricketUpcoming",
-                "ComponentName": "CricketUpcoming"
-              },
-              {
-                "id": 5,
-                "Name": "Get The Gains",
-                "createdAt": "2023-09-27T10:35:01.053Z",
-                "updatedAt": "2025-06-15T04:53:59.493Z",
-                "publishedAt": "2023-09-27T10:35:29.163Z",
-                "URL": "",
-                "CompositionID": "CricketTop5Bowling",
-                "ComponentName": "CricketTop5Bowling"
-              },
-              {
-                "id": 3,
-                "Name": "Groover",
-                "createdAt": "2022-12-20T01:59:34.014Z",
-                "updatedAt": "2025-06-15T04:53:28.656Z",
-                "publishedAt": "2022-12-20T01:59:34.670Z",
-                "URL": "",
-                "CompositionID": "CricketTop5Batting",
-                "ComponentName": "CricketTop5Batting"
-              },
-              {
-                "id": 1,
-                "Name": "Saltine",
-                "createdAt": "2022-12-12T05:19:56.353Z",
-                "updatedAt": "2025-06-15T04:50:50.079Z",
-                "publishedAt": "2022-12-12T05:19:57.408Z",
-                "URL": "",
-                "CompositionID": "CricketResults",
-                "ComponentName": "CricketResults"
-              },
-              {
-                "id": 16,
-                "Name": "BEECH LOVE",
-                "createdAt": "2024-06-05T04:31:26.640Z",
-                "updatedAt": "2026-01-05T09:04:09.788Z",
-                "publishedAt": "2024-06-07T12:45:32.118Z",
-                "URL": "",
-                "CompositionID": "CricketUpcoming",
-                "ComponentName": "CricketUpcoming"
-              },
-              {
-                "id": 17,
-                "Name": "FAY V",
-                "createdAt": "2024-06-05T04:33:33.970Z",
-                "updatedAt": "2024-06-07T12:48:03.161Z",
-                "publishedAt": "2024-06-07T12:47:53.394Z",
-                "URL": "",
-                "CompositionID": "WeekendResultsAFL",
-                "ComponentName": "Weekend Results"
-              }
-            ]
-          }
+          "bundleAudio": null
         },
         "video": {
-          "url": null,
-          "fallbackUrl": null,
-          "position": "left",
-          "size": "cover",
-          "loop": null,
-          "muted": true,
+          "url": "",
+          "fallbackUrl": "",
+          "position": "",
+          "size": "",
+          "loop": false,
+          "muted": false,
           "overlay": {
-            "color": "rgba(0,0,0,0.5)",
-            "opacity": 0.7
+            "color": "",
+            "opacity": 0
           },
-          "useOffthreadVideo": null,
-          "volume": 0.8,
-          "playbackRate": null
+          "volume": 0
         },
         "image": {
-          "url": null,
-          "ratio": null,
-          "width": null,
-          "height": null,
-          "type": "pan",
-          "direction": "left",
-          "overlayStyle": "vignette",
-          "gradientType": "linear",
-          "overlayOpacity": 0.3
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "type": "",
+          "direction": "",
+          "overlayStyle": {
+            "color": "",
+            "opacity": 0
+          },
+          "gradientType": "",
+          "overlayOpacity": 0,
+          "ratio": null
         },
-        "palette": "primary",
+        "palette": "primaryOnWhite",
         "gradient": {
-          "type": "primary",
-          "direction": "VERTICAL"
+          "type": "",
+          "direction": ""
         },
         "noise": {
-          "type": "floatingParticles"
+          "type": ""
         },
         "pattern": {
-          "type": "dots",
-          "animation": "none",
-          "scale": 0.75,
-          "rotation": null,
-          "opacity": 0.35,
-          "animationDuration": null,
-          "animationSpeed": 0.8
+          "type": "",
+          "animation": "",
+          "scale": 0,
+          "rotation": 0,
+          "opacity": 0,
+          "animationDuration": 0,
+          "animationSpeed": 0
         },
         "particle": {
-          "type": "lines",
-          "particleCount": "300",
-          "speed": 0.8,
-          "direction": "up",
-          "animation": "scale"
+          "type": "",
+          "particleCount": 0,
+          "speed": 0,
+          "direction": "",
+          "animation": ""
         },
-        "texture": {
-          "name": "Stadium 004",
-          "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/Chat_GPT_Image_Aug_12_2026_12_25_17_PM_68e4d8018e.png",
-          "repeat": "cover",
-          "scale": "100%",
-          "overlay": {
-            "opacity": 0.5,
-            "blendMode": "multiply"
-          }
-        },
+        "modeId": 4,
+        "luminanceId": 13,
         "luminance": {
-          "name": "Halftone Fade",
-          "url": null,
-          "asset": "plates/halftone-fade.png",
+          "url": "https://fixtura.s3.ap-southeast-2.amazonaws.com/test0074323_41179e1e7a.png",
           "map": {
             "kind": "theme",
             "preset": "brand"
           },
           "protection": "none",
-          "position": "center",
-          "size": "cover",
-          "opacity": 1
+          "supersampleScale": 1
         }
       }
     }
   },
-  "errors": []
+  "errors": [],
+  "orderingContext": {
+    "scopeKey": "account:723:association:7434",
+    "revision": 0,
+    "resolvedAt": "2026-11-12T03:46:13.176Z"
+  },
+  "organisation": {
+    "type": "association",
+    "id": 7434
+  },
+  "generationIdentity": "f86973af65d5b2e32f6a71508d74fe0feeb2b2be250d12e98158a19dda29b359",
+  "generationManifest": {
+    "orderingContext": {
+      "scopeKey": "account:723:association:7434",
+      "revision": 0,
+      "resolvedAt": "2026-11-12T03:46:13.176Z"
+    },
+    "organisation": {
+      "type": "association",
+      "id": 7434
+    },
+    "generationIdentity": "f86973af65d5b2e32f6a71508d74fe0feeb2b2be250d12e98158a19dda29b359",
+    "schedulerId": 620,
+    "renderId": 9189,
+    "fixtureIds": []
+  }
 }

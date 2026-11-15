@@ -546,7 +546,7 @@
           "primary": "#F60718",
           "secondary": "#03046B"
         },
-        "template": "BroadcastPro"
+        "template": "Basic"
       },
       "contentLayout": {
         "divideFixturesBy": {

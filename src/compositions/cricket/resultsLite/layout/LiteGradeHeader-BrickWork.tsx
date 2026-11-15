@@ -4,9 +4,10 @@ import { useAnimationContext } from "../../../../core/context/AnimationContext";
 import { useBrickworkTypography } from "../../../../templates/variants/brickwork/design";
 import { ResultMetaData } from "../../utils/primitives/ResultMetaData";
 
-const ON_BACKGROUND_COPY: ColorVariant = "onBackgroundMain";
+/** Grade sits on open background — same non-container title token as Brickwork main header. */
+const NON_CONTAINER_TITLE: ColorVariant = "onContainerTitle";
 
-/** Grade label only — no panel fill (same idea as Brickwork Results match header meta). */
+/** Grade label only — no panel fill. */
 export const LiteGradeHeaderBrickWork: React.FC<{
   gradeName: string;
   delay?: number;
@@ -21,7 +22,7 @@ export const LiteGradeHeaderBrickWork: React.FC<{
         value={gradeName.toUpperCase()}
         animation={{ ...copyIn, delay: delay + 1 }}
         className="text-center w-full"
-        variant={ON_BACKGROUND_COPY}
+        variant={NON_CONTAINER_TITLE}
         fontFamily={copyFont}
       />
     </div>

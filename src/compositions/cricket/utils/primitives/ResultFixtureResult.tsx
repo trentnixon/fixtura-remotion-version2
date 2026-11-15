@@ -5,7 +5,7 @@ import {
   ColorVariant,
 } from "../../../../components/typography/AnimatedText";
 import { AnimationConfig } from "../../../../components/typography/config/animations";
-import { AnimatedTextPrimitivePropsRequiredAnimation } from "./_types/AnimatedTextPrimitiveProps";
+import { AnimatedTextPrimitivePropsWithLetterAnimation } from "./_types/AnimatedTextPrimitiveProps";
 import { DEFAULT_VARIANT, DEFAULT_LETTER_ANIMATION } from "./_utils/constants";
 import { useFontFamily } from "./_utils/helpers";
 
@@ -14,7 +14,8 @@ export const ResultFixtureResult = ({
   animation,
   className,
   variant = DEFAULT_VARIANT,
-}: AnimatedTextPrimitivePropsRequiredAnimation) => {
+  letterAnimation = DEFAULT_LETTER_ANIMATION,
+}: AnimatedTextPrimitivePropsWithLetterAnimation) => {
   const fontFamily = useFontFamily();
 
   return (
@@ -24,7 +25,7 @@ export const ResultFixtureResult = ({
       fontFamily={fontFamily}
       className={className}
       animation={animation as AnimationConfig}
-      letterAnimation={DEFAULT_LETTER_ANIMATION}
+      letterAnimation={letterAnimation}
     >
       {value}
     </AnimatedText>

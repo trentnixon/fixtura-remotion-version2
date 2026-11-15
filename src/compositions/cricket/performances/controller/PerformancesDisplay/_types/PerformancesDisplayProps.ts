@@ -6,6 +6,10 @@ export interface PerformancesDisplayProps {
   performances: PerformanceData[];
   itemsPerScreen: number;
   screenIndex: number;
+  /** Top strong band (composition title) */
+  title?: string;
+  /** Bottom strong band (e.g. grouping category) */
+  footerLabel?: string;
 }
 
 export interface PerformancesDisplayWithSponsorsProps

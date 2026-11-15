@@ -13,7 +13,7 @@ Foundational utilities used app-wide: color systems, theme creation, data proces
 
 1. Roadmap → `src/core/utils/.docs/DevelopmentRoadMap.md`, `src/core/.docs/DevelopmentRoadMap.md`
 2. Docs → `src/core/utils/.docs/readMe.md`; subfolder docs: `colorSystem/.docs/`, `createThemeUtils/.docs/`, `designPalettes/.docs/`, `fonts/.docs/`
-3. Skills → `/.skills/architecture/core-utils-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md`
 4. Code reality → root files + subfolders (colorSystem, createThemeUtils, designPalettes, fonts)
 5. Tickets → `src/core/utils/.docs/Tickets.md`
 
@@ -54,7 +54,7 @@ Foundational utilities used app-wide: color systems, theme creation, data proces
 
 ## Required Skills
 
-- `/.skills/architecture/core-utils-folder.md` — Routing, compositionMapping, datasetProcessing; when to use vs colorSystem/createThemeUtils
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md` — Routing, compositionMapping, datasetProcessing; when to use vs colorSystem/createThemeUtils
 
 Related (subfolder agents for deep work):
 

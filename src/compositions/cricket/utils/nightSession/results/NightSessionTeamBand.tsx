@@ -62,14 +62,14 @@ export const NightSessionTeamBand: React.FC<{
             ) : null}
             <span className="score">{scores.current}</span>
           </span>
+          <span className="overs" data-empty={oversValue ? "false" : "true"}>
+            {oversValue ? (
+              <>
+                <span>{oversValue}</span> ov
+              </>
+            ) : null}
+          </span>
         </p>
-        <span className="overs" data-empty={oversValue ? "false" : "true"}>
-          {oversValue ? (
-            <>
-              <span>{oversValue}</span> ov
-            </>
-          ) : null}
-        </span>
       </div>
     </div>
   );

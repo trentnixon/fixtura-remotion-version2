@@ -10,6 +10,7 @@ export interface TeamsSectionProps {
   outerContainer: object;
   backgroundColor?: string;
   height?: number;
+  className?: string;
 }
 
 export interface HorizontalTeamsSectionProps {

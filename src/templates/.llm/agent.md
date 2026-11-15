@@ -13,7 +13,7 @@ Templates define composable video composition blueprints for the Fixtura Remotio
 
 1. Roadmap → `src/templates/.docs/DevelopmentRoadMap.md`
 2. Docs → `src/templates/.docs/readMe.md`, HowToCreateANewVariation.md, how-to.md
-3. Skills → `/.skills/architecture/`, `/.skills/workflows/`
+3. Skills → `../../../../../home/.cursor/skills/repos/remotion/README.md`, `../../../../../home/.cursor/skills/repos/remotion/README.md`
 4. Code reality → registry, base, types, variants
 5. Tickets → execution only (`src/templates/variants/.docs/Tickets.md`)
 
@@ -53,9 +53,9 @@ Templates define composable video composition blueprints for the Fixtura Remotio
 
 ## Required Skills
 
-- `/.skills/architecture/templates-folder-structure.md` — hierarchy, variant conventions, readMe rules
-- `/.skills/architecture/templates-base-folder.md` — BaseTemplate, provider stack, extension points
-- `/.skills/workflows/create-template-variant.md` — step-by-step new variant creation
+- `../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-templates-folder-structure/references/guide.md` — hierarchy, variant conventions, readMe rules
+- `../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-templates-base-folder/references/guide.md` — BaseTemplate, provider stack, extension points
+- `../../../../../home/.cursor/skills/repos/remotion/workflows/fixtura-remotion-create-template-variant/references/guide.md` — step-by-step new variant creation
 
 ## Module Map
 

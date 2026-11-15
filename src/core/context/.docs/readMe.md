@@ -4,7 +4,7 @@ React contexts that provide global data and configuration for templates and comp
 
 ## Skill
 
-- `.skills/architecture/core-context-folder.md` – Provider hierarchy, data flow, and when to add/modify contexts
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-context-folder/references/guide.md` – Provider hierarchy, data flow, and when to add/modify contexts
 
 ## Files
 

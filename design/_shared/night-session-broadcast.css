@@ -701,5 +701,5 @@
 }
 
 .night-session-canvas.night-session-intro .header-title {
-  color: var(--container-text, var(--contrast-performance-lead)) !important;
+  color: var(--header-text, var(--on-container-copy-no-bg, #fff)) !important;
 }

@@ -137,7 +137,11 @@ const broadcastProMatchupFixture = {
 };
 
 const broadcastProMatchupResultStack = {
-  className: "flex w-full flex-col gap-2",
+  className: "flex min-h-0 w-full flex-1 flex-col gap-2 overflow-hidden",
+};
+
+const broadcastProMatchupResultTeamSeparator = {
+  className: "flex w-full shrink-0 flex-col py-2",
 };
 
 const broadcastProMatchupRosterSidebar = {
@@ -258,6 +262,7 @@ export const broadcastProComponentStylesShared = {
 
   broadcastProMatchupFixture,
   broadcastProMatchupResultStack,
+  broadcastProMatchupResultTeamSeparator,
   broadcastProMatchupRosterSidebar,
   broadcastProMatchupSideFixtureHome,
   broadcastProMatchupSideFixtureAway,
@@ -330,6 +335,7 @@ export const broadcastProComponentStylesShared = {
   | "broadcastProCrestWellRosterAway"
   | "broadcastProMatchupFixture"
   | "broadcastProMatchupResultStack"
+  | "broadcastProMatchupResultTeamSeparator"
   | "broadcastProMatchupRosterSidebar"
   | "broadcastProMatchupSideFixtureHome"
   | "broadcastProMatchupSideFixtureAway"

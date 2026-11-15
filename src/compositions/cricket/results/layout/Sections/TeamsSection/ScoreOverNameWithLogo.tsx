@@ -4,6 +4,7 @@ import { useAnimationContext } from "../../../../../../core/context/AnimationCon
 
 import { TeamLogo } from "../../../../utils/primitives/TeamLogo";
 import { ResultTeamName } from "../../../../utils/primitives/ResultTeamName";
+import { mergeWithPriority } from "../../../../../../core/utils/classNames";
 import { TeamsSectionProps } from "./_types/TeamsSectionProps";
 import { truncateText } from "./_utils/helpers";
 import { resolveTeamMatchScore } from "../../../../utils/teamMatchScore";
@@ -17,6 +18,7 @@ export const ScoreOverNameWithLogo: React.FC<TeamsSectionProps> = ({
   awayTeamLogo,
   delay,
   outerContainer,
+  className,
 }) => {
   const { animations } = useAnimationContext();
   const TextAnimations = animations.text.main;
@@ -37,7 +39,10 @@ export const ScoreOverNameWithLogo: React.FC<TeamsSectionProps> = ({
   return (
     <AnimatedContainer
       type="full"
-      className="w-full flex justify-between items-center p-4"
+      className={mergeWithPriority(
+        "w-full flex justify-between items-center p-4",
+        className ?? "",
+      )}
       backgroundColor="none"
       style={outerContainer}
       animation={animations.container.main.itemContainer.containerIn}
@@ -46,7 +51,7 @@ export const ScoreOverNameWithLogo: React.FC<TeamsSectionProps> = ({
       <div className="flex w-full justify-between items-center space-x-8">
         <div className="flex-1 flex flex-col items-start space-y-4">
           <div className="flex flex-row items-center space-x-8 justify-start">
-            <div className={logoSize}>
+            <div className={`${logoSize} overflow-hidden rounded-lg`}>
               <TeamLogo
                 logo={homeTeamLogo || null}
                 teamName={homeTeam.name}
@@ -76,7 +81,7 @@ export const ScoreOverNameWithLogo: React.FC<TeamsSectionProps> = ({
               align="end"
               textAnimations={TextAnimations}
             />
-            <div className={logoSize}>
+            <div className={`${logoSize} overflow-hidden rounded-lg`}>
               <TeamLogo
                 logo={awayTeamLogo || null}
                 teamName={awayTeam.name}

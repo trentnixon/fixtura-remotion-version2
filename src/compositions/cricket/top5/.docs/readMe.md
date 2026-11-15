@@ -4,7 +4,7 @@ Top 5 ranked batters or bowlers compositions across multiple variants. Supports 
 
 ## Skill
 
-- `.skills/architecture/cricket-top5-folder.md` – Implementation guidance for this composition
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-top5-folder/references/guide.md` – Implementation guidance for this composition
 
 ## Files
 

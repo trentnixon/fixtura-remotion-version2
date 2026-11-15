@@ -222,6 +222,40 @@
   color: var(--container-text, var(--contrast-performance-lead)) !important;
 }
 
+/* Upcoming — grade + date schedule rails only (e.g. “U10 Mixed Friday”) */
+.night-session-canvas[data-upcoming]
+  .fixtures-grade-group
+  .fixtures-grade-rail.fixture-unit__rail {
+  border-color: var(--ns-performance-border) !important;
+  background: linear-gradient(
+      90deg,
+      transparent 0%,
+      color-mix(
+          in srgb,
+          var(--container-text-accent, var(--club-primary)) 6%,
+          transparent
+        )
+        58%,
+      color-mix(
+          in srgb,
+          var(--container-text-accent, var(--club-primary)) 14%,
+          transparent
+        )
+        100%
+    ),
+    var(
+      --ns-upcoming-grade-rail-bg,
+      var(--ns-performance-row-bg, var(--container-surface))
+    ) !important;
+  box-shadow: var(--container-inset) !important;
+}
+
+.night-session-canvas[data-upcoming] .fixtures-schedule-rail {
+  border-color: var(--ns-performance-border) !important;
+  background: var(--ns-performance-row-bg, var(--container-surface)) !important;
+  box-shadow: var(--container-inset) !important;
+}
+
 .night-session-canvas .comparison-band .team-band[data-club-team="true"] {
   border-top: 0 !important;
 }
@@ -701,5 +735,5 @@
 }
 
 .night-session-canvas.night-session-intro .header-title {
-  color: var(--container-text, var(--contrast-performance-lead)) !important;
+  color: var(--header-text, var(--on-container-copy-no-bg, #fff)) !important;
 }

@@ -10,6 +10,7 @@ const MatchStatus: React.FC<MatchStatusProps> = ({
   delay,
   height,
   outerContainer,
+  copyVariant = "onContainerCopy",
 }) => {
   const { selectedPalette, layout } = useThemeContext();
   const { animations } = useAnimationContext();
@@ -36,6 +37,8 @@ const MatchStatus: React.FC<MatchStatusProps> = ({
         <ResultFixtureResult
           value={result}
           animation={{ ...TextAnimations.copyIn, delay: 0 }}
+          letterAnimation="word"
+          variant={copyVariant}
         />
       </div>
     </AnimatedContainer>

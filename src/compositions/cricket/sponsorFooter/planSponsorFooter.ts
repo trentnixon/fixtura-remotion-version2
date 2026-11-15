@@ -1,7 +1,6 @@
 import { buildSingleItemFooterSponsors } from "../../../core/utils/sponsors";
 import {
   FOOTER_EXIT_ANIMATION_DURATION_FRAMES,
-  FOOTER_LOGO_GAP_PX,
   calculateFooterExitFrame,
 } from "../../../core/timing/sponsorFooterExitPolicy";
 import type { Timings } from "../../../core/types/data/common";
@@ -11,6 +10,7 @@ import type {
   SponsorsData,
 } from "../../../core/types/data/sponsors";
 import {
+  FOOTER_LOGO_GAP_PX,
   calculateFooterLogoBox,
   type FooterLogoBox,
 } from "./_utils/calculations";

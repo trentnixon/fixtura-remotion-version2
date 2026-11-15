@@ -47,19 +47,13 @@ export const ScorelineLedgerResultsLiteProfile: React.FC<
             <GradeHeader gradeName={gradeName} />
           ) : null}
           {sequence.fixtures.map((match, fixtureIndex) => (
-            <MatchCard
-              key={match.gameID}
-              match={match}
-              index={fixtureIndex}
-            />
+            <MatchCard key={match.gameID} match={match} index={fixtureIndex} />
           ))}
         </main>
       </AnimatedContainer>
       <CricketSponsorFooter
         sponsors={footerSponsors}
-        sponsorStripKey={
-          config.sponsorStripKey ?? themeKeys.sponsorStrip
-        }
+        sponsorStripKey={config.sponsorStripKey ?? themeKeys.sponsorStrip}
       />
     </div>
   );

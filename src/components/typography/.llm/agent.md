@@ -13,7 +13,7 @@ Animated, theme-aware typography primitives. AnimatedText supports type-based st
 
 1. Roadmap → `src/components/typography/.docs/DevelopmentRoadMap.md`
 2. Docs → `src/components/typography/.docs/readMe.md`, `config/.docs/README.md`, `config/animations/.docs/README.md`
-3. Skills → `/.skills/architecture/components-typography-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-typography-folder/references/guide.md`
 4. Code reality → `AnimatedText.tsx`, `config/` (animations, styles, variants), `types.ts`
 5. Tickets → execution only; component-level tickets in `src/components/.docs/Tickets.md`
 
@@ -52,14 +52,14 @@ Animated, theme-aware typography primitives. AnimatedText supports type-based st
 
 ## Required Skills
 
-- `/.skills/architecture/components-typography-folder.md` — AnimatedText; config (animations, styles, variants); letter/word splitting; when to add types or variants
-- `/.skills/architecture/components-folder-structure.md` — parent structure, ThemeContext/VideoDataContext integration
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-typography-folder/references/guide.md` — AnimatedText; config (animations, styles, variants); letter/word splitting; when to add types or variants
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-folder-structure/references/guide.md` — parent structure, ThemeContext/VideoDataContext integration
 
 Related (for consumers and shared dependencies):
 
-- `/.skills/architecture/components-easing-folder.md` — typography consumes easing for animations
-- `/.skills/architecture/components-animations-folder.md` — generic presets; typography has domain-specific config/animations
-- `/.skills/architecture/components-images-folder.md` — shared easing; different domain (images vs text)
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-easing-folder/references/guide.md` — typography consumes easing for animations
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-animations-folder/references/guide.md` — generic presets; typography has domain-specific config/animations
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-images-folder/references/guide.md` — shared easing; different domain (images vs text)
 
 ## Module Map
 

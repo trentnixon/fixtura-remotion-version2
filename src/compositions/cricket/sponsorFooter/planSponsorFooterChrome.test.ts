@@ -3,9 +3,9 @@ import { planSponsorFooterChrome } from "./planSponsorFooterChrome";
 
 describe("planSponsorFooterChrome", () => {
   it("hides when theme chrome is unset", () => {
-    expect(
-      planSponsorFooterChrome({ layoutFooterHeight: 120 }),
-    ).toEqual({ kind: "hidden" });
+    expect(planSponsorFooterChrome({ layoutFooterHeight: 120 })).toEqual({
+      kind: "hidden",
+    });
   });
 
   it("plans scoreline chrome with default strip key", () => {

@@ -13,7 +13,7 @@ Team roster compositions showing players, headers, sponsors, and metadata across
 
 ## Skill
 
-- `.skills/architecture/cricket-team-roster-folder.md` – Implementation guidance for this composition
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-team-roster-folder/references/guide.md` – Implementation guidance for this composition
 
 ## Relations
 

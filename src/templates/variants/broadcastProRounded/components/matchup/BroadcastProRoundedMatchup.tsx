@@ -16,6 +16,7 @@ import {
 import { getBroadcastProRoundedRosterSidebarWidth } from "../../../../../templates/types/broadcast-pro-rounded/roster-list-sizing";
 import { BroadcastProRoundedCrestWell } from "../crest/BroadcastProRoundedCrestWell";
 import { BroadcastProRoundedMatchupDivider } from "./BroadcastProRoundedMatchupDivider";
+import { BroadcastProRoundedMatchupResultTeamSeparator } from "./BroadcastProRoundedMatchupResultTeamSeparator";
 import { BroadcastProRoundedMatchupSide } from "./BroadcastProRoundedMatchupSide";
 
 export interface BroadcastProRoundedMatchupProps {
@@ -132,6 +133,7 @@ export const BroadcastProRoundedMatchup: React.FC<
     return (
       <div className={`${layoutClass} ${className}`.trim()} style={style}>
         {renderResultBlock("home", home)}
+        <BroadcastProRoundedMatchupResultTeamSeparator glass={glass} />
         {renderResultBlock("away", away)}
       </div>
     );

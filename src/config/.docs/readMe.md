@@ -4,7 +4,7 @@ Application-level configuration for the Remotion video composition system. Inten
 
 ## Skill
 
-- `.skills/architecture/config-folder.md` – Shared constants, layout defaults; when to add vs templates/types, routing, video data
+- `../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-config-folder/references/guide.md` – Shared constants, layout defaults; when to add vs templates/types, routing, video data
 
 ## Files
 

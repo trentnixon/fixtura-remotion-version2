@@ -4,7 +4,7 @@ Core-level components primarily for development/testing and shared rendering hel
 
 ## Skill
 
-- `.skills/architecture/core-components-folder.md` – Dev-only components; CompositionEntry; when to use vs src/components
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-components-folder/references/guide.md` – Dev-only components; CompositionEntry; when to use vs src/components
 
 ## Files
 

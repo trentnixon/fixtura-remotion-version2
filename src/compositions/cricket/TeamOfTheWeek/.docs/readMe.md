@@ -35,7 +35,7 @@ This folder contains comprehensive documentation for creating and understanding 
 
 ### 0. **Skill** (LLM-focused)
 
-- `.skills/architecture/cricket-team-of-the-week-folder.md` – Implementation guidance for this composition
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-team-of-the-week-folder/references/guide.md` – Implementation guidance for this composition
 
 ### 1. **[readMe.md](./readMe.md)** (LLM-focused)
 

@@ -14,6 +14,7 @@ import {
   shouldHideBroadcastProHeaderSecondary,
 } from "./headline";
 import { DEFAULT_BROADCAST_PRO_HEADLINE_SIZING } from "../../../types/broadcast-pro/headline-lockup";
+import { resolveCompositionHeaderTitle } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
 
 export const BroadcastProMainHeader = () => {
   const { layout, broadcastProHeadlineSizing } = useThemeContext();
@@ -63,7 +64,7 @@ export const BroadcastProMainHeader = () => {
 
   const titleBlock = (
     <BroadcastProHeadlineTitle
-      text={metadata.title}
+      text={resolveCompositionHeaderTitle(metadata.compositionId, metadata)}
       variant="mainHeader"
       letterAnimation="none"
       animation={TextAnimations.title}

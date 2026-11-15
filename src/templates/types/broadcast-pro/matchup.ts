@@ -6,7 +6,7 @@ import type { TeamLogo } from "../../../compositions/cricket/utils/primitives/_t
 
 export type BroadcastProMatchupTier = "fixture" | "result" | "roster";
 
-export type BroadcastProMatchupDivider = "vs" | "versus" | "none";
+export type BroadcastProMatchupDivider = "vs" | "versus" | "rule" | "none";
 
 export interface BroadcastProMatchupSideInput {
   teamName: string;
@@ -20,7 +20,7 @@ export const BROADCAST_PRO_MATCHUP_TIER_DIVIDER: Record<
   BroadcastProMatchupDivider
 > = {
   fixture: "vs",
-  result: "none",
+  result: "rule",
   roster: "versus",
 };
 

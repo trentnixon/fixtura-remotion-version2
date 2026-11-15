@@ -4,7 +4,7 @@ Type definitions for normalized data structures used across contexts, templates,
 
 ## Skill
 
-- `.skills/architecture/core-types-folder.md` – Structure, FixturaDataset schema, adding sport types or shared data shapes
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-types-folder/references/guide.md` – Structure, FixturaDataset schema, adding sport types or shared data shapes
 
 ## Child Modules
 

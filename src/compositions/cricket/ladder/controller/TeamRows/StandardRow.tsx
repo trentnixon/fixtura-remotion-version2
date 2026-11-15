@@ -22,7 +22,6 @@ export const StandardRow: React.FC<TeamRowProps> = ({
 }) => {
   const { data } = useVideoDataContext();
   const { animations } = useAnimationContext();
-  const { layout } = useThemeContext();
   const containerAnimation = animations.container.main.itemContainer;
   const { timings } = data;
 
@@ -45,10 +44,10 @@ export const StandardRow: React.FC<TeamRowProps> = ({
   }
 
   return (
-    <div className="overflow-hidden">
+    <div className="my-2 overflow-hidden">
       <AnimatedContainer
         type="full"
-        className={`${layout.borderRadius.container}`}
+        className="rounded-lg"
         backgroundColor="none"
         animation={containerAnimation.containerIn}
         animationDelay={delay}
@@ -61,6 +60,9 @@ export const StandardRow: React.FC<TeamRowProps> = ({
           bgColorClass={bgColorClass}
           LadderRowHeight={LadderRowHeight}
           place={position}
+          rowRadiusClass="rounded-lg"
+          teamLogoFit="cover"
+          teamLogoPlateClassName="p-1 bg-white/10"
         />
       </AnimatedContainer>
     </div>

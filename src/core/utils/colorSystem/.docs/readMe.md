@@ -4,7 +4,7 @@ Color system for generating standardized palettes, gradients, shadows, and perfo
 
 ## Skill
 
-- `.skills/architecture/color-system-folder.md` – Implementation guidance for this color system
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-color-system-folder/references/guide.md` – Implementation guidance for this color system
 
 ## Files
 

@@ -31,7 +31,8 @@ export const ResultStatementBrickWork: React.FC<
           value={resultSummary.homeTeam}
           animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
           variant="onContainerCopy"
-          className="text-center text-4xl font-normal tracking-wider"
+          className="text-center text-3xl font-normal tracking-wider"
+          letterAnimation="word"
         />
 
         {/* Result Word */}
@@ -40,6 +41,7 @@ export const ResultStatementBrickWork: React.FC<
           animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
           variant="onContainerCopy"
           className="text-center text-5xl font-semibold tracking-wider"
+          letterAnimation="word"
         />
 
         {/* Away Team */}
@@ -47,7 +49,8 @@ export const ResultStatementBrickWork: React.FC<
           value={resultSummary.awayTeam}
           animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
           variant="onContainerCopy"
-          className="text-center text-4xl font-normal tracking-wider"
+          className="text-center text-3xl font-normal tracking-wider"
+          letterAnimation="word"
         />
       </div>
     );

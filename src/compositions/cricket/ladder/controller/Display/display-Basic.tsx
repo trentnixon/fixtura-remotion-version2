@@ -1,5 +1,8 @@
 import React from "react";
-import TableHeader from "../../modules/TableHeader/header";
+import {
+  LadderGradeFooterBasic,
+  LadderStatsHeaderBasic,
+} from "../../modules/TableHeader/header-Basic";
 import StandardRow from "../TeamRows/StandardRow";
 import { useThemeContext } from "../../../../../core/context/ThemeContext";
 import { AnimatedContainer } from "../../../../../components/containers/AnimatedContainer";
@@ -8,6 +11,9 @@ import { useAnimationContext } from "../../../../../core/context/AnimationContex
 import { LadderDisplayProps } from "./_types/LadderDisplayProps";
 import { calculateRowDimensions } from "./_utils/calculations";
 
+/** Grade band below ladder rows (matches Basic upcoming bottom team-name strip) */
+const BASIC_LADDER_GRADE_FOOTER_PX = 52;
+
 export const LadderDisplayBasic: React.FC<LadderDisplayProps> = ({
   ladder,
 }) => {
@@ -15,42 +21,73 @@ export const LadderDisplayBasic: React.FC<LadderDisplayProps> = ({
   const { League, gradeName, bias, assignSponsors, primaryForScreen } = ladder;
   const { heights } = layout;
   const { animations } = useAnimationContext();
-  const containerAnimation = animations.container.main.itemContainer;
-  const { headerHeight, rowHeight } = calculateRowDimensions(
-    heights.asset,
+  const parentAnimation = animations.container.main.parent;
+  const itemAnimation = animations.container.main.itemContainer;
+
+  const { headerHeight: statsHeaderHeight, rowHeight } = calculateRowDimensions(
+    heights.asset - BASIC_LADDER_GRADE_FOOTER_PX,
     League.length,
   );
+
   return (
-    <div className="p-0 flex flex-col w-full h-full">
-      {/* <LadderHeader title={name} /> */}
+    <div className="flex h-full w-full flex-col p-0">
       <AnimatedContainer
         type="full"
-        className={`${layout.borderRadius.container} flex-1 flex flex-col mx-8 p-2 overflow-hidden`}
-        backgroundColor={undefined}
-        style={{
-          background: selectedPalette.container.backgroundTransparent.high,
-        }}
-        animation={containerAnimation.containerIn}
-        exitAnimation={containerAnimation.containerOut}
+        className="mx-8 flex min-h-0 flex-1 flex-col overflow-hidden"
+        backgroundColor="none"
+        animation={parentAnimation.containerIn}
+        animationDelay={0}
+        exitAnimation={parentAnimation.containerOut}
       >
-        <div>
-          <TableHeader title={gradeName} headerHeight={headerHeight} />
+        <AnimatedContainer
+          type="full"
+          className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-lg"
+          backgroundColor="none"
+          animation={itemAnimation.containerIn}
+          exitAnimation={itemAnimation.containerOut}
+        >
+          <div className="flex min-h-0 w-full flex-1 flex-col overflow-hidden rounded-lg">
+            <LadderStatsHeaderBasic
+              headerHeight={statsHeaderHeight}
+              delay={0}
+            />
 
-          <div className="flex-1 overflow-hidden">
-            {League.map((team, index) => (
-              <StandardRow
-                key={team.position}
-                team={team}
-                index={index}
-                totalTeams={League.length}
-                isBiasTeam={team.teamName === bias}
-                LadderRowHeight={rowHeight}
-              />
-            ))}
+            <AnimatedContainer
+              type="full"
+              className="flex min-h-0 flex-1 flex-col overflow-hidden p-2"
+              backgroundColor="none"
+              style={{
+                background: selectedPalette.container.backgroundTransparent.low,
+              }}
+              animation={itemAnimation.containerIn}
+              animationDelay={0}
+            >
+              <div className="min-h-0 flex-1 overflow-hidden">
+                {League.map((team, index) => (
+                  <StandardRow
+                    key={team.position}
+                    team={team}
+                    index={index}
+                    totalTeams={League.length}
+                    isBiasTeam={team.teamName === bias}
+                    LadderRowHeight={rowHeight}
+                  />
+                ))}
+              </div>
+            </AnimatedContainer>
+
+            <LadderGradeFooterBasic title={gradeName} delay={0} />
           </div>
-        </div>
+        </AnimatedContainer>
       </AnimatedContainer>
-      <div style={{ height: `${heights.footer}px` }}>
+
+      <div
+        className="w-full shrink-0 overflow-hidden"
+        style={{
+          height: `${heights.footer}px`,
+          maxHeight: `${heights.footer}px`,
+        }}
+      >
         <SponsorFooter
           assignSponsors={assignSponsors}
           primaryForScreen={primaryForScreen}

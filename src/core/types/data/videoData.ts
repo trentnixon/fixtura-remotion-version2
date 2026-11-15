@@ -8,10 +8,12 @@ export interface DivideFixturesBy {
   CricketLadder: number;
   CricketRoster: number;
   CricketResults: number;
+  CricketResultsLite?: number;
   CricketUpcoming: number;
   CricketResultSingle: number;
   CricketBattingPerformances?: number;
   CricketBowlingPerformances?: number;
+  CricketTeamOfTheWeek?: number;
 }
 
 // Video structure

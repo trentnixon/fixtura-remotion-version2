@@ -8,7 +8,7 @@ import { describe, it } from "node:test";
 /** Mirrors src/templates/types/broadcast-pro/matchup.ts */
 const BROADCAST_PRO_MATCHUP_TIER_DIVIDER = {
   fixture: "vs",
-  result: "none",
+  result: "rule",
   roster: "versus",
 };
 
@@ -23,8 +23,8 @@ describe("BroadcastProMatchupTier maps", () => {
     assert.equal(BROADCAST_PRO_MATCHUP_TIER_DIVIDER.fixture, "vs");
   });
 
-  it("maps result to no divider", () => {
-    assert.equal(BROADCAST_PRO_MATCHUP_TIER_DIVIDER.result, "none");
+  it("maps result to horizontal rule divider", () => {
+    assert.equal(BROADCAST_PRO_MATCHUP_TIER_DIVIDER.result, "rule");
   });
 
   it("maps roster to versus divider", () => {

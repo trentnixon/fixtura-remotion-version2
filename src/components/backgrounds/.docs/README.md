@@ -4,7 +4,7 @@ Centralized background rendering for compositions. Provides Solid, Gradient, Ima
 
 ## Skill
 
-- `.skills/architecture/components-backgrounds-folder.md` – BackgroundComponents, SelectTemplateBackground; variants, TemplateVariationAdapter; overlay system
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-backgrounds-folder/references/guide.md` – BackgroundComponents, SelectTemplateBackground; variants, TemplateVariationAdapter; overlay system
 
 ## Files
 

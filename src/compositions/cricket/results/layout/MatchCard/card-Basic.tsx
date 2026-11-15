@@ -9,6 +9,7 @@ import {
   calculateSectionHeights,
   calculateDelays,
 } from "./_utils/calculations";
+import { BasicResultsCardShell } from "./BasicResultsCardShell";
 
 const MatchCardBasic: React.FC<MatchCardProps> = ({
   match,
@@ -25,9 +26,7 @@ const MatchCardBasic: React.FC<MatchCardProps> = ({
   const { baseDelay, statsDelay, headerDelay } = calculateDelays(delay);
 
   return (
-    <div className="rounded-lg w-auto mx-8 overflow-hidden h-full">
-      {/* Section 1: Team scores and names */}
-
+    <BasicResultsCardShell>
       <ScoreOverNameWithLogo
         type={match.type}
         homeTeam={match.homeTeam}
@@ -37,6 +36,7 @@ const MatchCardBasic: React.FC<MatchCardProps> = ({
         delay={baseDelay}
         outerContainer={{
           height: teamsHeight,
+          background: "transparent",
         }}
       />
 
@@ -70,10 +70,11 @@ const MatchCardBasic: React.FC<MatchCardProps> = ({
         ground={match.ground}
         height={headerHeight}
         delay={headerDelay}
-        backgroundColor={"transparent"}
-        CopyVariant="onContainerCopyNoBg"
+        backgroundColor={selectedPalette.container.backgroundTransparent.subtle}
+        className="mx-2 mb-2 mt-2 rounded-lg"
+        CopyVariant="onContainerCopy"
       />
-    </div>
+    </BasicResultsCardShell>
   );
 };
 

@@ -9,5 +9,6 @@ export interface TeamsSectionProps {
   delay: number;
   outerContainer?: object;
   backgroundColor?: string;
+  /** When omitted, section hugs content (Basic result single shell). */
   height?: number;
 }

@@ -73,6 +73,8 @@ export interface BroadcastProRoundedThemeComponentStyles {
   broadcastProRoundedMatchupFixture?: ComponentStyle;
   /** Vertical stack matchup shell (Results). */
   broadcastProRoundedMatchupResultStack?: ComponentStyle;
+  /** Horizontal rule between home and away on Results cards. */
+  broadcastProRoundedMatchupResultTeamSeparator?: ComponentStyle;
   /** Sidebar matchup column (Roster team cards). */
   broadcastProRoundedMatchupRosterSidebar?: ComponentStyle;
   /** Fixture matchup home side slot. */

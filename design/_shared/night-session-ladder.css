@@ -453,6 +453,12 @@
   height: auto;
 }
 
+.night-session-canvas
+  .ladder-row[data-logo-band-bg="true"]
+  > .team-band-logo-bg {
+  opacity: 0.3;
+}
+
 .night-session-canvas .ladder-row {
   position: relative;
   flex: 0 0 auto;

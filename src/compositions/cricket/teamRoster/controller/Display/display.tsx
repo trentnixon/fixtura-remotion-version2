@@ -15,32 +15,29 @@ import {
   DEFAULT_CONTAINER_ANIMATION,
   DEFAULT_CONTAINER_EXIT_ANIMATION,
 } from "./_utils/animations";
-import { getAvailableHeight, getBackgroundColor } from "./_utils/helpers";
+import { getBackgroundColor } from "./_utils/helpers";
 import {
   ACCOUNT_TEAM_LOGO_SIZE,
   AGAINST_TEAM_LOGO_SIZE,
 } from "./_utils/constants";
 
 const RosterDisplay: React.FC<RosterDisplayProps> = ({ roster }) => {
-  const { layout, selectedPalette } = useThemeContext();
-  const availableHeight = getAvailableHeight(layout.heights);
+  const { selectedPalette } = useThemeContext();
   const backgroundColor = getBackgroundColor(selectedPalette);
 
   return (
-    <div className="p-0 flex flex-col w-full h-full">
+    <div className="flex h-full w-full flex-col justify-center p-0">
       <AnimatedContainer
         type="full"
-        className="flex-1 flex flex-col mx-16 rounded-lg overflow-hidden"
+        className="mx-8 flex w-full shrink-0 flex-col overflow-hidden"
         backgroundColor="none"
         animation={DEFAULT_CONTAINER_ANIMATION}
         animationDelay={0}
         exitAnimation={DEFAULT_CONTAINER_EXIT_ANIMATION}
       >
-        <div
-          className="w-full flex flex-col justify-center rounded-xl"
-          style={{ height: `${availableHeight}px` }}
-        >
+        <div className="flex w-full shrink-0 flex-col overflow-hidden rounded-lg">
           <TwoMetaValuesSubtleWrapper
+            bandRadius="top"
             values={[
               formatDate(roster.date),
               truncateText(formatGroundLocation(roster.ground), 50),
@@ -48,23 +45,26 @@ const RosterDisplay: React.FC<RosterDisplayProps> = ({ roster }) => {
           />
 
           <div
-            className="flex flex-row gap-2 justify-between items-center "
-            style={{ backgroundColor: backgroundColor }}
+            className="flex shrink-0 flex-row items-center justify-between gap-2 py-10"
+            style={{ backgroundColor }}
           >
-            <RosterPlayerList roster={roster} gap="gap-4" />
-            <div className="flex flex-col gap-4 p-4">
+            <RosterPlayerList roster={roster} gap="gap-4" paddingClass="p-4" />
+            <div className="flex shrink-0 flex-col gap-2 p-3">
               <AccountTeamLarge
                 roster={roster}
                 logoSize={ACCOUNT_TEAM_LOGO_SIZE}
+                compact
               />
               <VS variant="onContainerCopy" />
               <AgainstTeamLarge
                 roster={roster}
                 logoSize={AGAINST_TEAM_LOGO_SIZE}
+                compact
               />
             </div>
           </div>
           <TwoMetaValuesSubtleWrapper
+            bandRadius="bottom"
             values={[roster.gradeName, roster.round]}
           />
         </div>

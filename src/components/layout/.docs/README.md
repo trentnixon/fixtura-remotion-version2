@@ -4,7 +4,7 @@ Reusable layout primitives for assembling scenes: screen containers, headers, ti
 
 ## Skill
 
-- `.skills/architecture/components-layout-folder.md` – screen (OneColumn), header, titleScreen, sponsors; RouteToComposition; slot composition pattern
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-layout-folder/references/guide.md` – screen (OneColumn), header, titleScreen, sponsors; RouteToComposition; slot composition pattern
 
 ## Files
 

@@ -4,7 +4,7 @@ Animated image component with entry/exit animations, aspect-ratio control, and f
 
 ## Skill
 
-- `.skills/architecture/components-images-folder.md` – AnimatedImage; config/animations; useDualImageAnimation; when to add animation types
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-images-folder/references/guide.md` – AnimatedImage; config/animations; useDualImageAnimation; when to add animation types
 
 ## Files
 

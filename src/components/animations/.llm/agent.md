@@ -13,7 +13,7 @@ The animations folder provides lightweight, generic animation configuration util
 
 1. Roadmap → `src/components/.docs/DevelopmentRoadMap.md` (animations is a subfolder; no dedicated roadmap)
 2. Docs → `src/components/animations/.docs/README.md`, `config/.docs/README.md`
-3. Skills → `/.skills/architecture/components-animations-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-animations-folder/references/guide.md`
 4. Code reality → `config/variants.ts`
 5. Tickets → execution only; component-level tickets in `src/components/.docs/Tickets.md`
 
@@ -49,14 +49,14 @@ The animations folder provides lightweight, generic animation configuration util
 
 ## Required Skills
 
-- `/.skills/architecture/components-animations-folder.md` — generic animation configs, getAnimationConfig; when to use vs domain-specific
-- `/.skills/architecture/components-folder-structure.md` — parent structure, cross-cutting concerns, animation system choice
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-animations-folder/references/guide.md` — generic animation configs, getAnimationConfig; when to use vs domain-specific
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-folder-structure/references/guide.md` — parent structure, cross-cutting concerns, animation system choice
 
 Related (for routing, not direct use in animations):
 
-- `/.skills/architecture/components-containers-folder.md` — frame-accurate container animations
-- `/.skills/architecture/components-images-folder.md` — image entry/exit animations
-- `/.skills/architecture/components-typography-folder.md` — typography animations
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-containers-folder/references/guide.md` — frame-accurate container animations
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-images-folder/references/guide.md` — image entry/exit animations
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-typography-folder/references/guide.md` — typography animations
 
 ## Module Map
 

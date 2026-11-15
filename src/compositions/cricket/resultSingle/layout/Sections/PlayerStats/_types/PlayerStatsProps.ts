@@ -19,7 +19,7 @@ export type PlayerStat = {
 export interface PlayerStatsProps {
   homeTeam: Team;
   awayTeam: Team;
-  height: number;
+  height?: number;
   delay: number;
   maxPlayersPerStat?: number;
   matchType?: string;
@@ -29,7 +29,7 @@ export interface PlayerStatsProps {
 // Props for club-only player stats component
 export interface PlayerStatsClubOnlyProps {
   match: MatchResult;
-  height: number;
+  height?: number;
   delay: number;
   maxPlayersPerStat?: number;
   matchType?: string;

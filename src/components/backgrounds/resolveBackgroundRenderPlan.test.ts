@@ -4,11 +4,8 @@ import { basicTheme } from "../../templates/variants/basic/theme";
 import { resolveBackgroundRenderPlan } from "./resolveBackgroundRenderPlan";
 
 describe("resolveBackgroundRenderPlan", () => {
-  const palette = createColorSystem(
-    "#003366",
-    "#ffcc00",
-    basicTheme.mode.dark,
-  ).palettes.primary;
+  const palette = createColorSystem("#003366", "#ffcc00", basicTheme.mode.dark)
+    .palettes.primary;
 
   it("passes through solid ingress without luminance plan", () => {
     const plan = resolveBackgroundRenderPlan({

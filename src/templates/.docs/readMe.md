@@ -4,9 +4,9 @@ Templates define composable video composition blueprints. Variants extend a base
 
 ## Skill
 
-- `.skills/architecture/templates-folder-structure.md` – Implementation guidance for templates and variants
-- `.skills/architecture/templates-base-folder.md` – BaseTemplate, provider stack, extension points
-- `.skills/workflows/create-template-variant.md` – Step-by-step workflow for creating new variants
+- `../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-templates-folder-structure/references/guide.md` – Implementation guidance for templates and variants
+- `../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-templates-base-folder/references/guide.md` – BaseTemplate, provider stack, extension points
+- `../../../../../home/.cursor/skills/repos/remotion/workflows/fixtura-remotion-create-template-variant/references/guide.md` – Step-by-step workflow for creating new variants
 
 ## Files
 

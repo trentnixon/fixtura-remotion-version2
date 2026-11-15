@@ -4,7 +4,7 @@ Curated design palettes assembled from color variations, text, background, utili
 
 ## Skill
 
-- `.skills/architecture/design-palettes-folder.md` – Implementation guidance for this folder
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-design-palettes-folder/references/guide.md` – Implementation guidance for this folder
 
 ## Files
 

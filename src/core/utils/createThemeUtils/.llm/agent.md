@@ -13,7 +13,7 @@ Utilities to produce application themes from primary and secondary color inputs.
 
 1. Roadmap → `src/core/utils/.docs/DevelopmentRoadMap.md`, `src/core/.docs/DevelopmentRoadMap.md` (consolidation with colorSystem noted)
 2. Docs → `src/core/utils/createThemeUtils/.docs/readMe.md`, `core/.docs/readMe.md`, `generators/.docs/readMe.md`
-3. Skills → `/.skills/architecture/create-theme-utils-folder.md`, `/.skills/architecture/core-utils-folder.md`
+3. Skills → `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-create-theme-utils-folder/references/guide.md`, `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md`
 4. Code reality → `index.ts`, `core/` (types, baseManipulation), `generators/` (utilityColors, gradientUtils, textUtils, backgroundUtils, shadowUtils, contrastUtils, paletteGenerators)
 5. Tickets → `src/core/utils/.docs/Tickets.md` (TKT-2025-011: themeColorUtils merge with colorSystem/designPalettes)
 
@@ -53,8 +53,8 @@ Utilities to produce application themes from primary and secondary color inputs.
 
 ## Required Skills
 
-- `/.skills/architecture/create-theme-utils-folder.md` — Implementation guidance for this folder
-- `/.skills/architecture/core-utils-folder.md` — When to use createThemeUtils vs colorSystem, designPalettes, compositionMapping
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-create-theme-utils-folder/references/guide.md` — Implementation guidance for this folder
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md` — When to use createThemeUtils vs colorSystem, designPalettes, compositionMapping
 
 Related (consumers and dependencies):
 

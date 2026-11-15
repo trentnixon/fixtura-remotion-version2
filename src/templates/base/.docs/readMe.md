@@ -4,7 +4,7 @@ Provides the foundational layout, shared components, and theme contract that all
 
 ## Skill
 
-- `.skills/architecture/templates-base-folder.md` – Provider stack, BaseTemplateLayout sequencing, extension points
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-templates-base-folder/references/guide.md` – Provider stack, BaseTemplateLayout sequencing, extension points
 
 ## Files
 

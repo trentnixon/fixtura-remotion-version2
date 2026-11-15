@@ -37,7 +37,9 @@ Studio path: Basic template, dataset Results. Other templates have no key yet, s
 
 ## Basic layout
 
-The content wrapper (`display-Basic.tsx`) is the asset-height column. It is `justify-center`, `px-8` (32px left and right, same inset as full Results `mx-8` on each match card), and `gap-[30px]` between fixtures. Rows are only as tall as their content. Four fixtures per screen (`RESULTS_LITE_PER_SCREEN`).
+The content wrapper (`display-Basic.tsx`) is the asset-height column. It is `justify-center`, `px-8` (32px left and right, same inset as full Results `mx-8` on each match card), and `gap-[30px]` between fixtures. Rows are only as tall as their content.
+
+**Fixtures per screen** come from `video.contentLayout.divideFixturesBy.CricketResultsLite` (e.g. `4` in sample JSON). If that key is missing or invalid, the code falls back to `RESULTS_LITE_PER_SCREEN` (4), then an optional per-variant override on `RESULTS_LITE_VARIANT_CONFIG.fixturesPerScreen`.
 
 Each fixture (`LiteMatchCard.tsx`):
 
@@ -60,10 +62,10 @@ Modes come from the template, not from this asset: `video.templateVariation.mode
 | Piece            | Token                                                    | What it does                                                                                                                                             |
 | ---------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Cell fill        | `selectedPalette.container.backgroundTransparent.strong` | Mode container background at strong alpha. Light and light alt share a light container. Dark and dark alt share a dark container.                        |
-| Names and scores | `onContainerCopy`                                        | Mode copy color, contrast-checked against the container.                                                                                                 |
-| Grade            | `onContainerTitle`                                       | Same token as the Basic header title. Alt modes invert this color. It is not contrast-checked against the cell, because the grade sits outside the cell. |
+| Names and scores | `onContainerCopyNoBg`                                    | Non-container copy (`copyNoBg`); same as full Results player rows with no cell fill. Alt modes flip with title/copyNoBg.                              |
+| Grade            | `onContainerTitle`                                       | Same token as the Basic header title. Alt modes invert this color. Grade sits outside any filled cell.                                                   |
 
-Do not paint both columns with one shared background and a hairline. The division is two filled cells plus the 8px inner gap and the 1px border.
+Fixture rows use open layout (`backgroundColor="none"` on the row container). Do not use `onContainerCopy` or `onBackgroundMain` for team names or scores.
 
 ## Logos
 
@@ -98,7 +100,7 @@ To add a template:
 1. Add `src/compositions/cricket/resultsLite/<template>.tsx` and a display/card pair. Keep the content contract: grade, logos, names, scores. Drop date, ground, time, and player lines.
 2. Export it from `resultsLite/index.tsx`.
 3. Add the key on `CricketResultsLite` in `src/compositions/cricket/index.tsx`. The key must match the lowercased template id (`classic`, `broadcastpro`, `nightsession`, and so on).
-4. Restyle the card for that template. Keep the mode tokens (`backgroundTransparent.strong`, `onContainerCopy`, `onContainerTitle`) unless that template already resolves container color a different way.
+4. Restyle the card for that template. Copy on open background uses non-container tokens (`onContainerCopyNoBg`, `onContainerTitle`). Use `onContainerCopy` only where copy sits on a filled container.
 5. Point a sample at `compositionId: "CricketResultsLite"` with `appearance.template` set to the new template. The studio list name stays `Results`.
 
 ## Decisions, in the order they settled
@@ -115,4 +117,4 @@ To add a template:
 10. Cells use `overflow-hidden` so the logo entrance stays inside.
 11. Rows are content height. Vertical gap is the class `gap-[30px]`. The stack is `justify-center` in the asset-height area.
 12. The 32px side inset lives once, on the content wrapper (`px-8`), matching full Results’ `mx-8` on each card. It is not also on each row.
-13. Inside the cell, copy uses `onContainerCopy`. The grade uses `onContainerTitle`, same as the Basic title.
+13. Team names and scores use `onContainerCopyNoBg`. The grade uses `onContainerTitle`, same as the Basic title.

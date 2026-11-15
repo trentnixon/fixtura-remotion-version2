@@ -54,7 +54,7 @@ Related: TKT-2025-015, TKT-2025-014 (components skill pattern), Feature Document
 
 ### Overview
 
-Create architecture skills for core folders that lack them. Add Skill section to each folder readMe; ensure skills are discoverable via `.skills/architecture/index.md`.
+Create architecture skills for core folders that lack them. Add Skill section to each folder readMe; ensure skills are discoverable via `../../../../../home/.cursor/skills/repos/remotion/architecture/legacy-index.md`.
 
 ### What We Need to Do
 

@@ -4,7 +4,7 @@ Lightweight animation configuration utilities for generic usage across the compo
 
 ## Skill
 
-- `.skills/architecture/components-animations-folder.md` – Generic animation configs, getAnimationConfig; when to use vs domain-specific systems
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-animations-folder/references/guide.md` – Generic animation configs, getAnimationConfig; when to use vs domain-specific systems
 
 ## Files
 

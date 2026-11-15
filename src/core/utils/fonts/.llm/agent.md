@@ -13,7 +13,7 @@ Font loading and registration utilities for Remotion videos. Loads fonts from lo
 
 1. Roadmap → `src/core/utils/.docs/DevelopmentRoadMap.md` (fonts not explicitly listed; generic utils roadmap)
 2. Docs → `src/core/utils/fonts/.docs/readMe.md`
-3. Skills → `/.skills/architecture/fonts-folder.md`, `/.skills/architecture/core-utils-folder.md`
+3. Skills → `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-fonts-folder/references/guide.md`, `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md`
 4. Code reality → `fontLoader.ts`, `index.ts`
 5. Tickets → `src/core/utils/.docs/Tickets.md`
 
@@ -51,8 +51,8 @@ Font loading and registration utilities for Remotion videos. Loads fonts from lo
 
 ## Required Skills
 
-- `/.skills/architecture/fonts-folder.md` — Implementation guidance for this folder
-- `/.skills/architecture/core-utils-folder.md` — When to use fonts vs other utils
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-fonts-folder/references/guide.md` — Implementation guidance for this folder
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md` — When to use fonts vs other utils
 
 Related (consumers and dependencies):
 

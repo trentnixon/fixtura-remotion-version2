@@ -26,6 +26,7 @@ export type NightSessionBandTokens = {
   "--ns-roster-index-text": string;
   "--ns-grade-rail-gradient-mid": string;
   "--ns-grade-rail-gradient-end": string;
+  "--ns-upcoming-grade-rail-bg": string;
 };
 
 export const resolveNightSessionBandTokens = (
@@ -61,8 +62,8 @@ export const resolveNightSessionBandTokens = (
       ? "rgb(10 12 14 / 95%)"
       : "rgb(255 255 255 / 95%)",
     "--ns-performance-row-bg": isDark
-      ? "rgb(10 12 14 / 65%)"
-      : "rgb(243 240 234 / 35%)",
+      ? "rgb(10 12 14 / 75%)"
+      : "rgb(243 240 234 / 75%)",
     "--ns-performance-border": isDark
       ? "rgb(255 255 255 / 10%)"
       : "rgb(8 11 13 / 12%)",
@@ -76,5 +77,8 @@ export const resolveNightSessionBandTokens = (
     "--ns-roster-index-text": ensureContrast(rosterIndexPanelSolid, accent),
     "--ns-grade-rail-gradient-mid": `color-mix(in srgb, ${accent} 10%, transparent)`,
     "--ns-grade-rail-gradient-end": `color-mix(in srgb, ${accent} 32%, transparent)`,
+    "--ns-upcoming-grade-rail-bg": isDark
+      ? "rgb(6 8 10 / 88%)"
+      : `color-mix(in srgb, ${containerCopy.surfaceSolid} 88%, transparent)`,
   };
 };

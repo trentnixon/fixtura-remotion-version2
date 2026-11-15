@@ -4,7 +4,7 @@ Reusable building blocks for Remotion video compositions. Theme-aware via ThemeC
 
 ## Skill
 
-- `.skills/architecture/components-folder-structure.md` – Implementation guidance for components directory; ThemeContext/VideoDataContext; cross-cutting concerns; composition flow
+- `../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-folder-structure/references/guide.md` – Implementation guidance for components directory; ThemeContext/VideoDataContext; cross-cutting concerns; composition flow
 
 ## Files
 

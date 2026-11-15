@@ -168,6 +168,10 @@
   text-align: center;
   text-transform: uppercase;
   text-wrap: balance;
+  color: var(
+    --header-text,
+    var(--on-container-copy-no-bg, rgb(244 243 241 / 96%))
+  );
 }
 
 .night-session-intro__sponsors {

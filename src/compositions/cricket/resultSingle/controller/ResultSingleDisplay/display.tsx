@@ -10,16 +10,10 @@ const ResultSingleDisplay: React.FC<ResultSingleDisplayProps> = ({ match }) => {
   const { layout } = useThemeContext();
   const { heights } = layout;
   const { isAccountClub } = useVideoDataContext();
-  // Full height is available for a single match
-  const availableHeight = heights.asset;
 
   return (
-    <div className="flex flex-col h-full w-full">
-      {/* Match result container */}
-      <div
-        className="w-full flex flex-col justify-center"
-        style={{ height: `${availableHeight}px` }}
-      >
+    <div className="flex h-full w-full flex-col">
+      <div className="flex min-h-0 w-full min-w-0 flex-1 flex-col justify-center overflow-hidden px-8">
         {isAccountClub ? (
           <MatchCardClubOnlyBasic match={match} />
         ) : (

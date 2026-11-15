@@ -4,7 +4,7 @@ Utilities to produce application themes from primary and secondary color inputs.
 
 ## Skill
 
-- `.skills/architecture/create-theme-utils-folder.md` – Implementation guidance for this folder
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-create-theme-utils-folder/references/guide.md` – Implementation guidance for this folder
 
 ## Files
 

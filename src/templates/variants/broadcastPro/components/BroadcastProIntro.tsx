@@ -9,6 +9,7 @@ import {
   BroadcastProHeadlineSecondary,
   BroadcastProHeadlineTitle,
 } from "./headline";
+import { resolveCompositionHeaderTitle } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
 
 export const BroadcastProIntro: React.FC = () => {
   const { club, metadata } = useVideoDataContext();
@@ -36,7 +37,7 @@ export const BroadcastProIntro: React.FC = () => {
       }
       Title={
         <BroadcastProHeadlineTitle
-          text={metadata.title}
+          text={resolveCompositionHeaderTitle(metadata.compositionId, metadata)}
           variant="intro"
           letterAnimation="word"
           animation={TextAnimations.mainTitle}

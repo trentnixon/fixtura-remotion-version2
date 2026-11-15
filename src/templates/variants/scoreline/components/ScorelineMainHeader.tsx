@@ -3,7 +3,10 @@ import { Img } from "remotion";
 import { useVideoDataContext } from "../../../../core/context/VideoDataContext";
 import { useThemeContext } from "../../../../core/context/ThemeContext";
 import { ScorelineCreaseMarkup } from "./crease/ScorelineCreaseMarkup";
-import { resolveScorelineHeaderDefaults } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
+import {
+  resolveCompositionHeaderTitle,
+  resolveScorelineHeaderDefaults,
+} from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
 
 export const ScorelineMainHeader: React.FC = () => {
   const { selectedPalette } = useThemeContext();
@@ -17,7 +20,7 @@ export const ScorelineMainHeader: React.FC = () => {
     metadata.title ||
     metadata.titleSplit?.join(" · ") ||
     headerDefaults.eyebrow;
-  const title = metadata.videoTitle || metadata.title || headerDefaults.title;
+  const title = resolveCompositionHeaderTitle(metadata.compositionId, metadata);
 
   return (
     <header className="scoreline-header">

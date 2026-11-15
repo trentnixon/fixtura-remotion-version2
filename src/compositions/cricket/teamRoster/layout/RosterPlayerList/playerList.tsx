@@ -12,10 +12,11 @@ const RosterPlayerList: React.FC<RosterPlayerListProps> = ({
   roster,
   className = DEFAULT_PLAYER_LIST_CLASSNAME,
   gap = DEFAULT_PLAYER_LIST_GAP,
+  paddingClass = "p-8",
 }) => {
   return (
-    <div className="flex-grow">
-      <div className={`flex flex-col p-8 ${gap}`}>
+    <div className="min-w-0 flex-1">
+      <div className={`flex flex-col ${paddingClass} ${gap}`}>
         {roster.teamRoster.map((player, index) => (
           <RosterPlayerName
             key={index}

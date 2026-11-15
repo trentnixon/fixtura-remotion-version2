@@ -4,7 +4,7 @@ Foundational utilities: color systems, theme creation, data processing, environm
 
 ## Skill
 
-- `.skills/architecture/core-utils-folder.md` – Routing, compositionMapping, datasetProcessing; when to use vs colorSystem/createThemeUtils
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md` – Routing, compositionMapping, datasetProcessing; when to use vs colorSystem/createThemeUtils
 
 ## Files
 

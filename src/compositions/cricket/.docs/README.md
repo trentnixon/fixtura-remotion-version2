@@ -4,7 +4,7 @@ Cricket feature compositions and modules. Contains multiple composition families
 
 ## Skill
 
-- `.skills/architecture/cricket-compositions-feature.md` – Feature-level implementation guidance for cricket compositions
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-compositions-feature/references/guide.md` – Feature-level implementation guidance for cricket compositions
 
 ## Design system docs
 

@@ -17,8 +17,10 @@ import type { ColorVariant } from "../../../../components/typography/AnimatedTex
 
 const LOGO_SIZE = 88;
 
-/** Names, scores, and fixture status tags sit on the page background — not container copy. */
-const ON_BACKGROUND_COPY: ColorVariant = "onBackgroundMain";
+/** Copy on the open page (no filled cell) — non-container mode, not `onContainerCopy`. */
+const NON_CONTAINER_COPY: ColorVariant = "onContainerCopyNoBg";
+/** Grade line matches Basic header title token (inverts in alt modes). */
+const NON_CONTAINER_TITLE: ColorVariant = "onContainerTitle";
 
 /** Centered fixture status labels (e.g. Abandoned). */
 const FIXTURE_STATUS_TAG_CLASS = "text-center w-full";
@@ -62,7 +64,7 @@ const MatchSide: React.FC<{
       delay={delay}
       align={isEnd ? "start" : "end"}
       textAnimations={{ copyIn }}
-      variant={ON_BACKGROUND_COPY}
+      variant={NON_CONTAINER_COPY}
       scoreClassName="leading-none shrink-0"
       currentScoreClassName="!text-6xl"
     />
@@ -91,7 +93,7 @@ const MatchSide: React.FC<{
         value={name.toUpperCase()}
         animation={{ ...copyIn, delay: delay + 2 }}
         className={`w-full !leading-tight ${isEnd ? "text-left" : "text-right"}`}
-        variant={ON_BACKGROUND_COPY}
+        variant={NON_CONTAINER_COPY}
       />
     </div>
   );
@@ -129,7 +131,7 @@ export const LiteMatchCard: React.FC<{
             value={gradeHeader.toUpperCase()}
             animation={{ ...copyIn, delay: delay + 1 }}
             className="text-center w-full"
-            variant={ON_BACKGROUND_COPY}
+            variant={NON_CONTAINER_TITLE}
           />
         </div>
       ) : null}
@@ -139,7 +141,7 @@ export const LiteMatchCard: React.FC<{
             value="ABANDONED"
             animation={{ ...copyIn, delay: delay + 1 }}
             className={FIXTURE_STATUS_TAG_CLASS}
-            variant={ON_BACKGROUND_COPY}
+            variant={NON_CONTAINER_COPY}
           />
         ) : null}
         <AnimatedContainer

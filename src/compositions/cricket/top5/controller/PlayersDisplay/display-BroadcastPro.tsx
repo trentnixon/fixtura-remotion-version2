@@ -14,7 +14,8 @@ import {
   buildBroadcastProTop5StatMatrixCells,
 } from "../../../utils/broadcastPro";
 import { PlayersDisplayProps } from "./_types/PlayersDisplayProps";
-import { PlayerData } from "../../_types/types";
+import { PlayerData, TOP5_COMPOSITIONS } from "../../_types/types";
+import { extractCompositionId } from "../../_utils/dataHelpers";
 import { truncateText } from "../../layout/_utils/helpers";
 import { getDefaultRestrictions } from "../PlayerRow/_utils/helpers";
 import {
@@ -257,7 +258,11 @@ const PlayersDisplayBroadcastPro: React.FC<PlayersDisplayProps> = ({
 }) => {
   const { animations } = useAnimationContext();
   const { data } = useVideoDataContext();
-  const { timings } = data;
+  const { timings, videoMeta } = data;
+  const compositionId = extractCompositionId(videoMeta);
+  const centerTop5Main =
+    compositionId === TOP5_COMPOSITIONS.BATTING ||
+    compositionId === TOP5_COMPOSITIONS.BOWLING;
   const panelAnimation = animations.container.main.itemContainerOuter;
   const { layout } = useThemeContext();
   const { heights } = layout;
@@ -288,7 +293,9 @@ const PlayersDisplayBroadcastPro: React.FC<PlayersDisplayProps> = ({
         exitAnimation={panelAnimation.containerOut}
         style={{ height: `${mainContentHeight}px` }}
       >
-        <div className={cs("broadcastProPlayerRankingScrollShell")}>
+        <div
+          className={`${cs("broadcastProPlayerRankingScrollShell")}${centerTop5Main ? " justify-center" : ""}`}
+        >
           <div className={cs("broadcastProPlayerRankingContentStack")}>
             {featured ? (
               <FeaturedCard

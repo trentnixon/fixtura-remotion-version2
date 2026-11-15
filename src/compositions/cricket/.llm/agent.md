@@ -13,7 +13,7 @@ Cricket compositions are Remotion video composition implementations for cricket-
 
 1. Roadmap → `src/compositions/cricket/.docs/DevelopmentRoadMap.md`
 2. Docs → `src/compositions/cricket/.docs/README.md`, `how-to-create-cricket-variant.md`, per-composition `how-to.md`
-3. Skills → `/.skills/architecture/cricket-compositions-feature.md`, `cricket-*-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-compositions-feature/references/guide.md`, `cricket-*-folder.md`
 4. Code reality → `cricket/index.tsx`, composition folders, routing
 5. Tickets → execution only (scattered in subfolders, e.g. `resultSingle/layout/MatchCard/.docs/Tickets.md`)
 
@@ -58,17 +58,17 @@ Cricket compositions are Remotion video composition implementations for cricket-
 
 ## Required Skills
 
-- `/.skills/architecture/cricket-compositions-feature.md` — feature-level guidance, composition types, export structure, routing
-- `/.skills/architecture/cricket-ladder-folder.md` — ladder composition
-- `/.skills/architecture/cricket-results-folder.md` — results composition
-- `/.skills/architecture/cricket-result-single-folder.md` — result single composition
-- `/.skills/architecture/cricket-top5-folder.md` — top 5 composition
-- `/.skills/architecture/cricket-upcoming-folder.md` — upcoming composition
-- `/.skills/architecture/cricket-team-roster-folder.md` — team roster composition
-- `/.skills/architecture/cricket-performances-folder.md` — performances composition
-- `/.skills/architecture/cricket-team-of-the-week-folder.md` — team of the week composition
-- `/.skills/architecture/templates-folder-structure.md` — template hierarchy (dependency)
-- `/.skills/workflows/create-template-variant.md` — when creating new template variants first
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-compositions-feature/references/guide.md` — feature-level guidance, composition types, export structure, routing
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-ladder-folder/references/guide.md` — ladder composition
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-results-folder/references/guide.md` — results composition
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-result-single-folder/references/guide.md` — result single composition
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-top5-folder/references/guide.md` — top 5 composition
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-upcoming-folder/references/guide.md` — upcoming composition
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-team-roster-folder/references/guide.md` — team roster composition
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-performances-folder/references/guide.md` — performances composition
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-team-of-the-week-folder/references/guide.md` — team of the week composition
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-templates-folder-structure/references/guide.md` — template hierarchy (dependency)
+- `../../../../../../home/.cursor/skills/repos/remotion/workflows/fixtura-remotion-create-template-variant/references/guide.md` — when creating new template variants first
 
 ## Module Map
 

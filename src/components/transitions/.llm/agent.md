@@ -13,7 +13,7 @@ Thin wrappers around `@remotion/transitions` for applying transitions between se
 
 1. Roadmap → `src/components/.docs/DevelopmentRoadMap.md` (transitions has no dedicated roadmap)
 2. Docs → `src/components/transitions/.docs/README.md`
-3. Skills → `/.skills/architecture/components-transitions-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-transitions-folder/references/guide.md`
 4. Code reality → `TransitionWrapper.tsx`, `TransitionSeriesWrapper.tsx`, `index.ts`
 5. Tickets → execution only; component-level tickets in `src/components/.docs/Tickets.md`
 
@@ -48,15 +48,15 @@ Thin wrappers around `@remotion/transitions` for applying transitions between se
 
 ## Required Skills
 
-- `/.skills/architecture/components-transitions-folder.md` — TransitionWrapper, TransitionSeriesWrapper; linear vs spring timing; when to use each wrapper; adding transition types
-- `/.skills/architecture/components-folder-structure.md` — parent structure, cross-cutting concerns
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-transitions-folder/references/guide.md` — TransitionWrapper, TransitionSeriesWrapper; linear vs spring timing; when to use each wrapper; adding transition types
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-folder-structure/references/guide.md` — parent structure, cross-cutting concerns
 
 Related (for consumers, not direct use in transitions):
 
-- `/.skills/architecture/components-animations-folder.md` — generic presets; transitions are between-scene motion, different domain
-- `/.skills/architecture/cricket-upcoming-folder.md` — uses TransitionSeriesWrapper for screen-to-screen transitions
-- `/.skills/architecture/cricket-performances-folder.md` — uses TransitionSeriesWrapper for pagination transitions
-- `/.skills/architecture/cricket-results-folder.md` — uses TransitionSeriesWrapper for screen transitions
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-animations-folder/references/guide.md` — generic presets; transitions are between-scene motion, different domain
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-upcoming-folder/references/guide.md` — uses TransitionSeriesWrapper for screen-to-screen transitions
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-performances-folder/references/guide.md` — uses TransitionSeriesWrapper for pagination transitions
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-results-folder/references/guide.md` — uses TransitionSeriesWrapper for screen transitions
 
 ## Module Map
 

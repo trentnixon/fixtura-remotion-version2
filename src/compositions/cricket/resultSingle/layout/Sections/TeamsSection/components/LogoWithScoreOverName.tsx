@@ -1,10 +1,9 @@
 import React from "react";
-import { AnimatedContainer } from "../../../../../../../components/containers/AnimatedContainer";
 import { useThemeContext } from "../../../../../../../core/context/ThemeContext";
 import { useAnimationContext } from "../../../../../../../core/context/AnimationContext";
 import { TeamsSectionProps } from "../_types/TeamsSectionProps";
-import { ResultTeamName } from "../../../../../utils/primitives/ResultTeamName";
 import TeamLogo from "../../../../../utils/primitives/TeamLogo";
+import { StaticResultTeamName } from "./StaticResultTeamName";
 import { ResultSyntax } from "../../../../../utils/primitives/ResultSyntax";
 import { normalizeOvers } from "../_utils/helpers";
 import { resolveTeamMatchScore } from "../../../../../utils/teamMatchScore";
@@ -18,12 +17,14 @@ export const LogoWithScoreOverName: React.FC<TeamsSectionProps> = ({
   awayTeamLogo,
   height,
   delay,
+  backgroundColor: userBackgroundColor,
 }) => {
   const { selectedPalette } = useThemeContext();
   const { animations } = useAnimationContext();
   const TextAnimations = animations.text.main;
 
-  const backgroundColor = selectedPalette.container.backgroundTransparent.high;
+  const backgroundColor =
+    userBackgroundColor ?? selectedPalette.container.backgroundTransparent.high;
   const logoSize = `w-[120px] h-[120px]`;
 
   const homeOvers = normalizeOvers(homeTeam.overs);
@@ -41,19 +42,36 @@ export const LogoWithScoreOverName: React.FC<TeamsSectionProps> = ({
   );
 
   return (
-    <AnimatedContainer
-      type="full"
-      className="w-full flex justify-between items-center p-4"
-      backgroundColor="none"
+    <div
+      className="flex w-full min-w-0 items-center justify-between overflow-hidden px-2 py-2"
       style={{
         background: backgroundColor,
-        height: `${height}px`,
+        ...(height != null ? { height: `${height}px` } : {}),
       }}
-      animation={animations.container.main.itemContainer.containerIn}
-      animationDelay={delay}
     >
-      <div className="grid grid-cols-5 gap-12 justify-center items-center w-full">
+      <div className="grid w-full min-w-0 grid-cols-5 items-center justify-center gap-4">
         <div className="flex flex-col items-center space-y-3 col-span-2">
+          <div className="flex flex-row items-end justify-center">
+            <TeamScoreStack
+              scores={homeScores}
+              delay={delay}
+              align="end"
+              textAnimations={TextAnimations}
+              variant="onContainerCopy"
+            />
+            {homeOvers ? (
+              <ResultSyntax
+                value={`${homeOvers}`}
+                animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
+                variant="onContainerCopy"
+              />
+            ) : null}
+          </div>
+          <StaticResultTeamName
+            value={homeTeam.name.toUpperCase()}
+            className="text-center"
+            variant="onContainerCopy"
+          />
           <div
             className={`${logoSize} flex justify-center items-center overflow-hidden`}
           >
@@ -61,40 +79,41 @@ export const LogoWithScoreOverName: React.FC<TeamsSectionProps> = ({
               logo={homeTeamLogo || null}
               teamName={homeTeam.name}
               delay={delay + 3}
+              animate={false}
             />
-          </div>
-          <div className="flex flex-col items-center space-y-1">
-            <ResultTeamName
-              value={homeTeam.name.toUpperCase()}
-              animation={{ ...TextAnimations.copyIn, delay: delay + 2 }}
-              className="text-center"
-            />
-            <div className="flex flex-row items-end justify-center">
-              <TeamScoreStack
-                scores={homeScores}
-                delay={delay}
-                align="end"
-                textAnimations={TextAnimations}
-              />
-              {homeOvers ? (
-                <ResultSyntax
-                  value={`${homeOvers}`}
-                  animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
-                />
-              ) : null}
-            </div>
           </div>
         </div>
 
         <div className="flex flex-col items-center px-4 col-span-1">
-          <ResultTeamName
-            value={`VS`}
-            animation={{ ...TextAnimations.copyIn, delay: delay + 2 }}
+          <StaticResultTeamName
+            value="VS"
             className="text-center"
+            variant="onContainerCopy"
           />
         </div>
 
         <div className="flex flex-col items-center space-y-3 col-span-2">
+          <div className="flex flex-row items-end justify-center">
+            <TeamScoreStack
+              scores={awayScores}
+              delay={delay}
+              align="end"
+              textAnimations={TextAnimations}
+              variant="onContainerCopy"
+            />
+            {awayOvers ? (
+              <ResultSyntax
+                value={`${awayOvers}`}
+                animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
+                variant="onContainerCopy"
+              />
+            ) : null}
+          </div>
+          <StaticResultTeamName
+            value={awayTeam.name.toUpperCase()}
+            className="text-center"
+            variant="onContainerCopy"
+          />
           <div
             className={`${logoSize} flex justify-center items-center overflow-hidden`}
           >
@@ -102,32 +121,12 @@ export const LogoWithScoreOverName: React.FC<TeamsSectionProps> = ({
               logo={awayTeamLogo || null}
               teamName={awayTeam.name}
               delay={delay + 5}
+              animate={false}
             />
-          </div>
-          <div className="flex flex-col items-center space-y-1">
-            <ResultTeamName
-              value={awayTeam.name.toUpperCase()}
-              animation={{ ...TextAnimations.copyIn, delay: delay + 2 }}
-              className="text-center"
-            />
-            <div className="flex flex-row items-end justify-center">
-              <TeamScoreStack
-                scores={awayScores}
-                delay={delay}
-                align="end"
-                textAnimations={TextAnimations}
-              />
-              {awayOvers ? (
-                <ResultSyntax
-                  value={`${awayOvers}`}
-                  animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
-                />
-              ) : null}
-            </div>
           </div>
         </div>
       </div>
-    </AnimatedContainer>
+    </div>
   );
 };
 

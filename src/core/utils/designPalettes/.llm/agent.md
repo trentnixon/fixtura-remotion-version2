@@ -13,7 +13,7 @@ Curated design palettes assembled from color variations, text, background, utili
 
 1. Roadmap → `src/core/utils/.docs/DevelopmentRoadMap.md` (TKT-2025-011 references designPalettes)
 2. Docs → `src/core/utils/designPalettes/.docs/readMe.md`, `README.txt` (design guidance)
-3. Skills → `/.skills/architecture/design-palettes-folder.md`, `/.skills/architecture/core-utils-folder.md`
+3. Skills → `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-design-palettes-folder/references/guide.md`, `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md`
 4. Code reality → `index.ts`, `types.ts`, `paletteHelpers.ts`, palette creator files
 5. Tickets → `src/core/utils/.docs/Tickets.md`
 
@@ -52,8 +52,8 @@ Curated design palettes assembled from color variations, text, background, utili
 
 ## Required Skills
 
-- `/.skills/architecture/design-palettes-folder.md` — Implementation guidance for this folder
-- `/.skills/architecture/core-utils-folder.md` — When to use designPalettes vs colorSystem, createThemeUtils
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-design-palettes-folder/references/guide.md` — Implementation guidance for this folder
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md` — When to use designPalettes vs colorSystem, createThemeUtils
 
 Related (consumers and upstream):
 

@@ -31,11 +31,13 @@ export const Top5Players: React.FC = () => {
 
   // Get appropriate title based on composition
   const title = getStandardTitle(compositionId);
+  const footerLabel = videoMeta?.video?.groupingCategory ?? "";
 
   return (
     <PlayersDisplayBasic
       players={transformedData}
       title={title}
+      footerLabel={footerLabel}
       sponsors={sponsors}
     />
   );

@@ -13,7 +13,7 @@ Color system for generating standardized palettes, gradients, shadows, and color
 
 1. Roadmap → `src/core/utils/.docs/DevelopmentRoadMap.md` (parent utils; colorSystem-specific items via TKT-2025-010, TKT-2025-011)
 2. Docs → `src/core/utils/colorSystem/.docs/readMe.md`, `core/.docs/readMe.md`, `config/.docs/readMe.md`, `generators/.docs/readMe.md`, `utils/.docs/readMe.md`
-3. Skills → `/.skills/architecture/color-system-folder.md`, `/.skills/architecture/core-utils-folder.md`
+3. Skills → `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-color-system-folder/references/guide.md`, `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md`
 4. Code reality → `index.ts`, `createStandardizedPalettes.ts`, `gradientResolver.ts`, `core/`, `config/`, `generators/`, `utils/`
 5. Tickets → `src/core/utils/.docs/Tickets.md` (TKT-2025-010, TKT-2025-011 relate to color consolidation)
 
@@ -53,8 +53,8 @@ Color system for generating standardized palettes, gradients, shadows, and color
 
 ## Required Skills
 
-- `/.skills/architecture/color-system-folder.md` — Implementation guidance for this color system
-- `/.skills/architecture/core-utils-folder.md` — When to use colorSystem vs createThemeUtils, designPalettes, compositionMapping, datasetProcessing
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-color-system-folder/references/guide.md` — Implementation guidance for this color system
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-utils-folder/references/guide.md` — When to use colorSystem vs createThemeUtils, designPalettes, compositionMapping, datasetProcessing
 
 Related (consumers and dependencies):
 

@@ -2,7 +2,7 @@ import React from "react";
 import { Img } from "remotion";
 import { useVideoDataContext } from "../../../../core/context/VideoDataContext";
 import { useThemeContext } from "../../../../core/context/ThemeContext";
-import { resolveScorelineHeaderDefaults } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
+import { resolveCompositionHeaderTitle } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
 import { NightSessionAnimatedCopy } from "../../../../compositions/cricket/utils/nightSession/NightSessionAnimatedCopy";
 import { NIGHT_SESSION_HEADER_COPY_DELAY } from "../../../../compositions/cricket/utils/nightSession/nightSessionAnimationTiming";
 
@@ -12,8 +12,7 @@ export const NightSessionMainHeader: React.FC = () => {
   const headerTextColor = selectedPalette.text.onContainer.title;
   const logoUrl = club.logo?.url ?? "";
   const hasCrest = Boolean(logoUrl);
-  const headerDefaults = resolveScorelineHeaderDefaults(metadata.compositionId);
-  const title = metadata.videoTitle || metadata.title || headerDefaults.title;
+  const title = resolveCompositionHeaderTitle(metadata.compositionId, metadata);
 
   return (
     <header className="ns-header">

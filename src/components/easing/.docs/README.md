@@ -4,7 +4,7 @@ Shared animation types and easing utilities for mapping declarative easing descr
 
 ## Skill
 
-- `.skills/architecture/components-easing-folder.md` – getImageEasingFunction; types shared by images, containers, typography
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-easing-folder/references/guide.md` – getImageEasingFunction; types shared by images, containers, typography
 
 ## Files
 

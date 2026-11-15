@@ -5,69 +5,79 @@ import { getItemsForScreen } from "../../utils/screenCalculator";
 import { AnimatedContainer } from "../../../../../components/containers/AnimatedContainer";
 import { useAnimationContext } from "../../../../../core/context/AnimationContext";
 import { PerformancesDisplayProps } from "./_types/PerformancesDisplayProps";
+import { BasicStrongBand } from "../../../utils/basic/BasicStrongBands";
+import { calculateBasicListRowHeight } from "../../../utils/basic/calculateBasicListRowHeight";
 
 const PerformancesDisplayBasic: React.FC<PerformancesDisplayProps> = ({
   performances,
   itemsPerScreen,
   screenIndex,
+  title = "",
+  footerLabel = "",
 }) => {
-  const { layout } = useThemeContext();
-  const { heights } = layout;
+  const { selectedPalette, layout } = useThemeContext();
   const { animations } = useAnimationContext();
-  const ContainerAnimations = animations.container;
+  const parentAnimation = animations.container.main.parent;
+  const itemAnimation = animations.container.main.itemContainer;
 
-  // Test: Log heights.asset to verify it's being used
-  console.log("[PerformancesDisplayBasic] heights.asset:", heights);
-  // Parent (basic.tsx) already accounts for footer, so use full available height
-  // The parent passes contentHeight = heights.asset - heights.footer
-  // So we should use 100% of parent height, not a fixed pixel value
-  console.log("[PerformancesDisplayBasic] Using full parent height");
-  // Get items for this specific screen
   const displayedPerformances = getItemsForScreen(
     performances,
     screenIndex,
     itemsPerScreen,
   );
-  // Static row height for basic template
-  const rowHeight = 115;
+
+  const rowHeight = calculateBasicListRowHeight(
+    layout.heights.asset,
+    displayedPerformances.length,
+  );
 
   return (
-    <div
-      className="flex items-center justify-center"
-      style={{
-        position: "absolute",
-        inset: 0,
-        width: "100%",
-        height: "100%",
-      }}
-    >
-      <div
-        className="flex flex-col flex-shrink-0"
-        style={{ width: "100%", paddingLeft: "2rem", paddingRight: "2rem" }}
-      >
+    <div className="flex h-full w-full flex-col p-0">
+      <div className="flex min-h-0 flex-1 flex-col justify-center overflow-hidden">
         <AnimatedContainer
           type="full"
-          className="flex flex-col"
-          style={{ width: "100%" }}
+          className="mx-8 flex w-full flex-col items-stretch overflow-visible"
           backgroundColor="none"
-          animation={ContainerAnimations.main.parent.containerIn}
+          animation={parentAnimation.containerIn}
           animationDelay={0}
-          exitAnimation={ContainerAnimations.main.parent.containerOut}
+          exitAnimation={parentAnimation.containerOut}
         >
-          <div className="flex flex-col items-center gap-1 w-full">
-            {displayedPerformances.map((performance, index) => (
-              <div
-                key={`${performance.name}-${screenIndex}-${index}`}
-                className="w-full flex-shrink-0"
+          <AnimatedContainer
+            type="full"
+            className="flex w-full shrink-0 flex-col overflow-hidden rounded-lg"
+            backgroundColor="none"
+            animation={itemAnimation.containerIn}
+            exitAnimation={itemAnimation.containerOut}
+          >
+            <div className="flex w-full shrink-0 flex-col overflow-hidden rounded-lg">
+              <BasicStrongBand label={title} radius="top" delay={0} />
+
+              <AnimatedContainer
+                type="full"
+                className="flex w-full shrink-0 flex-col p-2"
+                backgroundColor="none"
+                style={{
+                  background:
+                    selectedPalette.container.backgroundTransparent.low,
+                }}
+                animation={itemAnimation.containerIn}
+                animationDelay={0}
               >
-                <PerformanceRowBasic
-                  performance={performance}
-                  index={index}
-                  rowHeight={rowHeight}
-                />
-              </div>
-            ))}
-          </div>
+                <div className="flex w-full shrink-0 flex-col gap-4">
+                  {displayedPerformances.map((performance, index) => (
+                    <PerformanceRowBasic
+                      key={`${performance.name}-${screenIndex}-${index}`}
+                      performance={performance}
+                      index={index}
+                      rowHeight={rowHeight}
+                    />
+                  ))}
+                </div>
+              </AnimatedContainer>
+
+              <BasicStrongBand label={footerLabel} radius="bottom" delay={0} />
+            </div>
+          </AnimatedContainer>
         </AnimatedContainer>
       </div>
     </div>

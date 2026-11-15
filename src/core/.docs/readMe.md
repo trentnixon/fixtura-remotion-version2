@@ -4,7 +4,7 @@ Core system for theming, contexts, data types, and foundational utilities used a
 
 ## Skill
 
-- `.skills/architecture/core-folder-structure.md` – Directory layout; context/utils/types flow; when to add where
+- `../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-folder-structure/references/guide.md` – Directory layout; context/utils/types flow; when to add where
 
 ## Files
 

@@ -4,16 +4,13 @@ import { getResultsLiteGradeState } from "./resultsLiteGrade";
 import { ResultsLiteSequenceFooter } from "./ResultsLiteSequenceFooter";
 import type { ResultsLiteProfileProps } from "./resultsLiteProfileTypes";
 
-export const StackedGapResultsLiteProfile: React.FC<ResultsLiteProfileProps> = ({
-  sequence,
-  config,
-}) => {
+export const StackedGapResultsLiteProfile: React.FC<
+  ResultsLiteProfileProps
+> = ({ sequence, config }) => {
   const { layout } = useThemeContext();
   const assetHeight = layout.heights.asset;
-  const { gradeName, showGrade, inlineGradeForIndex } = getResultsLiteGradeState(
-    sequence,
-    config,
-  );
+  const { gradeName, showGrade, inlineGradeForIndex } =
+    getResultsLiteGradeState(sequence, config);
   const { MatchCard, GradeHeader } = config.components;
 
   return (

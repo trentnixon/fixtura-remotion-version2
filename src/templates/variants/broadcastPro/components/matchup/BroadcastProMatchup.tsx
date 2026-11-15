@@ -16,6 +16,7 @@ import {
 import { getBroadcastProRosterSidebarWidth } from "../../../../../templates/types/broadcast-pro/roster-list-sizing";
 import { BroadcastProCrestWell } from "../crest/BroadcastProCrestWell";
 import { BroadcastProMatchupDivider } from "./BroadcastProMatchupDivider";
+import { BroadcastProMatchupResultTeamSeparator } from "./BroadcastProMatchupResultTeamSeparator";
 import { BroadcastProMatchupSide } from "./BroadcastProMatchupSide";
 
 export interface BroadcastProMatchupProps {
@@ -129,6 +130,7 @@ export const BroadcastProMatchup: React.FC<BroadcastProMatchupProps> = ({
     return (
       <div className={`${layoutClass} ${className}`.trim()} style={style}>
         {renderResultBlock("home", home)}
+        <BroadcastProMatchupResultTeamSeparator glass={glass} />
         {renderResultBlock("away", away)}
       </div>
     );

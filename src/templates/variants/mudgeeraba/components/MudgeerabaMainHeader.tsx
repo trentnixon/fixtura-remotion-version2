@@ -10,6 +10,7 @@ import {
   TITLE_SCREEN_BASE_FONT_PX,
   useFittedFontSize,
 } from "../../../../components/typography/utils/useFittedFontSize";
+import { resolveCompositionHeaderTitle } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
 import {
   getHeaderPanelContentWidth,
   HEADER_NAME_INNER_PADDING_PX,
@@ -38,7 +39,7 @@ export const MudgeerabaMainHeader = () => {
   const timings = data?.timings;
   const exitFrame = calculateMainHeaderExitFrame(timings);
 
-  const title = metadata.title ?? "";
+  const title = resolveCompositionHeaderTitle(metadata.compositionId, metadata);
   const clubName = club.name ?? "";
   const titleFontFamily = fontClasses.title?.family ?? "Unbounded";
   const nameFontFamily = fontClasses.subtitle?.family ?? "Unbounded";

@@ -4,7 +4,7 @@ Thin wrappers around `@remotion/transitions` for applying transitions between se
 
 ## Skill
 
-- `.skills/architecture/components-transitions-folder.md` – TransitionWrapper, TransitionSeriesWrapper; linear vs spring timing
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-transitions-folder/references/guide.md` – TransitionWrapper, TransitionSeriesWrapper; linear vs spring timing
 
 ## Files
 

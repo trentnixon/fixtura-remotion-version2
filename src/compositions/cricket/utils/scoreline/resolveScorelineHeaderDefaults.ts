@@ -4,9 +4,10 @@ const SCORELINE_HEADER_DEFAULTS: Record<
 > = {
   CricketUpcoming: { eyebrow: "Upcoming", title: "Upcoming Fixtures" },
   CricketResults: { eyebrow: "Results", title: "Weekend Results" },
-  CricketResultSingle: { eyebrow: "Result", title: "Match Result" },
+  CricketResultsLite: { eyebrow: "Results", title: "Results" },
+  CricketResultSingle: { eyebrow: "Result", title: "Result" },
   CricketLadder: { eyebrow: "Ladder", title: "Ladder" },
-  CricketTop5Batting: { eyebrow: "Top 5", title: "Top 5 Batting" },
+  CricketTop5Batting: { eyebrow: "Top 5", title: "Top 5 Batsmen" },
   CricketTop5Bowling: { eyebrow: "Top 5", title: "Top 5 Bowling" },
   CricketBattingPerformances: {
     eyebrow: "Performances",
@@ -31,4 +32,22 @@ export const resolveScorelineHeaderDefaults = (
   }
 
   return SCORELINE_HEADER_DEFAULTS.CricketResults;
+};
+
+/** Canonical on-canvas asset title (ignores legacy API videoTitle for fixed-title assets). */
+export const resolveCompositionHeaderTitle = (
+  compositionId: string | undefined,
+  metadata: { videoTitle?: string; title?: string },
+): string => {
+  const defaults = resolveScorelineHeaderDefaults(compositionId);
+  if (
+    compositionId === "CricketResultSingle" ||
+    compositionId === "CricketTop5Batting" ||
+    compositionId === "CricketResultsLite"
+  ) {
+    return defaults.title;
+  }
+  return (
+    metadata.videoTitle?.trim() || metadata.title?.trim() || defaults.title
+  );
 };

@@ -18,6 +18,7 @@ import {
   calculateTotalScreens,
   buildPerformancesFooterSponsors,
 } from "./_utils/calculations";
+import { getTitle } from "./utils/dataTransformer";
 
 export const PerformancesList: React.FC = () => {
   const { data, contentLayout, metadata } = useVideoDataContext();
@@ -46,6 +47,8 @@ export const PerformancesList: React.FC = () => {
   }
 
   const compositionId = data.videoMeta?.video?.metadata?.compositionId || "";
+  const title = getTitle(compositionId);
+  const footerLabel = data.videoMeta?.video?.groupingCategory ?? "";
 
   // Transform data based on composition type
   const transformedData = transformPerformanceData(
@@ -86,6 +89,8 @@ export const PerformancesList: React.FC = () => {
         performances={transformedData}
         itemsPerScreen={itemsPerScreen}
         screenIndex={index}
+        title={title}
+        footerLabel={footerLabel}
       />
     ),
     durationInFrames: finalDuration,

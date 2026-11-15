@@ -4,7 +4,7 @@ Animated, theme-aware typography primitives. AnimatedText supports type-based st
 
 ## Skill
 
-- `.skills/architecture/components-typography-folder.md` – AnimatedText; config (animations, styles, variants); letter/word splitting; when to add types or variants
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-typography-folder/references/guide.md` – AnimatedText; config (animations, styles, variants); letter/word splitting; when to add types or variants
 
 ## Files
 

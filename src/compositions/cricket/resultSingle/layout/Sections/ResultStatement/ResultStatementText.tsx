@@ -10,13 +10,13 @@ export const ResultStatementText: React.FC<ResultStatementTextProps> = ({
   resultSummary,
   delay,
   outerContainer,
-  CopyVariant = "onContainerCopyNoBg",
+  CopyVariant = "onContainerCopy",
 }) => {
   const { animations } = useAnimationContext();
   const TextAnimations = animations.text.main;
   const { selectedPalette } = useThemeContext();
   const defaultClasses =
-    "w-full flex flex-col text-center items-center justify-center";
+    "relative mb-12 w-full flex flex-col items-center justify-center text-center";
   return (
     <AnimatedContainer
       type="full"
@@ -29,12 +29,13 @@ export const ResultStatementText: React.FC<ResultStatementTextProps> = ({
       <MetadataLarge
         value={resultSummary.homeTeam}
         animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
-        className="text-center text-5xl font-normal"
+        className="relative z-10 text-center text-4xl font-normal"
         variant={CopyVariant}
+        letterAnimation="word"
       />
 
       <div
-        className="flex items-center justify-center p-4 my-2 shadow-lg"
+        className="relative z-0 flex items-center justify-center p-4 my-2 shadow-lg"
         style={{
           backgroundColor: selectedPalette.container.background,
           transform: "rotate(-12.5deg)",
@@ -45,13 +46,15 @@ export const ResultStatementText: React.FC<ResultStatementTextProps> = ({
           animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
           className="text-center text-5xl font-bold "
           variant={"onContainerCopy"}
+          letterAnimation="word"
         />
       </div>
       <MetadataLarge
         value={resultSummary.awayTeam}
         animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
-        className="text-center text-5xl font-normal"
+        className="relative z-10 text-center text-4xl font-normal"
         variant={CopyVariant}
+        letterAnimation="word"
       />
     </AnimatedContainer>
   );

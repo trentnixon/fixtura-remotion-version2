@@ -4,7 +4,7 @@ Upcoming fixtures compositions across multiple variants. Configurable games per 
 
 ## Skill
 
-- `.skills/architecture/cricket-upcoming-folder.md` – Implementation guidance for this composition
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-upcoming-folder/references/guide.md` – Implementation guidance for this composition
 
 ## Files
 

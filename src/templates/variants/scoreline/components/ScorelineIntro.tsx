@@ -8,7 +8,10 @@ import { useAnimationContext } from "../../../../core/context/AnimationContext";
 import { AnimatedContainer } from "../../../../components/containers/AnimatedContainer";
 import { IntroPrimarySponsors } from "../../../../components/layout/sponsors";
 import { useScorelineCanvasStyle } from "../../../../compositions/cricket/utils/scoreline/scorelineCanvasStyle";
-import { resolveScorelineHeaderDefaults } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
+import {
+  resolveCompositionHeaderTitle,
+  resolveScorelineHeaderDefaults,
+} from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
 import { csClass } from "../../../../compositions/cricket/utils/scoreline/componentStyles";
 import { ScorelineCreaseMarkup } from "./crease/ScorelineCreaseMarkup";
 
@@ -29,7 +32,7 @@ export const ScorelineIntro: React.FC = () => {
     metadata.title ||
     metadata.titleSplit?.join(" · ") ||
     headerDefaults.eyebrow;
-  const title = metadata.videoTitle || metadata.title || headerDefaults.title;
+  const title = resolveCompositionHeaderTitle(metadata.compositionId, metadata);
   const logoUrl = club.logo?.url ?? "";
   const hasCrest = Boolean(logoUrl);
 

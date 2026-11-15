@@ -9,6 +9,7 @@ import { useAnimationContext } from "../../../../core/context/AnimationContext";
 import NoResultsData from "../../results/modules/NoResultsData/no-data";
 import { calculateDisplayDurationPerScreen } from "../../results/_utils/calculations";
 import { RESULTS_LITE_PER_SCREEN } from "./resultsLiteConstants";
+import { resolveResultsLiteFixturesPerScreen } from "./resultsLitePagination";
 import {
   buildResultsLiteSequences,
   hasResultsLiteGradeBlocks,
@@ -24,8 +25,12 @@ export const ResultsLiteList: React.FC<{
   Display: React.FC<ResultsLiteDisplayProps>;
   fixturesPerScreen?: number;
 }> = ({ Display, fixturesPerScreen = RESULTS_LITE_PER_SCREEN }) => {
-  const { data } = useVideoDataContext();
+  const { data, contentLayout } = useVideoDataContext();
   const { data: resultsData, timings } = data;
+  const fixturesPerScreenResolved = resolveResultsLiteFixturesPerScreen(
+    contentLayout?.divideFixturesBy,
+    fixturesPerScreen,
+  );
   const { animations } = useAnimationContext();
   const transitionConfig = animations.transition.Main;
 
@@ -36,7 +41,7 @@ export const ResultsLiteList: React.FC<{
   const gradeBlocks = parseResultsLiteGradeBlocks(resultsData);
   const liteSequences = buildResultsLiteSequences(
     gradeBlocks,
-    fixturesPerScreen,
+    fixturesPerScreenResolved,
   );
 
   const frameOptions = data.videoMeta?.video?.metadata?.frames || [300];

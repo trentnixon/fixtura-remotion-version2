@@ -255,7 +255,7 @@
         )
         100%
     ),
-    var(--ns-performance-row-bg, rgb(10 12 14 / 65%));
+    var(--ns-performance-row-bg, rgb(10 12 14 / 75%));
   box-shadow: var(--container-inset, inset 0 1px 0 rgb(255 255 255 / 4%));
 }
 
@@ -419,7 +419,7 @@
   overflow: hidden;
   border: 1px solid var(--ns-performance-border, rgb(255 255 255 / 10%));
   border-radius: var(--ns-container-radius);
-  background: var(--ns-performance-row-bg, rgb(10 12 14 / 65%)) !important;
+  background: var(--ns-performance-row-bg, rgb(10 12 14 / 75%)) !important;
   box-shadow: var(
     --container-inset,
     inset 0 1px 0 rgb(255 255 255 / 4%)
@@ -438,7 +438,7 @@
   overflow: hidden;
   border: 1px solid var(--ns-performance-border, rgb(255 255 255 / 10%));
   border-radius: var(--ns-container-radius);
-  background: var(--ns-performance-row-bg, rgb(10 12 14 / 65%)) !important;
+  background: var(--ns-performance-row-bg, rgb(10 12 14 / 75%)) !important;
   box-shadow: var(
     --container-inset,
     inset 0 1px 0 rgb(255 255 255 / 4%)

@@ -4,7 +4,7 @@ Font loading and configuration utilities for Remotion videos. Loads fonts from l
 
 ## Skill
 
-- `.skills/architecture/fonts-folder.md` – Implementation guidance for this folder
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-fonts-folder/references/guide.md` – Implementation guidance for this folder
 
 ## Files
 

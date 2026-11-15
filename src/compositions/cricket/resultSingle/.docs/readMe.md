@@ -14,7 +14,7 @@ Single match result compositions across multiple variants.
 
 ## Skill
 
-- `.skills/architecture/cricket-result-single-folder.md` – Implementation guidance for this composition
+- `../../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-cricket-result-single-folder/references/guide.md` – Implementation guidance for this composition
 
 ## Relations
 

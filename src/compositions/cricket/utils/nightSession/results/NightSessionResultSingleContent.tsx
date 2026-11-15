@@ -80,13 +80,6 @@ export const NightSessionResultSingleContent: React.FC<
         className="match-module match-module--single fixture-card fixture-unit"
         data-performance-count={performancePanelCount}
       >
-        <header
-          className="fixture-unit__rail"
-          data-empty={gradeLabel ? "false" : "true"}
-        >
-          <h2 className="fixture-grade-name">{gradeLabel}</h2>
-        </header>
-
         <div className="fixture-unit__frame">
           <div className="comparison-band comparison-band--single">
             <NightSessionTeamBand
@@ -181,11 +174,11 @@ export const NightSessionResultSingleContent: React.FC<
           </div>
 
           <div className="match-context">
-            <p className="context-left">
-              <span>{match.type}</span>
-              <span className="context-separator" aria-hidden />
-              <span>{match.round}</span>
-            </p>
+            {gradeLabel ? (
+              <p className="context-left">
+                <span className="context-grade">{gradeLabel}</span>
+              </p>
+            ) : null}
             <p className="context-venue">{venue}</p>
           </div>
         </div>

@@ -14,6 +14,7 @@ import {
   shouldHideBroadcastProRoundedHeaderSecondary,
 } from "./headline";
 import { DEFAULT_BROADCAST_PRO_HEADLINE_SIZING } from "../../../types/broadcast-pro-rounded/headline-lockup";
+import { resolveCompositionHeaderTitle } from "../../../../compositions/cricket/utils/scoreline/resolveScorelineHeaderDefaults";
 
 export const BroadcastProRoundedMainHeader = () => {
   const { layout, broadcastProRoundedHeadlineSizing } = useThemeContext();
@@ -67,7 +68,7 @@ export const BroadcastProRoundedMainHeader = () => {
 
   const titleBlock = (
     <BroadcastProRoundedHeadlineTitle
-      text={metadata.title}
+      text={resolveCompositionHeaderTitle(metadata.compositionId, metadata)}
       variant="mainHeader"
       letterAnimation="none"
       animation={TextAnimations.title}

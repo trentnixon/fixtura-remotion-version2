@@ -15,92 +15,104 @@ import {
   formatPlayerName,
 } from "./_utils/helpers";
 
-// --- Layout: Standard Performance Row ---
+// --- Layout: Standard Performance Row (Basic; aligned with Top 5 StandardPlayerRow) ---
 export const StandardPerformanceRow: React.FC<
   PerformanceRowLayoutPropsWithRestrictions
 > = ({ performance, index, rowHeight, delay, restrictions }) => {
   const { animations } = useAnimationContext();
   const { selectedPalette } = useThemeContext();
 
-  // Assuming text animations exist in context
   const largeTextAnimation = animations.text.main.copyIn;
   const smallTextAnimation = animations.text.main.copyIn;
 
-  const logoSize = 40; // h-16 w-16
+  const logoSize = Math.min(72, Math.max(24, rowHeight - 32));
+  const logoColumnWidth = logoSize + 24;
+  const compactRow = rowHeight < 96;
 
-  // Determine background color
   const isTopPerformance = index === 0;
   const bgColor = isTopPerformance
     ? selectedPalette.container.backgroundTransparent.high
     : selectedPalette.container.backgroundTransparent.medium;
 
-  /*   const LogoBG = isTopPerformance
+  const logoBg = isTopPerformance
     ? selectedPalette.container.transparentSecondary
-    : selectedPalette.container.backgroundTransparent.strong; */
+    : selectedPalette.container.backgroundTransparent.strong;
 
-  // Format player name as "First Initial. Last Name"
   const playerName = formatPlayerName(performance.name);
   const teamName = truncateText(
     performance.playedFor,
     restrictions.teamLength,
   ).toUpperCase();
 
-  // Get score display values
   const { mainValue, suffix } = getScoreValues(performance);
 
   return (
     <div
-      className="flex items-stretch h-full w-full overflow-hidden rounded-lg"
-      style={{ height: `${rowHeight}px`, width: "100%" }}
+      className="flex max-h-full shrink-0 items-stretch overflow-hidden rounded-lg"
+      style={{
+        height: `${rowHeight}px`,
+        minHeight: `${rowHeight}px`,
+        maxHeight: `${rowHeight}px`,
+        width: "100%",
+      }}
     >
-      {/* Logo Section (Fixed Width) */}
-      <div className="w-30 bg-white flex items-center justify-center p-0 shrink-0">
-        <TeamLogo
-          logo={performance.teamLogo as PerformanceTeamLogoType}
-          teamName={performance.playedFor}
-          delay={delay} // Animate logo first
-          size={logoSize}
-        />
+      <div
+        className="flex shrink-0 items-center justify-center px-1 py-0"
+        style={{
+          width: `${logoColumnWidth}px`,
+          background: logoBg,
+        }}
+      >
+        <div
+          className="flex shrink-0 items-center justify-center overflow-hidden rounded-full bg-white/10 p-1"
+          style={{ width: logoSize, height: logoSize }}
+        >
+          <TeamLogo
+            logo={performance.teamLogo as PerformanceTeamLogoType}
+            teamName={performance.playedFor}
+            delay={delay}
+            size={logoSize}
+            fit="cover"
+            imgStyle={{
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+              borderRadius: "50%",
+            }}
+          />
+        </div>
       </div>
 
-      {/* Content Section (Variable Width) */}
       <div
-        className={`flex-grow flex items-center justify-between gap-8 px-2 `}
+        className="flex flex-grow items-center justify-between px-4 py-0"
         style={{
           background: bgColor,
         }}
       >
-        {/* Left Side: Name & Team */}
-        <div className="flex flex-col justify-start">
-          {/* Player Name */}
+        <div className="flex flex-col justify-center gap-0 py-0">
           <Top5PlayerName
-            value={playerName} // Formatted as "First Initial. Last Name"
+            value={playerName}
             animation={{ ...largeTextAnimation, delay: delay + 2 }}
-            className=""
+            className={compactRow ? "text-3xl leading-none" : "leading-none"}
           />
-          {/* Team Name */}
           <Top5PlayerTeam
-            value={teamName} // Truncated and uppercase team
+            value={teamName}
             animation={{ ...smallTextAnimation, delay: delay + 4 }}
-            className=""
+            className={compactRow ? "text-lg leading-none" : "leading-none"}
           />
         </div>
 
-        {/* Right Side: Score */}
-        <div className="flex items-center justify-end whitespace-nowrap leading-none ml-auto">
-          {/* Main score value */}
+        <div className="flex items-center justify-end whitespace-nowrap py-0 leading-none">
           <Top5PlayerScore
             value={mainValue}
             animation={{ ...largeTextAnimation, delay: delay + 6 }}
-            className=""
+            className={compactRow ? "text-4xl leading-none mr-2" : ""}
           />
-
-          {/* Score suffix (balls or overs) */}
           {suffix && (
             <Top5PlayerScoreSuffix
               value={suffix}
               animation={{ ...smallTextAnimation, delay: delay + 7 }}
-              className=""
+              className={compactRow ? "text-lg leading-none" : ""}
             />
           )}
         </div>
@@ -109,5 +121,4 @@ export const StandardPerformanceRow: React.FC<
   );
 };
 
-// Export default for compatibility
 export default StandardPerformanceRow;

@@ -28,7 +28,8 @@ export const ResultStatementClassic: React.FC<ResultStatementClassicProps> = ({
           value={resultSummary.homeTeam}
           animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
           variant="onContainerCopyNoBg"
-          className="text-center text-5xl font-bold"
+          className="text-center text-4xl font-bold"
+          letterAnimation="word"
         />
 
         {/* Result Word */}
@@ -37,6 +38,7 @@ export const ResultStatementClassic: React.FC<ResultStatementClassicProps> = ({
           animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
           variant="onContainerCopyNoBg"
           className="text-center text-4xl font-bold"
+          letterAnimation="word"
         />
 
         {/* Away Team */}
@@ -44,7 +46,8 @@ export const ResultStatementClassic: React.FC<ResultStatementClassicProps> = ({
           value={resultSummary.awayTeam}
           animation={{ ...TextAnimations.copyIn, delay: delay + 1 }}
           variant="onContainerCopyNoBg"
-          className="text-center text-5xl font-bold"
+          className="text-center text-4xl font-bold"
+          letterAnimation="word"
         />
       </div>
     );

@@ -13,7 +13,7 @@ Shared easing types and utilities for mapping declarative easing descriptors to 
 
 1. Roadmap → `src/components/.docs/DevelopmentRoadMap.md` (easing is a subfolder; no dedicated roadmap)
 2. Docs → `src/components/easing/.docs/README.md`
-3. Skills → `/.skills/architecture/components-easing-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-easing-folder/references/guide.md`
 4. Code reality → `types.ts`, `easingFunctions.ts`
 5. Tickets → execution only; component-level tickets in `src/components/.docs/Tickets.md`
 
@@ -48,14 +48,14 @@ Shared easing types and utilities for mapping declarative easing descriptors to 
 
 ## Required Skills
 
-- `/.skills/architecture/components-easing-folder.md` — getImageEasingFunction; ImageEasingType; supported descriptors; adding new easing types; consumer usage
-- `/.skills/architecture/components-folder-structure.md` — parent structure; when to use easing vs ad hoc curves; animation system choice
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-easing-folder/references/guide.md` — getImageEasingFunction; ImageEasingType; supported descriptors; adding new easing types; consumer usage
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-folder-structure/references/guide.md` — parent structure; when to use easing vs ad hoc curves; animation system choice
 
 Related (for routing, not direct use in easing):
 
-- `/.skills/architecture/components-images-folder.md` — image entry/exit animations (images/config consumes easing)
-- `/.skills/architecture/components-containers-folder.md` — container animations (containers/animations consumes easing)
-- `/.skills/architecture/components-typography-folder.md` — typography animations (typography/config/animations consumes easing)
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-images-folder/references/guide.md` — image entry/exit animations (images/config consumes easing)
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-containers-folder/references/guide.md` — container animations (containers/animations consumes easing)
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-typography-folder/references/guide.md` — typography animations (typography/config/animations consumes easing)
 
 ## Module Map
 

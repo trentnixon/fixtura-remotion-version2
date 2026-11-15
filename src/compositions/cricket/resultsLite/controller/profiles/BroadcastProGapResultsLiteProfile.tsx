@@ -27,11 +27,7 @@ export const BroadcastProGapResultsLiteProfile: React.FC<
           style={{ gap: `${BROADCAST_PRO_RESULTS_GAP_PX}px` }}
         >
           {sequence.fixtures.map((match, fixtureIndex) => (
-            <MatchCard
-              key={match.gameID}
-              match={match}
-              index={fixtureIndex}
-            />
+            <MatchCard key={match.gameID} match={match} index={fixtureIndex} />
           ))}
         </div>
       </div>

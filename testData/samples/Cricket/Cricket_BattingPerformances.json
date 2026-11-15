@@ -1325,7 +1325,7 @@
           "primary": "#de0000",
           "secondary": "#ffa300"
         },
-        "template": "CNSW"
+        "template": "Basic"
       },
       "contentLayout": {
         "divideFixturesBy": {

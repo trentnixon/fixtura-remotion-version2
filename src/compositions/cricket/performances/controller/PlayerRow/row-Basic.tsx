@@ -23,14 +23,10 @@ const PerformanceRowBasic: React.FC<PerformanceRowProps> = ({
   const animationOutFrame = calculateAnimationOutFrame(timings);
 
   return (
-    <div
-      className="overflow-hidden w-full flex-shrink-0"
-      style={{ width: "100%" }}
-    >
+    <div className="w-full shrink-0 overflow-hidden">
       <AnimatedContainer
         type="full"
-        className="rounded-lg flex-shrink-0"
-        style={{ width: "100%" }}
+        className="w-full shrink-0 rounded-lg"
         backgroundColor="none"
         animation={containerAnimation.containerIn}
         animationDelay={delay}

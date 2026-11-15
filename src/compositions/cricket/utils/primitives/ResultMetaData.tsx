@@ -5,7 +5,7 @@ import {
   ColorVariant,
 } from "../../../../components/typography/AnimatedText";
 import { AnimationConfig } from "../../../../components/typography/config/animations";
-import { AnimatedTextPrimitivePropsRequiredAnimation } from "./_types/AnimatedTextPrimitiveProps";
+import { AnimatedTextPrimitivePropsWithLetterAnimation } from "./_types/AnimatedTextPrimitiveProps";
 import { DEFAULT_VARIANT, DEFAULT_LETTER_ANIMATION } from "./_utils/constants";
 import { useFontFamily } from "./_utils/helpers";
 
@@ -15,7 +15,8 @@ export const ResultMetaData = ({
   className,
   variant = DEFAULT_VARIANT,
   fontFamily: fontFamilyOverride,
-}: AnimatedTextPrimitivePropsRequiredAnimation) => {
+  letterAnimation = DEFAULT_LETTER_ANIMATION,
+}: AnimatedTextPrimitivePropsWithLetterAnimation) => {
   const fontFamilyFromTheme = useFontFamily();
   const fontFamily = fontFamilyOverride ?? fontFamilyFromTheme;
 
@@ -26,7 +27,7 @@ export const ResultMetaData = ({
       fontFamily={fontFamily}
       className={className}
       animation={animation as AnimationConfig}
-      letterAnimation={DEFAULT_LETTER_ANIMATION}
+      letterAnimation={letterAnimation}
     >
       {value}
     </AnimatedText>

@@ -4,7 +4,7 @@ Placeholder for shared UI primitives (atoms/molecules): buttons, badges, loaders
 
 ## Skill
 
-- `.skills/architecture/components-ui-folder.md` – Guidelines for future UI primitives; stateless, theme-aware
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-ui-folder/references/guide.md` – Guidelines for future UI primitives; stateless, theme-aware
 
 ## Files
 

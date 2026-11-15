@@ -181,7 +181,7 @@ export const BroadcastProResultMatchContent: React.FC<
       <BroadcastProFixtureFrame
         accentColor={primaryAccent}
         glass={glass}
-        className="flex h-full min-h-0 flex-1 flex-col justify-center gap-2"
+        className="flex h-full min-h-0 flex-1 flex-col justify-start gap-2 overflow-hidden"
       >
         <div className="flex w-full shrink-0 flex-col gap-2">
           {showHeroVerdict && verdict?.kind === "hero" && (
@@ -220,11 +220,11 @@ export const BroadcastProResultMatchContent: React.FC<
             logo: match.teamAwayLogo ?? null,
           }}
           glass={glass}
-          className={`${matchBlockClass} min-h-0 shrink-0 !gap-2`}
+          className={`${matchBlockClass} min-h-0 !gap-2`}
           renderResultBlock={(side) => {
             if (side === "home") {
               return (
-                <div className="flex min-h-0 flex-col gap-2">
+                <div className="flex min-h-0 flex-1 flex-col gap-2 overflow-hidden">
                   <BroadcastProResultTeamRow
                     teamName={match.homeTeam.name}
                     score={normalizeScore(match.homeTeam.score)}
@@ -249,12 +249,13 @@ export const BroadcastProResultMatchContent: React.FC<
                     glass={glass}
                     tier={playerStatsTier}
                     connection="attached"
+                    className="min-h-0 min-w-0 flex-1 shrink overflow-hidden"
                   />
                 </div>
               );
             }
             return (
-              <div className="flex min-h-0 flex-col gap-2">
+              <div className="flex min-h-0 flex-1 flex-col gap-2 overflow-hidden">
                 <BroadcastProResultTeamRow
                   teamName={match.awayTeam.name}
                   score={normalizeScore(match.awayTeam.score)}
@@ -277,6 +278,7 @@ export const BroadcastProResultMatchContent: React.FC<
                   glass={glass}
                   tier={playerStatsTier}
                   connection="attached"
+                  className="min-h-0 min-w-0 flex-1 shrink overflow-hidden"
                 />
               </div>
             );

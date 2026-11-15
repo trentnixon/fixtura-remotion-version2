@@ -15,13 +15,16 @@ export const StandardLadderRow: React.FC<BaseLayoutProps> = ({
   delay,
   bgColorClass,
   LadderRowHeight,
+  rowRadiusClass = "rounded",
+  teamLogoFit = "contain",
+  teamLogoPlateClassName = "",
 }) => {
   const logoSize = Math.min(LadderRowHeight - 8, STANDARD_LADDER_LOGO_MAX);
   const teamLogo = team.clubLogo || team.playHQLogo;
 
   return (
     <div
-      className={`flex items-center p-2 rounded mb-1 ${bgColorClass} overflow-hidden`}
+      className={`flex items-center p-2 mb-1 ${rowRadiusClass} ${bgColorClass} overflow-hidden`}
       style={{
         height: `${LadderRowHeight}px`,
         maxHeight: `120px`,
@@ -32,7 +35,7 @@ export const StandardLadderRow: React.FC<BaseLayoutProps> = ({
       {/* Team info section */}
       <div className="flex items-center mr-3 p-1" style={{ width: "70%" }}>
         <div
-          className="mr-4 flex flex-shrink-0 items-center justify-center overflow-hidden rounded-full"
+          className={`mr-4 flex flex-shrink-0 items-center justify-center overflow-hidden rounded-full ${teamLogoPlateClassName}`.trim()}
           style={{ width: logoSize, height: logoSize }}
         >
           {teamLogo ? (
@@ -41,10 +44,12 @@ export const StandardLadderRow: React.FC<BaseLayoutProps> = ({
               teamName={team.teamName}
               delay={delay}
               size={logoSize}
+              fit={teamLogoFit}
               imgStyle={{
                 width: "100%",
                 height: "100%",
-                objectFit: "contain",
+                objectFit: teamLogoFit,
+                borderRadius: "50%",
               }}
             />
           ) : (

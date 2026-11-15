@@ -242,7 +242,7 @@ export function applyNightSessionMode(canvas, modeId, options = {}) {
   );
   canvas.style.setProperty(
     "--ns-performance-row-bg",
-    isDarkContainer ? "rgb(10 12 14 / 65%)" : "rgb(243 240 234 / 35%)",
+    isDarkContainer ? "rgb(10 12 14 / 75%)" : "rgb(243 240 234 / 75%)",
   );
   canvas.style.setProperty(
     "--ns-performance-border",

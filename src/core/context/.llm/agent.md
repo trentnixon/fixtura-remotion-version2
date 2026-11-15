@@ -13,7 +13,7 @@ React contexts that provide global data and configuration for templates and comp
 
 1. Roadmap → `src/core/.docs/DevelopmentRoadMap.md` (document context shapes, provider usage)
 2. Docs → `src/core/context/.docs/readMe.md`, `types/.docs/readMe.md`
-3. Skills → `/.skills/architecture/core-context-folder.md`
+3. Skills → `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-context-folder/references/guide.md`
 4. Code reality → GlobalContext, VideoDataContext, ThemeContext, StyleContext, FontContext, LayoutContext, AnimationContext; types/ThemeContextTypes
 5. Tickets → context may be referenced in component or core tickets
 
@@ -51,7 +51,7 @@ React contexts that provide global data and configuration for templates and comp
 
 ## Required Skills
 
-- `/.skills/architecture/core-context-folder.md` — Provider hierarchy, data flow, when to add/modify contexts
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-core-context-folder/references/guide.md` — Provider hierarchy, data flow, when to add/modify contexts
 
 Related (dependencies and consumers):
 

@@ -11,7 +11,6 @@ import { PlayerRowLayoutPropsWithRestrictions } from "./_types/PlayerRowLayoutPr
 import { truncateText } from "./_utils/helpers";
 import { getScoreValues } from "./_utils/scoreHelpers";
 import {
-  DEFAULT_LOGO_SIZE,
   PLAYER_NAME_DELAY_OFFSET,
   TEAM_NAME_DELAY_OFFSET,
   MAIN_SCORE_DELAY_OFFSET,
@@ -32,7 +31,9 @@ export const StandardPlayerRow: React.FC<
   const largeTextAnimation = animations.text.main.copyIn;
   const smallTextAnimation = animations.text.main.copyIn;
 
-  const logoSize = DEFAULT_LOGO_SIZE;
+  const logoSize = Math.min(72, Math.max(24, rowHeight - 32));
+  const logoColumnWidth = logoSize + 24;
+  const compactRow = rowHeight < 96;
 
   // Determine background color
   const isTopPlayer = index === 0;
@@ -59,13 +60,18 @@ export const StandardPlayerRow: React.FC<
 
   return (
     <div
-      className="flex items-stretch h-full overflow-hidden rounded-lg"
-      style={{ height: `${rowHeight}px` }}
+      className="flex max-h-full shrink-0 items-stretch overflow-hidden rounded-lg"
+      style={{
+        height: `${rowHeight}px`,
+        minHeight: `${rowHeight}px`,
+        maxHeight: `${rowHeight}px`,
+      }}
     >
       {/* Logo Section (Fixed Width) */}
       <div
-        className="w-30 bg-white flex items-center justify-center p-1 shrink-0"
+        className="flex shrink-0 items-center justify-center bg-white px-1 py-0"
         style={{
+          width: `${logoColumnWidth}px`,
           background: LogoBG,
         }}
       >
@@ -79,13 +85,13 @@ export const StandardPlayerRow: React.FC<
 
       {/* Content Section (Variable Width) */}
       <div
-        className={`flex-grow flex items-center justify-between px-4 `}
+        className="flex flex-grow items-center justify-between px-4 py-0"
         style={{
           background: bgColor,
         }}
       >
         {/* Left Side: Name & Team */}
-        <div className="flex flex-col justify-center">
+        <div className="flex flex-col justify-center gap-0 py-0">
           {/* Player Name */}
           <Top5PlayerName
             value={playerName} // Truncated and uppercase name
@@ -93,7 +99,7 @@ export const StandardPlayerRow: React.FC<
               ...largeTextAnimation,
               delay: delay + PLAYER_NAME_DELAY_OFFSET,
             }}
-            className=""
+            className={compactRow ? "text-3xl leading-none" : "leading-none"}
           />
           {/* Team Name */}
           <Top5PlayerTeam
@@ -102,12 +108,12 @@ export const StandardPlayerRow: React.FC<
               ...smallTextAnimation,
               delay: delay + TEAM_NAME_DELAY_OFFSET,
             }}
-            className=""
+            className={compactRow ? "text-lg leading-none" : "leading-none"}
           />
         </div>
 
         {/* Right Side: Score */}
-        <div className="flex items-center justify-center whitespace-nowrap leading-none">
+        <div className="flex items-center justify-center whitespace-nowrap py-0 leading-none">
           {/* Main score value */}
           <Top5PlayerScore
             value={mainValue}
@@ -115,7 +121,7 @@ export const StandardPlayerRow: React.FC<
               ...largeTextAnimation,
               delay: delay + MAIN_SCORE_DELAY_OFFSET,
             }}
-            className=""
+            className={compactRow ? "text-4xl leading-none mr-2" : ""}
           />
 
           {/* Score suffix (balls or overs) */}
@@ -126,7 +132,7 @@ export const StandardPlayerRow: React.FC<
                 ...smallTextAnimation,
                 delay: delay + SCORE_SUFFIX_DELAY_OFFSET,
               }}
-              className=""
+              className={compactRow ? "text-lg leading-none" : ""}
             />
           )}
         </div>

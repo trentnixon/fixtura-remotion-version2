@@ -4,7 +4,7 @@ Theme-aware, animation-first container system. AnimatedContainer combines palett
 
 ## Skill
 
-- `.skills/architecture/components-containers-folder.md` – AnimatedContainer; animations, styles, modules; when to use modules vs raw
+- `../../../../../../home/.cursor/skills/repos/remotion/architecture/fixtura-remotion-components-containers-folder/references/guide.md` – AnimatedContainer; animations, styles, modules; when to use modules vs raw
 
 ## Files
 

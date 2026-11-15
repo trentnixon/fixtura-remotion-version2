@@ -5,11 +5,8 @@ import { resolveBackgroundIngress } from "../../backgroundPort";
 import { resolveGeneratedRenderPlan } from "./resolveGeneratedRenderPlan";
 
 describe("resolveGeneratedRenderPlan", () => {
-  const palette = createColorSystem(
-    "#003366",
-    "#ffcc00",
-    basicTheme.mode.dark,
-  ).palettes.primary;
+  const palette = createColorSystem("#003366", "#ffcc00", basicTheme.mode.dark)
+    .palettes.primary;
 
   it("returns pattern plan from generated ingress route", () => {
     const { route } = resolveBackgroundIngress({
