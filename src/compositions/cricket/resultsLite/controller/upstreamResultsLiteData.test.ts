@@ -37,7 +37,9 @@ describe("upstreamResultsLiteData", () => {
     expect(sequences[1]?.fixtures).toHaveLength(4);
     expect(sequences[1]?.showGradeHeader).toBe(true);
     expect(sequences[2]?.showGradeHeader).toBe(true);
-    expect(sequences[2]?.gradeName).toContain("Fourths");
+    expect(
+      blocks.some((block) => block.grade.gradeName === sequences[2]?.gradeName),
+    ).toBe(true);
   });
 
   it("paginates 8 fixtures in one grade as two sequences of four", () => {

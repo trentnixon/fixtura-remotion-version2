@@ -120,7 +120,7 @@ describe("resolveScorelineResultSinglePerformances", () => {
     ).toBe("Club Bowler");
     expect(
       bind.battingRows[0]?.kind === "batting" && bind.battingRows[0].player,
-    ).toBe("Joe Root");
+    ).toBe("Wamiq Baig");
   });
 
   it("falls back to bind-map performances when no club team", () => {

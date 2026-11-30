@@ -21,11 +21,11 @@ describe("resolveScorelineMatchPerformances", () => {
     expect(performancePanelCount).toBe(2);
     expect(battingRows[0]?.kind).toBe("batting");
     expect(battingRows[0]?.kind === "batting" && battingRows[0].player).toBe(
-      "Joe Root",
+      "Wamiq Baig",
     );
     expect(bowlingRows[0]?.kind).toBe("bowling");
     expect(bowlingRows[0]?.kind === "bowling" && bowlingRows[0].player).toBe(
-      "Jofra Archer",
+      "Usman Malik",
     );
   });
 
@@ -43,10 +43,10 @@ describe("resolveScorelineMatchPerformances", () => {
     expect(hasBowling).toBe(true);
     expect(performancePanelCount).toBe(2);
     expect(battingRows[0]?.kind === "batting" && battingRows[0].player).toBe(
-      "Rahmanullah Gurbaz",
+      "Brett Jones",
     );
     expect(bowlingRows[0]?.kind === "bowling" && bowlingRows[0].player).toBe(
-      "Rashid Khan",
+      "Hayden Goulstone",
     );
   });
 
@@ -99,7 +99,7 @@ describe("resolveScorelineMatchPerformances", () => {
     const { bowlingRows } = resolveScorelineMatchPerformances(dualBowlingMatch);
 
     expect(bowlingRows[0]?.kind === "bowling" && bowlingRows[0].player).toBe(
-      "Jofra Archer",
+      "Usman Malik",
     );
   });
 });

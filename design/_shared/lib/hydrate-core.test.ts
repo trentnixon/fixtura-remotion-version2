@@ -36,7 +36,7 @@ describe("routes manifest", () => {
 describe("hydrate-core", () => {
   it("reads nested fixture values by dot path", () => {
     expect(getValueByPath(cricketResults, "videoMeta.club.name")).toBe(
-      "International Cricket Demo Preview",
+      "Hawkesbury District Cricket Association",
     );
   });
 
