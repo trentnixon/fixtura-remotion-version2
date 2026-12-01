@@ -59,11 +59,11 @@ Inside a cell, two rows:
 
 Modes come from the template, not from this asset: `video.templateVariation.mode` is `light`, `lightAlt`, `dark`, or `darkAlt` (default `light`). `ThemeContext` builds `selectedPalette` from that mode. Full Results player blocks use the same tokens.
 
-| Piece            | Token                                                    | What it does                                                                                                                                             |
-| ---------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cell fill        | `selectedPalette.container.backgroundTransparent.strong` | Mode container background at strong alpha. Light and light alt share a light container. Dark and dark alt share a dark container.                        |
-| Names and scores | `onContainerCopyNoBg`                                    | Non-container copy (`copyNoBg`); same as full Results player rows with no cell fill. Alt modes flip with title/copyNoBg.                              |
-| Grade            | `onContainerTitle`                                       | Same token as the Basic header title. Alt modes invert this color. Grade sits outside any filled cell.                                                   |
+| Piece            | Token                                                    | What it does                                                                                                                      |
+| ---------------- | -------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Cell fill        | `selectedPalette.container.backgroundTransparent.strong` | Mode container background at strong alpha. Light and light alt share a light container. Dark and dark alt share a dark container. |
+| Names and scores | `onContainerCopyNoBg`                                    | Non-container copy (`copyNoBg`); same as full Results player rows with no cell fill. Alt modes flip with title/copyNoBg.          |
+| Grade            | `onContainerTitle`                                       | Same token as the Basic header title. Alt modes invert this color. Grade sits outside any filled cell.                            |
 
 Fixture rows use open layout (`backgroundColor="none"` on the row container). Do not use `onContainerCopy` or `onBackgroundMain` for team names or scores.
 

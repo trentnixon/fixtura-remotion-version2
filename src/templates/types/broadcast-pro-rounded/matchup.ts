@@ -6,7 +6,11 @@ import type { TeamLogo } from "../../../compositions/cricket/utils/primitives/_t
 
 export type BroadcastProRoundedMatchupTier = "fixture" | "result" | "roster";
 
-export type BroadcastProRoundedMatchupDivider = "vs" | "versus" | "rule" | "none";
+export type BroadcastProRoundedMatchupDivider =
+  | "vs"
+  | "versus"
+  | "rule"
+  | "none";
 
 export interface BroadcastProRoundedMatchupSideInput {
   teamName: string;

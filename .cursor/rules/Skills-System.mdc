@@ -7,6 +7,6 @@ alwaysApply: true
 
 For a matching task, read [Fixtura Remotion skills](../../../../home/.cursor/skills/repos/remotion/README.md) and [shared skills](../../../../home/.cursor/skills/shared).
 
-When the user asks to create or update a skill, use [the central authoring skill](../../../../home/.cursor/skills/shared/fixtura-manage-skills/SKILL.md). Save all skill content under home's `.cursor/skills`, using shared or repository-specific folders. Read relevant project README and roadmap files before recording a project convention.
+When the user asks to create or update a skill, use [Matt Pocock's writing-for-agents skill](../../../../home/.cursor/skills/shared/matt-pocock/writing-for-agents/SKILL.md). Save all skill content under home's `.cursor/skills`, using shared or repository-specific folders. Read relevant project README and roadmap files before recording a project convention.
 
 A `SKILL:` request follows the same central authoring workflow. Preserve the user's requested scope and use existing project terminology.

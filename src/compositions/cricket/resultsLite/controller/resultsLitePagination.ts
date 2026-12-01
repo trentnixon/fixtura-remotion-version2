@@ -15,7 +15,10 @@ export const getResultsLiteFixturesPerScreenFromLayout = (
 };
 
 export const resolveResultsLiteFixturesPerScreen = (
-  fixturesLayout: Partial<DivideFixturesBy> | Record<string, unknown> | undefined,
+  fixturesLayout:
+    | Partial<DivideFixturesBy>
+    | Record<string, unknown>
+    | undefined,
   variantDefault?: number,
 ): number => {
   return (

@@ -24,10 +24,7 @@ describe("resultsLitePagination", () => {
 
   it("resolves layout before variant default and global fallback", () => {
     expect(
-      resolveResultsLiteFixturesPerScreen(
-        { CricketResultsLite: 3 },
-        6,
-      ),
+      resolveResultsLiteFixturesPerScreen({ CricketResultsLite: 3 }, 6),
     ).toBe(3);
     expect(resolveResultsLiteFixturesPerScreen({}, 6)).toBe(6);
     expect(resolveResultsLiteFixturesPerScreen(undefined)).toBe(
