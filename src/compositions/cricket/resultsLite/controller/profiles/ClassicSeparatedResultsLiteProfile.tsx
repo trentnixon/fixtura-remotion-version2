@@ -1,4 +1,5 @@
 import React from "react";
+import { useThemeContext } from "../../../../../core/context/ThemeContext";
 import { getResultsLiteGradeState } from "./resultsLiteGrade";
 import { ResultsLiteSequenceFooter } from "./ResultsLiteSequenceFooter";
 import type { ResultsLiteProfileProps } from "./resultsLiteProfileTypes";
@@ -6,12 +7,17 @@ import type { ResultsLiteProfileProps } from "./resultsLiteProfileTypes";
 export const ClassicSeparatedResultsLiteProfile: React.FC<
   ResultsLiteProfileProps
 > = ({ sequence, config }) => {
+  const { layout } = useThemeContext();
+  const assetHeight = layout.heights.asset;
   const { gradeName, showGrade } = getResultsLiteGradeState(sequence, config);
   const { MatchCard, GradeHeader, FixtureSeparator } = config.components;
 
   return (
     <div className="flex h-full w-full flex-col">
-      <div className="flex w-full flex-col items-stretch justify-center px-8">
+      <div
+        className="flex w-full flex-col items-stretch justify-center px-8"
+        style={{ height: `${assetHeight}px` }}
+      >
         {showGrade && GradeHeader ? (
           <GradeHeader gradeName={gradeName} />
         ) : null}
