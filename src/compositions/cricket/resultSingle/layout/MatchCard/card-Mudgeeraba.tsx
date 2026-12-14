@@ -6,6 +6,7 @@ import { AnimatedContainer } from "../../../../../components/containers/Animated
 import { MatchStatus } from "../Sections/MatchStatus/index";
 import { Type_Round_Ground_stacked } from "../Sections/MatchHeader/index";
 import { MatchCardProps } from "./_types/MatchCardProps";
+import { resolveMatchResultFooterText } from "../../../utils/matchResultCopy";
 
 import MudgeerabaSingleTeamHeader from "../Sections/MatchHeader/MudgeerabaSingleTeamHeader";
 import PlayerStatsMudgeeraba from "../Sections/PlayerStats/PlayerStats-Mudgeeraba";
@@ -63,7 +64,7 @@ const MatchCardMudgeeraba: React.FC<MatchCardProps> = ({ match }) => {
         {/* Result at top – unchanged */}
         <MatchStatus
           status={match.status}
-          result={match.result}
+          result={resolveMatchResultFooterText(match)}
           height={statusHeight}
           delay={baseDelay}
         />

@@ -11,6 +11,7 @@ import {
   calculateDelays,
 } from "./_utils/calculations";
 import { BasicResultsCardShell } from "./BasicResultsCardShell";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 
 const MatchCardBasicClubOnly: React.FC<MatchCardProps> = ({
   match,
@@ -53,15 +54,15 @@ const MatchCardBasicClubOnly: React.FC<MatchCardProps> = ({
         />
       )}
 
-      {match.resultShort && (
+      {formatResultHeadline(match) ? (
         <ResultStatementShort
-          resultShort={match.resultShort}
+          resultShort={formatResultHeadline(match)}
           delay={headerDelay}
           outerContainer={{
             height: headerHeight,
           }}
         />
-      )}
+      ) : null}
 
       {/* Section 2: Player statistics */}
       <PlayerStatsClubOnlyBasic

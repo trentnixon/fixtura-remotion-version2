@@ -8,6 +8,7 @@ import PlayerStatsSingleTeamOnly from "../../../results/layout/Sections/PlayerSt
 import Horizontal_SingleTeam_CNSW from "../../../results/layout/Sections/TeamsSection/Horizontal_SingleTeam_CNSW";
 import Round_Ground from "../Sections/MatchHeader/Round_Ground";
 import { MatchCardProps } from "./_types/MatchCardProps";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 
 const CNSWMatchCard: React.FC<MatchCardProps> = ({ match }) => {
   const { animations } = useAnimationContext();
@@ -38,7 +39,7 @@ const CNSWMatchCard: React.FC<MatchCardProps> = ({ match }) => {
       {/* Section 3: Match info footer */}
 
       <SingleDataPointHeader
-        grade={match.result}
+        grade={formatResultHeadline(match)}
         height={headerHeight}
         delay={headerDelay}
         backgroundColor={"transparent"}

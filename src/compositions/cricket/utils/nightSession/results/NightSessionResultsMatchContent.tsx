@@ -77,6 +77,7 @@ export const NightSessionResultsMatchContent: React.FC<
   const resultText = resolveScorelineResultStatementText(
     match.result,
     match.resultShort,
+    match.status,
   );
   const resultLength = resolveScorelineResultStatementLength(resultText);
   const venue = dedupeVenueLabel(match.ground);

@@ -7,6 +7,7 @@ import {
   calculateSectionHeights,
   calculateDelays,
 } from "./_utils/calculations";
+import { formatClassicResultGradeHeader } from "../../../utils/matchResultCopy";
 
 const MatchCardClassicTwoColumn: React.FC<MatchCardProps> = ({
   match,
@@ -25,7 +26,7 @@ const MatchCardClassicTwoColumn: React.FC<MatchCardProps> = ({
       <div>
         {/* Section 3: Match info footer */}
         <SingleDataPointHeader
-          grade={`${match.result} | ${match.gradeName}`}
+          grade={formatClassicResultGradeHeader(match)}
           height={headerHeight}
           delay={headerDelay}
           backgroundColor={"transparent"}

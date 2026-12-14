@@ -5,10 +5,15 @@ import { ResultMetaData } from "../../../../utils/primitives/ResultMetaData";
 import { ResultStatementShort } from "./ResultStatementShort";
 import { swapResultWord } from "./_utils/helpers";
 import { ResultStatementBrickWorkProps } from "./_types/ResultStatementProps";
+import {
+  formatResultHeadline,
+  isMatchAbandoned,
+  resolvePrimaryResultText,
+} from "../../../../utils/matchResultCopy";
 
 export const ResultStatementBrickWork: React.FC<
   ResultStatementBrickWorkProps
-> = ({ resultShort, resultSummary, height, delay }) => {
+> = ({ result, resultShort, resultSummary, status, height, delay }) => {
   const { animations } = useAnimationContext();
   const { selectedPalette, layout } = useThemeContext();
   const TextAnimations = animations.text.main;
@@ -16,6 +21,35 @@ export const ResultStatementBrickWork: React.FC<
   // Get background color from theme (matching stats section)
   const backgroundColor =
     selectedPalette.container.backgroundTransparent.medium;
+
+  const abandonedHeadline = formatResultHeadline({
+    result,
+    resultShort,
+    status,
+  });
+  if (
+    isMatchAbandoned(status) &&
+    resolvePrimaryResultText(result, resultShort) &&
+    abandonedHeadline
+  ) {
+    return (
+      <div
+        className={`w-full flex justify-center items-center mb-4 rounded-none ${layout.borderRadius.container}`}
+        style={{
+          backgroundColor: backgroundColor,
+          height: `${height}px`,
+        }}
+      >
+        <ResultStatementShort
+          resultShort={abandonedHeadline}
+          delay={delay}
+          outerContainer={{
+            height: height,
+          }}
+        />
+      </div>
+    );
+  }
 
   // Priority: resultSummary > resultShort
   if (resultSummary) {

@@ -8,6 +8,7 @@ import {
   calculateDelays,
 } from "./_utils/calculations";
 import { getClubTeamPlayers } from "./_utils/calculations";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 
 const MatchCardSixersThunderClubOnly: React.FC<MatchCardProps> = ({
   match,
@@ -46,15 +47,15 @@ const MatchCardSixersThunderClubOnly: React.FC<MatchCardProps> = ({
   return (
     <div className="w-auto mx-8 overflow-hidden h-full">
       {/* Section 3: Match info footer */}
-      {match.resultShort && (
+      {formatResultHeadline(match) ? (
         <SingleDataPointHeader
-          grade={`${match.resultShort}`}
+          grade={formatResultHeadline(match)}
           height={headerHeight}
           delay={headerDelay}
           backgroundColor={"transparent"}
           align="right"
         />
-      )}
+      ) : null}
 
       {/* Section 1: Team scores and names */}
       <>

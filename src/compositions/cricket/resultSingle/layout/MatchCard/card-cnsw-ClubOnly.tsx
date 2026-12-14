@@ -7,6 +7,7 @@ import PlayerStatsSingleTeamOnly from "../../../results/layout/Sections/PlayerSt
 import Horizontal_SingleTeam_CNSW from "../../../results/layout/Sections/TeamsSection/Horizontal_SingleTeam_CNSW";
 import Round_Ground from "../Sections/MatchHeader/Round_Ground";
 import { MatchCardProps } from "./_types/MatchCardProps";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 import { getClubTeamPlayers } from "./_utils/calculations";
 
 const CNSWMatchCardClubOnly: React.FC<MatchCardProps> = ({ match }) => {
@@ -47,7 +48,7 @@ const CNSWMatchCardClubOnly: React.FC<MatchCardProps> = ({ match }) => {
     >
       {/* Match result and grade headers */}
       <SingleDataPointHeader
-        grade={match.result}
+        grade={formatResultHeadline(match)}
         height={headerHeight}
         delay={headerDelay}
         backgroundColor={"transparent"}

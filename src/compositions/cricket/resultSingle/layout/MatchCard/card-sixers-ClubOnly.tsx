@@ -63,8 +63,10 @@ const SixersMatchCardClubOnly: React.FC<MatchCardProps> = ({ match }) => {
       {/* Match result and grade headers */}
       {/* Result statement - priority: resultSummary > resultShort */}
       <ResultStatementClassic
+        result={match.result}
         resultShort={resultShort}
         resultSummary={resultSummary}
+        status={match.status}
         height={headerHeight}
         delay={headerDelay}
       />

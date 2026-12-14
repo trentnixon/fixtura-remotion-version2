@@ -5,10 +5,17 @@ import { ResultMetaData } from "../../../../utils/primitives/ResultMetaData";
 import { ResultStatementShort } from "./ResultStatementShort";
 import { swapResultWord } from "./_utils/helpers";
 import { ResultStatementClassicProps } from "./_types/ResultStatementProps";
+import {
+  formatResultHeadline,
+  isMatchAbandoned,
+  resolvePrimaryResultText,
+} from "../../../../utils/matchResultCopy";
 
 export const ResultStatementClassic: React.FC<ResultStatementClassicProps> = ({
+  result,
   resultShort,
   resultSummary,
+  status,
   height,
   delay,
 }) => {
@@ -18,6 +25,29 @@ export const ResultStatementClassic: React.FC<ResultStatementClassicProps> = ({
 
   // Get background color from theme (same as stats)
   //const backgroundColor = selectedPalette.container.backgroundTransparent.strong;
+
+  const abandonedHeadline = formatResultHeadline({
+    result,
+    resultShort,
+    status,
+  });
+  if (
+    isMatchAbandoned(status) &&
+    resolvePrimaryResultText(result, resultShort) &&
+    abandonedHeadline
+  ) {
+    return (
+      <div className="w-full flex justify-center items-center mb-8">
+        <ResultStatementShort
+          resultShort={abandonedHeadline}
+          delay={delay}
+          outerContainer={{
+            height: height,
+          }}
+        />
+      </div>
+    );
+  }
 
   // Priority: resultSummary > resultShort
   if (resultSummary) {

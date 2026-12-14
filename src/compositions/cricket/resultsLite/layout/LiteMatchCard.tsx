@@ -14,6 +14,7 @@ import {
   calculateDelay,
 } from "../../results/controller/MatchRow/_utils/calculations";
 import type { ColorVariant } from "../../../../components/typography/AnimatedText";
+import { shouldShowStandaloneAbandonedLabel } from "../../utils/matchResultCopy";
 
 const LOGO_SIZE = 88;
 
@@ -136,7 +137,7 @@ export const LiteMatchCard: React.FC<{
         </div>
       ) : null}
       <div className="w-full flex flex-col gap-2">
-        {match.status === "Abandoned" ? (
+        {shouldShowStandaloneAbandonedLabel(match) ? (
           <ResultMetaData
             value="ABANDONED"
             animation={{ ...copyIn, delay: delay + 1 }}

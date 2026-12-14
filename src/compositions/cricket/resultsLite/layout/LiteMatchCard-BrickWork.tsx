@@ -18,6 +18,7 @@ import {
   calculateAnimationOutFrame,
   calculateDelay,
 } from "../../results/controller/MatchRow/_utils/calculations";
+import { shouldShowStandaloneAbandonedLabel } from "../../utils/matchResultCopy";
 
 const FIXTURE_STATUS_TAG_CLASS = "text-center w-full mx-8";
 const LOGO_SIZE = 104;
@@ -138,7 +139,7 @@ export const LiteMatchCardBrickWork: React.FC<{
 
   return (
     <div className="w-full flex flex-col">
-      {match.status === "Abandoned" ? (
+      {shouldShowStandaloneAbandonedLabel(match) ? (
         <ResultMetaData
           value="ABANDONED"
           animation={{ ...copyIn, delay: delay + 1 }}

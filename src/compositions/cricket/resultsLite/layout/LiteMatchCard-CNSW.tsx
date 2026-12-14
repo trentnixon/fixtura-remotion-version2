@@ -7,6 +7,7 @@ import {
 } from "../../results/layout/MatchCard/_utils/calculations";
 import { MatchResult } from "../../results/_types/types";
 import { LiteTeamsSectionCNSW } from "./LiteTeamsSection-CNSW";
+import { formatResultHeadline } from "../../utils/matchResultCopy";
 
 export const LiteMatchCardCNSW: React.FC<{
   match: MatchResult;
@@ -31,9 +32,9 @@ export const LiteMatchCardCNSW: React.FC<{
         teamsBlockHeight={teamsBlockHeight}
         delay={baseDelay}
       />
-      {showClubResultStatement && match.resultShort ? (
+      {showClubResultStatement && formatResultHeadline(match) ? (
         <ResultStatementShort
-          resultShort={match.resultShort}
+          resultShort={formatResultHeadline(match)}
           delay={headerDelay}
           outerContainer={{
             height: headerHeight,

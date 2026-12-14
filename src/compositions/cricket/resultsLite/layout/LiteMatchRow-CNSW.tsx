@@ -13,6 +13,7 @@ import {
   LiteMatchCardCNSW,
   LiteMatchCardCNSWClubOnly,
 } from "./LiteMatchCard-CNSW";
+import { shouldShowStandaloneAbandonedLabel } from "../../utils/matchResultCopy";
 
 export const LiteMatchRowCNSW: React.FC<{
   match: MatchResult;
@@ -30,7 +31,7 @@ export const LiteMatchRowCNSW: React.FC<{
 
   return (
     <div className="flex h-full w-full flex-col">
-      {match.status === "Abandoned" ? (
+      {shouldShowStandaloneAbandonedLabel(match) ? (
         <div className="mb-1 w-full shrink-0 px-8 py-1">
           <ResultMetaData
             value="ABANDONED"

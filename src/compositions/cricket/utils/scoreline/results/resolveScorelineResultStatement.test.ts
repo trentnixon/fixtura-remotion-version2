@@ -20,6 +20,16 @@ describe("resolveScorelineResultStatementText", () => {
     );
     expect(resolveScorelineResultStatementText("", "")).toBe("Result pending");
   });
+
+  it("appends Abandoned for abandoned fixtures with a result", () => {
+    expect(
+      resolveScorelineResultStatementText(
+        "Coomera won by 5 wickets",
+        undefined,
+        "Abandoned",
+      ),
+    ).toBe("Coomera won by 5 wickets | Abandoned");
+  });
 });
 
 describe("resolveScorelineResultStatementLength", () => {

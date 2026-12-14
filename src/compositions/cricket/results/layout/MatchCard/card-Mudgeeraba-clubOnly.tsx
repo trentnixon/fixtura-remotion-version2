@@ -5,6 +5,7 @@ import MudgeerabaSingleTeamHeader from "../Sections/MatchHeader/MudgeerabaSingle
 import { computePartialTwoDayVisibility } from "../Sections/PlayerStats/_utils/visibility";
 import PlayerStatsSingleTeamOnlyMudgeerabaClubOnly from "../Sections/PlayerStats/PlayerStats-SingleTeamOnly-Mudgeeraba-clubOnly";
 import MudgeerabaStatusFooter from "../Sections/MatchStatus/MudgeerabaStatusFooter";
+import { resolveMatchResultFooterText } from "../../../utils/matchResultCopy";
 
 const TEAM_HEADER_HEIGHT = 60;
 const RESULT_FOOTER_MIN_HEIGHT = 52;
@@ -96,7 +97,7 @@ const MatchCardMudgeerabaClubOnly: React.FC<MatchCardProps> = ({
       />
 
       <MudgeerabaStatusFooter
-        result={match.result}
+        result={resolveMatchResultFooterText(match)}
         delay={resultSectionDelay}
         outerContainer={{ minHeight: RESULT_FOOTER_MIN_HEIGHT }}
       />

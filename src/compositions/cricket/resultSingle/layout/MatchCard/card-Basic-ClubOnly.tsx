@@ -8,6 +8,7 @@ import { MatchStatus } from "../Sections/MatchStatus/index";
 import { PlayerStatsClubOnlyBasic } from "../Sections/PlayerStats/index";
 import { MatchCardProps } from "./_types/MatchCardProps";
 import { BasicResultSingleCardShell } from "./BasicResultSingleCardShell";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 import {
   getBasicResultSingleBottomMeta,
   getBasicResultSingleTopMeta,
@@ -52,9 +53,9 @@ const MatchCardClubOnlyBasic: React.FC<MatchCardProps> = ({ match }) => {
         />
       ) : null}
 
-      {resultShort && !resultSummary ? (
+      {formatResultHeadline(match) && !resultSummary ? (
         <ResultStatementShort
-          resultShort={resultShort}
+          resultShort={formatResultHeadline(match)}
           delay={resultDelay}
           outerContainer={{ background: "transparent" }}
         />

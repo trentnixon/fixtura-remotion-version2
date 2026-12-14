@@ -14,15 +14,19 @@ export interface ResultStatementTextProps {
 }
 
 export interface ResultStatementClassicProps {
+  result?: string;
   resultShort?: string;
   resultSummary?: ResultSummary;
+  status?: string;
   height: number;
   delay: number;
 }
 
 export interface ResultStatementBrickWorkProps {
+  result?: string;
   resultShort?: string;
   resultSummary?: ResultSummary;
+  status?: string;
   height: number;
   delay: number;
 }

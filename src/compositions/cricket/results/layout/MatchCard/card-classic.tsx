@@ -7,6 +7,7 @@ import {
   calculateSectionHeights,
   calculateDelays,
 } from "./_utils/calculations";
+import { formatClassicResultGradeHeader } from "../../../utils/matchResultCopy";
 
 const MatchCardClassic: React.FC<MatchCardProps> = ({
   match,
@@ -20,7 +21,7 @@ const MatchCardClassic: React.FC<MatchCardProps> = ({
   return (
     <div className="w-auto mx-8 overflow-hidden h-full">
       <SingleDataPointHeader
-        grade={`${match.result} | ${match.gradeName}`}
+        grade={formatClassicResultGradeHeader(match)}
         height={headerHeight}
         delay={headerDelay}
         backgroundColor={"transparent"}

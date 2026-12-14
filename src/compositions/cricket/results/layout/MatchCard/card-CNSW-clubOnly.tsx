@@ -5,6 +5,7 @@ import { ResultStatementShort } from "../Sections/ResultStatement/index";
 import PlayerStatsClubOnlyCNSW from "../Sections/PlayerStats/PlayerStats-clubOnly-CNSW";
 import { useThemeContext } from "../../../../../core/context/ThemeContext";
 import { MatchCardProps } from "./_types/MatchCardProps";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 import {
   calculateSectionHeights,
   calculateDelays,
@@ -44,15 +45,15 @@ const MatchCardCNSWClubOnly: React.FC<MatchCardProps> = ({
         CopyVariant="onContainerCopyNoBg"
       />
 
-      {match.resultShort && (
+      {formatResultHeadline(match) ? (
         <ResultStatementShort
-          resultShort={match.resultShort}
+          resultShort={formatResultHeadline(match)}
           delay={headerDelay}
           outerContainer={{
             height: headerHeight,
           }}
         />
-      )}
+      ) : null}
 
       {/* Section 2: Player statistics */}
       <PlayerStatsClubOnlyCNSW

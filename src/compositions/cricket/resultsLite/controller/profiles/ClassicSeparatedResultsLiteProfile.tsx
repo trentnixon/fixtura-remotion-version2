@@ -4,11 +4,15 @@ import { getResultsLiteGradeState } from "./resultsLiteGrade";
 import { ResultsLiteSequenceFooter } from "./ResultsLiteSequenceFooter";
 import type { ResultsLiteProfileProps } from "./resultsLiteProfileTypes";
 
+const DEFAULT_ASSET_HEIGHT_PX = 1080;
+
 export const ClassicSeparatedResultsLiteProfile: React.FC<
   ResultsLiteProfileProps
 > = ({ sequence, config }) => {
   const { layout } = useThemeContext();
-  const assetHeight = layout.heights.asset;
+  const assetHeight = Number.isFinite(layout?.heights?.asset)
+    ? layout.heights.asset
+    : DEFAULT_ASSET_HEIGHT_PX;
   const { gradeName, showGrade } = getResultsLiteGradeState(sequence, config);
   const { MatchCard, GradeHeader, FixtureSeparator } = config.components;
 

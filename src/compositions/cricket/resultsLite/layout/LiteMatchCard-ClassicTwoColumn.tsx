@@ -11,6 +11,7 @@ import {
   calculateAnimationOutFrame,
   calculateDelay,
 } from "../../results/controller/MatchRow/_utils/calculations";
+import { shouldShowStandaloneAbandonedLabel } from "../../utils/matchResultCopy";
 
 const ON_BACKGROUND_COPY: ColorVariant = "onBackgroundMain";
 const FIXTURE_STATUS_TAG_CLASS = "text-right w-full";
@@ -32,7 +33,7 @@ export const LiteMatchCardClassicTwoColumn: React.FC<{
 
   return (
     <div className="w-full flex flex-col">
-      {match.status === "Abandoned" ? (
+      {shouldShowStandaloneAbandonedLabel(match) ? (
         <ResultMetaData
           value="ABANDONED"
           animation={{ ...copyIn, delay: delay + 1 }}

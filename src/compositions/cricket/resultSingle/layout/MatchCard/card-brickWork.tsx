@@ -37,8 +37,10 @@ const BrickWorkMatchCard: React.FC<MatchCardProps> = ({ match }) => {
     <div className="rounded-none w-auto mx-8 overflow-hidden h-full">
       {/* Result statement - priority: resultSummary > resultShort */}
       <ResultStatementBrickWork
+        result={match.result}
         resultShort={resultShort}
         resultSummary={resultSummary}
+        status={match.status}
         height={headerHeight}
         delay={headerDelay}
       />

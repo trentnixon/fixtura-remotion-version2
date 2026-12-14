@@ -1,4 +1,5 @@
 import type { ResultSummary } from "../../../results/_types/types";
+import { formatResultHeadline } from "../../matchResultCopy";
 import type { BroadcastProRoundedResultMatchData } from "./types";
 
 export type BroadcastProRoundedVerdictAbandoned = {
@@ -89,10 +90,11 @@ export const buildBroadcastProRoundedVerdictModel = (
   match: BroadcastProRoundedResultMatchData,
 ): BroadcastProRoundedVerdictModel | null => {
   if (match.status === "Abandoned") {
+    const abandonedResult = formatResultHeadline(match);
     return {
       kind: "abandoned",
       status: match.status,
-      result: match.result?.trim() || undefined,
+      result: abandonedResult || undefined,
     };
   }
 

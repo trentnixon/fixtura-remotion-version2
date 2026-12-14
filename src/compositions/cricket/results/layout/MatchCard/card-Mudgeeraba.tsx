@@ -5,6 +5,7 @@ import MudgeerabaSingleTeamHeader from "../Sections/MatchHeader/MudgeerabaSingle
 import { computePartialTwoDayVisibility } from "../Sections/PlayerStats/_utils/visibility";
 import PlayerStatsSingleTeamOnlyMudgeeraba from "../Sections/PlayerStats/PlayerStats-SingleTeamOnly-Mudgeeraba";
 import MudgeerabaStatusFooter from "../Sections/MatchStatus/MudgeerabaStatusFooter";
+import { resolveMatchResultFooterText } from "../../../utils/matchResultCopy";
 
 const MatchCardMudgeeraba: React.FC<MatchCardProps> = ({
   match,
@@ -76,7 +77,7 @@ const MatchCardMudgeeraba: React.FC<MatchCardProps> = ({
         />
       </div>
       <MudgeerabaStatusFooter
-        result={match.result}
+        result={resolveMatchResultFooterText(match)}
         delay={resultSectionDelay}
         outerContainer={{ minHeight: 52 }}
       />

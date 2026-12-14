@@ -6,6 +6,7 @@ import MatchStatus from "../Sections/MatchStatus/MatchStatus";
 import { useThemeContext } from "../../../../../core/context/ThemeContext";
 import PlayerStatsClubOnlyBrickWork from "../Sections/PlayerStats/PlayerStats-clubOnly-BrickWork";
 import { MatchCardProps } from "./_types/MatchCardProps";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 import {
   calculateSectionHeights,
   calculateDelays,
@@ -74,16 +75,16 @@ const MatchCardBrickWorkClubOnly: React.FC<MatchCardProps> = ({
         matchType={match.type}
         matchStatus={match.status}
       />
-      {match.resultShort && (
+      {formatResultHeadline(match) ? (
         <ResultStatementShort
-          resultShort={match.resultShort}
+          resultShort={formatResultHeadline(match)}
           delay={headerDelay}
           outerContainer={{
             height: headerHeight,
           }}
           variant="onContainerCopy"
         />
-      )}
+      ) : null}
     </div>
   );
 };

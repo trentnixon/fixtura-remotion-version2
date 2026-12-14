@@ -86,8 +86,10 @@ const BrickWorkMatchCardClubOnly: React.FC<MatchCardProps> = ({ match }) => {
 
       {/* Result statement */}
       <ResultStatementBrickWork
+        result={match.result}
         resultShort={resultShort}
         resultSummary={resultSummary}
+        status={match.status}
         height={headerHeight}
         delay={headerDelay}
       />

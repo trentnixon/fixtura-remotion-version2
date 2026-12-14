@@ -94,7 +94,8 @@ export const ThemeProvider: React.FC<{ children: ReactNode }> = ({
       // Component and layout styles
       componentStyles: settings.componentStyles || {},
       layout: (settings.layout as ThemeLayout) || {
-        heights: { AssetHeight: 1080, Header: 160, Footer: 100 },
+        heights: { asset: 1080, header: 160, footer: 100 },
+        borderRadius: { container: "0px" },
       },
 
       typography: (settings.typography as ThemeTypography) || {

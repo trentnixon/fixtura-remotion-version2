@@ -9,6 +9,7 @@ import { Horizontal_SingleTeam_LogoWithName_Score } from "../../../results/layou
 import PlayerStatsSingleTeamOnly from "../../../results/layout/Sections/PlayerStats/PlayerStats-SingleTeamOnly";
 import { useThemeContext } from "../../../../../core/context/ThemeContext";
 import { MatchCardProps } from "./_types/MatchCardProps";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 
 const SixersMatchCard: React.FC<MatchCardProps> = ({ match }) => {
   const { animations } = useAnimationContext();
@@ -39,7 +40,7 @@ const SixersMatchCard: React.FC<MatchCardProps> = ({ match }) => {
       {/* Section 3: Match info footer */}
 
       <SingleDataPointHeader
-        grade={match.result}
+        grade={formatResultHeadline(match)}
         height={headerHeight}
         delay={headerDelay}
         backgroundColor={"transparent"}

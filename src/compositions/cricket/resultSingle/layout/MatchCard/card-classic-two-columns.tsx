@@ -8,6 +8,7 @@ import { SingleDataPointHeader } from "../../../results/layout/Sections/MatchHea
 import { Horizontal_SingleTeam_LogoWithName_Score } from "../../../results/layout/Sections/TeamsSection/Horizontal_SingleTeam_LogoWithName_Score";
 import PlayerStatsSingleTeamOnly from "../../../results/layout/Sections/PlayerStats/PlayerStats-SingleTeamOnly";
 import { MatchCardProps } from "./_types/MatchCardProps";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 
 const ClassicTwoColumnsMatchCard: React.FC<MatchCardProps> = ({ match }) => {
   const { animations } = useAnimationContext();
@@ -38,7 +39,7 @@ const ClassicTwoColumnsMatchCard: React.FC<MatchCardProps> = ({ match }) => {
       {/* Section 3: Match info footer */}
 
       <SingleDataPointHeader
-        grade={match.result}
+        grade={formatResultHeadline(match)}
         height={headerHeight}
         delay={headerDelay}
         backgroundColor={"transparent"}

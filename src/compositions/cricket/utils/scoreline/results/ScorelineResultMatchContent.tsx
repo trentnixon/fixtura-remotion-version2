@@ -74,6 +74,7 @@ export const ScorelineResultMatchContent: React.FC<
   const resultText = resolveScorelineResultStatementText(
     match.result,
     match.resultShort,
+    match.status,
   );
   const resultLength = resolveScorelineResultStatementLength(resultText);
   const animateInner = rowDelay !== undefined && exitFrame !== undefined;

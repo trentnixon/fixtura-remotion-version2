@@ -1,19 +1,22 @@
+import {
+  formatResultHeadline,
+  isMatchAbandoned,
+} from "../../matchResultCopy";
+
 export const SCORELINE_RESULT_STATEMENT_LONG_THRESHOLD = 48;
 
 export const resolveScorelineResultStatementText = (
   result: string | undefined,
   resultShort?: string,
+  status?: string,
 ): string => {
-  const full = result?.trim();
-  if (full) {
-    return full;
+  const line = formatResultHeadline({ result, resultShort, status });
+  if (line) {
+    return line;
   }
-
-  const short = resultShort?.trim();
-  if (short) {
-    return short;
+  if (isMatchAbandoned(status)) {
+    return "Abandoned";
   }
-
   return "Result pending";
 };
 

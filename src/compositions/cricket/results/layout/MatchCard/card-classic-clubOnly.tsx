@@ -8,6 +8,7 @@ import {
   calculateDelays,
   getClubTeamPlayers,
 } from "./_utils/calculations";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 
 const MatchCardClassicClubOnly: React.FC<MatchCardProps> = ({
   match,
@@ -38,15 +39,15 @@ const MatchCardClassicClubOnly: React.FC<MatchCardProps> = ({
 
   return (
     <div className="w-auto mx-8 overflow-hidden h-full">
-      {match.resultShort && (
+      {formatResultHeadline(match) ? (
         <SingleDataPointHeader
-          grade={`${match.resultShort}`}
+          grade={formatResultHeadline(match)}
           height={headerHeight}
           delay={headerDelay}
           backgroundColor={"transparent"}
           align="right"
         />
-      )}
+      ) : null}
 
       <Horizontal_SingleTeam_LogoWithName_ScoreClassic
         type={match.type}

@@ -9,6 +9,7 @@ import {
   ResultStatementText,
 } from "../Sections/ResultStatement/index";
 import { MatchCardProps } from "./_types/MatchCardProps";
+import { formatResultHeadline } from "../../../utils/matchResultCopy";
 import {
   calculateSectionHeights,
   calculateDelays,
@@ -68,10 +69,10 @@ const MatchCardMudgeerabaClubOnly: React.FC<MatchCardProps> = ({ match }) => {
           />
         </div>
       )}
-      {resultShort && !resultSummary && (
+      {formatResultHeadline(match) && !resultSummary && (
         <div className="w-full flex justify-center items-center mb-4">
           <ResultStatementShort
-            resultShort={resultShort}
+            resultShort={formatResultHeadline(match)}
             delay={statementDelay}
             outerContainer={{ height: headerHeight }}
           />

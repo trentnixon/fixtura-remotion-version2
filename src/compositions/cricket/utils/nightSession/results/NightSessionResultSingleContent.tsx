@@ -60,6 +60,7 @@ export const NightSessionResultSingleContent: React.FC<
   const resultText = resolveScorelineResultStatementText(
     match.result,
     match.resultShort,
+    match.status,
   );
   const resultLength = resolveScorelineResultStatementLength(resultText);
   const gradeLabel = match.gradeName?.trim() ?? "";

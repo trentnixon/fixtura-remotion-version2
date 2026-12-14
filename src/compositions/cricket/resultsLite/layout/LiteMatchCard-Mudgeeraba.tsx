@@ -10,6 +10,7 @@ import {
   calculateDelay,
 } from "../../results/controller/MatchRow/_utils/calculations";
 import { calculateDelays } from "../../results/layout/MatchCard/_utils/calculations";
+import { resolveMatchResultFooterText } from "../../utils/matchResultCopy";
 
 const TEAM_HEADER_HEIGHT = 60;
 const RESULT_FOOTER_MIN_HEIGHT = 48;
@@ -32,8 +33,7 @@ export const LiteMatchCardMudgeeraba: React.FC<{
   const awayHeaderDelay = baseDelay + 10;
   const resultSectionDelay = baseDelay + 20;
 
-  const statusResult =
-    match.status === "Abandoned" ? "ABANDONED" : match.result || "Match Status";
+  const statusResult = resolveMatchResultFooterText(match);
 
   return (
     <div className="w-full">
